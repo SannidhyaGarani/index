@@ -119,26 +119,11 @@ const Header = ({ onOpenBooking, onOpenSearch }) => {
           <div className="max-w-[1400px] mx-auto px-4 sm:px-6 xl:px-8 h-16 lg:h-[74px] flex items-center justify-between gap-4">
             {/* Brand Signature */}
             <a href="#" className="flex items-center gap-2.5 sm:gap-3 group shrink-0">
-              <div className="w-10 h-10 lg:w-11 lg:h-11 rounded-2xl bg-white border border-black/8 shadow-xs flex items-center justify-center p-1 group-hover:border-[#8C001A]/35 transition-colors">
                 <img
-                  src="/logos/image_3.png"
-                  alt="Index Super Speciality Hospital"
-                  className="w-full h-full object-contain"
+                  src={HOSPITAL_INFO.logos.officialWordmark}
+                  alt="Index Medical College Hospital & R.C."
+                  className="h-9 sm:h-10 lg:h-11 w-auto object-contain"
                 />
-              </div>
-              <div className="flex flex-col">
-                <div className="flex items-baseline gap-1.5">
-                  <span className="font-serif text-xl sm:text-2xl lg:text-[26px] tracking-tight text-[#0D1117] leading-none">
-                    Index
-                  </span>
-                  <span className="text-[10px] sm:text-[11px] font-bold uppercase tracking-[0.22em] text-[#8C001A]">
-                    Hospital
-                  </span>
-                </div>
-                <span className="text-[10px] text-[#525B66] font-medium tracking-wide leading-none mt-1">
-                  Super Speciality · Indore
-                </span>
-              </div>
             </a>
 
             {/* Desktop Editorial Navigation */}
@@ -190,9 +175,9 @@ const Header = ({ onOpenBooking, onOpenSearch }) => {
                                 <p className="text-xs text-[#525B66] mt-0.5">{item.summary}</p>
                               </div>
                               <img
-                                src="/logos/image_5.png"
+                                src={HOSPITAL_INFO.logos.university}
                                 alt="Malwanchal University"
-                                className="h-8 w-auto object-contain opacity-90"
+                                className="h-8 w-auto object-contain opacity-95"
                               />
                             </div>
 
@@ -307,14 +292,8 @@ const Header = ({ onOpenBooking, onOpenSearch }) => {
               {/* Top Brand Bar */}
               <div className="bg-[#0D1117] text-white px-5 py-4 flex items-center justify-between">
                 <div className="flex items-center gap-3">
-                  <div className="w-9 h-9 rounded-xl bg-white p-1 flex items-center justify-center">
-                    <img src="/logos/image_3.png" alt="Index Logo" className="w-full h-full object-contain" />
-                  </div>
-                  <div>
-                    <p className="font-serif text-xl leading-none">Index Hospital</p>
-                    <p className="text-[10px] text-[#C49B54] font-semibold tracking-wider uppercase mt-0.5">
-                      Super Speciality · Indore
-                    </p>
+                  <div className="bg-white rounded-xl px-2 py-1 flex items-center justify-center">
+                    <img src={HOSPITAL_INFO.logos.officialWordmark} alt="Index Hospital Logo" className="h-7 w-auto object-contain" />
                   </div>
                 </div>
                 <button
@@ -443,13 +422,13 @@ const Header = ({ onOpenBooking, onOpenSearch }) => {
                 {/* Academic Affiliation */}
                 <div className="bg-white rounded-2xl p-3.5 border border-black/8 flex items-center gap-3">
                   <img
-                    src="/logos/image_5.png"
+                    src={HOSPITAL_INFO.logos.university}
                     alt="Malwanchal University Indore"
                     className="h-10 w-auto object-contain shrink-0"
                   />
                   <div className="text-[11px] text-[#525B66] leading-snug">
                     <p className="font-bold text-[#0D1117]">Malwanchal University</p>
-                    <p>Teaching & Tertiary Research Campus</p>
+                    <p>Index Group of Institutions, Indore</p>
                   </div>
                 </div>
               </div>

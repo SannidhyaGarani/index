@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { motion } from "framer-motion";
-import { FaCalendarAlt, FaArrowRight } from "react-icons/fa";
+import { FaCalendarAlt, FaArrowRight, FaQuoteLeft } from "react-icons/fa";
+import { TESTIMONIALS } from "../../../data/hospitalData";
 
 const PhilosophySection = ({ onOpenBooking }) => {
   const [activeTab, setActiveTab] = useState("Excellence");
@@ -8,28 +9,28 @@ const PhilosophySection = ({ onOpenBooking }) => {
   const values = [
     {
       name: "Excellence",
-      kicker: "Evidence-Based Protocols",
-      desc: "We pursue clinical rigor through modern surgical technology, multidisciplinary case reviews, and continuous quality auditing across every ICU and ward.",
+      kicker: "Evidence-Based Care",
+      desc: "With a strong emphasis on cutting-edge medical technologies and evidence-based practices, we strive for clinical excellence. Our specialists collaborate across disciplines to deliver safe, timely, and effective care—measured by outcomes and patient experience.",
     },
     {
       name: "Community",
-      kicker: "Healthcare Beyond Walls",
-      desc: "From free rural screening drives across Malwa to cashless PM Relief trauma stabilization, we serve every stratum of society with equal dignity.",
+      kicker: "Outreach & Preventive Access",
+      desc: "Our philosophy extends beyond our facilities through community outreach, screenings, and health education. We partner with local organisations to improve access, raise awareness, and empower families to take charge of their health.",
     },
     {
       name: "Integrity",
-      kicker: "Transparent Guidance",
-      desc: "Ethical diagnostics, clear treatment estimates, and honest clinical counsel ensure families never face uncertainty during critical medical decisions.",
+      kicker: "Transparent & Ethical",
+      desc: "At Index Hospital, integrity guides every decision. Transparent communication, respect, and empathy shape personalised care plans—so every patient feels heard, safe, and supported throughout their journey.",
     },
   ];
 
   const activeValue = values.find((v) => v.name === activeTab) || values[0];
 
   return (
-    <section id="philosophy" className="w-full bg-white py-14 sm:py-20 lg:py-24 font-sans border-b border-black/6">
-      <div className="max-w-[1400px] mx-auto px-4 sm:px-6 xl:px-8">
+    <section id="philosophy" className="w-full bg-[#FAF8F5] py-14 sm:py-20 lg:py-24 font-sans border-b border-black/6">
+      <div className="max-w-[1400px] mx-auto px-4 sm:px-6 xl:px-8 space-y-12 sm:space-y-16">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center">
-          {/* LEFT: Editorial Philosophy & Interactive Tabs */}
+          {/* LEFT: Official Philosophy & Core Values Tabs */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -41,23 +42,23 @@ const PhilosophySection = ({ onOpenBooking }) => {
               <div className="inline-flex items-center gap-2.5">
                 <span className="h-[1px] w-6 bg-[#8C001A]" />
                 <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#8C001A]">
-                  Our Care Philosophy
+                  Our Philosophy
                 </span>
               </div>
               <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl text-[#0D1117] leading-[1.08] tracking-tight">
-                Healing guided by{" "}
-                <span className="italic text-[#8C001A]">trust, dignity & restraint.</span>
+                Compassion in action,{" "}
+                <span className="italic text-[#8C001A]">every day.</span>
               </h2>
               <p className="text-sm sm:text-base text-[#525B66] leading-relaxed">
-                True healthcare pairs decisive surgical expertise with calm, unhurried human care.
-                Every recovery suite, ICU protocol, and outpatient desk at Index Hospital is designed
-                to reduce anxiety for patients and their families.
+                Our core values at Index Super Speciality Hospital revolve around providing patient-centric care
+                and achieving excellence. We believe in delivering compassionate and personalized healthcare that not
+                only treats ailments but also nurtures overall well-being.
               </p>
             </div>
 
             {/* Segmented Tab Control */}
             <div className="space-y-3">
-              <div className="inline-flex p-1 rounded-full bg-[#FAF8F5] border border-black/8">
+              <div className="inline-flex p-1 rounded-full bg-white border border-black/8">
                 {values.map((v) => (
                   <button
                     key={v.name}
@@ -74,7 +75,7 @@ const PhilosophySection = ({ onOpenBooking }) => {
                 ))}
               </div>
 
-              <div className="bg-[#FAF8F5] rounded-2xl p-5 border border-black/8 space-y-1.5">
+              <div className="bg-white rounded-2xl p-5 border border-black/8 space-y-1.5 shadow-2xs">
                 <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-[#8C001A]">
                   {activeValue.kicker}
                 </p>
@@ -95,15 +96,15 @@ const PhilosophySection = ({ onOpenBooking }) => {
               </button>
               <a
                 href="#departments"
-                className="min-h-[46px] px-5 rounded-full bg-[#FAF8F5] hover:bg-gray-100 border border-black/10 text-[#0D1117] text-xs sm:text-sm font-semibold inline-flex items-center gap-2 transition-colors"
+                className="min-h-[46px] px-5 rounded-full bg-white hover:bg-gray-50 border border-black/10 text-[#0D1117] text-xs sm:text-sm font-semibold inline-flex items-center gap-2 transition-colors"
               >
-                <span>Browse Specialties</span>
+                <span>Explore Departments</span>
                 <FaArrowRight className="text-[10px]" />
               </a>
             </div>
           </motion.div>
 
-          {/* RIGHT: Sunlit Patient Recovery Sanctuary Photo */}
+          {/* RIGHT: Official Doctor–Patient Compassion Photo */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -113,23 +114,42 @@ const PhilosophySection = ({ onOpenBooking }) => {
           >
             <div className="relative rounded-[28px] overflow-hidden border border-black/8 shadow-[0_24px_60px_rgba(13,17,23,0.1)]">
               <img
-                src="/images/deluxe-patient-suite.jpg"
-                alt="Index Hospital Deluxe Patient Recovery Suite"
-                className="w-full h-[280px] sm:h-[400px] lg:h-[460px] object-cover"
+                src="/official/hero/doctor-patient.jpg"
+                alt="Doctor interacting warmly with patient at Index Hospital"
+                className="w-full h-[280px] sm:h-[400px] lg:h-[460px] object-cover object-top"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#0D1117]/70 via-transparent to-transparent" />
-              <div className="absolute bottom-4 left-4 right-4 sm:bottom-6 sm:left-6 sm:right-6 flex items-end justify-between gap-4 text-white">
-                <div>
-                  <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-[#E2C285]">
-                    Patient-Centered Architecture
-                  </p>
-                  <p className="font-serif text-xl sm:text-2xl mt-0.5">
-                    Private suites built for calm recovery
-                  </p>
-                </div>
+              <div className="absolute inset-0 bg-gradient-to-t from-[#0D1117]/75 via-transparent to-transparent" />
+              <div className="absolute bottom-4 left-4 right-4 sm:bottom-6 sm:left-6 sm:right-6 text-white">
+                <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-[#E2C285]">
+                  Strong Doctor–Patient Interaction
+                </p>
+                <p className="font-serif text-xl sm:text-2xl mt-0.5">
+                  Patient-centric, multidisciplinary & evidence-based
+                </p>
               </div>
             </div>
           </motion.div>
+        </div>
+
+        {/* Patient Testimonials Strip from indexhospital.in */}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
+          {TESTIMONIALS.map((t, idx) => (
+            <div
+              key={idx}
+              className="bg-white rounded-3xl p-5 sm:p-6 border border-black/8 flex flex-col justify-between gap-4"
+            >
+              <div className="flex items-start gap-3">
+                <FaQuoteLeft className="text-[#C49B54] text-lg shrink-0 mt-1" />
+                <p className="text-xs sm:text-sm text-[#0D1117]/85 leading-relaxed italic">
+                  “{t.quote}”
+                </p>
+              </div>
+              <div className="pl-7 border-t border-black/5 pt-3 flex items-center justify-between text-xs">
+                <span className="font-bold text-[#0D1117]">{t.author}</span>
+                <span className="text-[#525B66]">{t.role}</span>
+              </div>
+            </div>
+          ))}
         </div>
       </div>
     </section>

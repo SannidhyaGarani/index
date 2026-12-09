@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { FaSearch, FaTimes, FaArrowRight, FaPhoneAlt, FaCalendarAlt } from "react-icons/fa";
-import { DEPARTMENTS, HOSPITAL_INFO, PILLARS } from "../../data/hospitalData";
+import { DEPARTMENTS, DOCTORS, HOSPITAL_INFO, PILLARS } from "../../data/hospitalData";
 
 const SearchModal = ({ isOpen, onClose, onBookDepartment }) => {
   const [query, setQuery] = useState("");
@@ -29,11 +29,19 @@ const SearchModal = ({ isOpen, onClose, onBookDepartment }) => {
       d.procedures.some((p) => p.toLowerCase().includes(q))
   );
 
+  const matchedDoctors = DOCTORS.filter(
+    (doc) =>
+      !q ||
+      doc.name.toLowerCase().includes(q) ||
+      doc.department.toLowerCase().includes(q) ||
+      doc.qualification.toLowerCase().includes(q)
+  );
+
   const matchedPillars = PILLARS.filter(
     (p) => !q || p.title.toLowerCase().includes(q) || p.summary.toLowerCase().includes(q)
   );
 
-  const quickTags = ["Cardiology", "Robotic", "3T MRI", "Stroke", "IVF", "Dialysis"];
+  const quickTags = ["Cardiology", "Neurology", "Dr. Sudhir", "Urology", "IVF", "CT Scan"];
 
   return (
     <AnimatePresence>
@@ -143,6 +151,38 @@ const SearchModal = ({ isOpen, onClose, onBookDepartment }) => {
                 </div>
               )}
 
+              {matchedDoctors.length > 0 && (
+                <div className="space-y-2">
+                  <p className="text-[11px] font-bold uppercase tracking-widest text-[#525B66]">
+                    Specialists ({matchedDoctors.length})
+                  </p>
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                    {matchedDoctors.map((doc) => (
+                      <button
+                        key={doc.name}
+                        type="button"
+                        onClick={() => {
+                          onClose();
+                          onBookDepartment(doc.department);
+                        }}
+                        className="p-3 bg-white rounded-2xl border border-black/8 hover:border-[#8C001A]/40 transition-colors flex items-center gap-3 text-left cursor-pointer"
+                      >
+                        <img
+                          src={doc.image}
+                          alt={doc.name}
+                          className="w-11 h-11 rounded-xl object-cover object-top shrink-0"
+                        />
+                        <div className="min-w-0">
+                          <p className="text-xs font-bold text-[#0D1117] truncate">{doc.name}</p>
+                          <p className="text-[10px] text-[#8C001A] font-semibold truncate">{doc.department}</p>
+                          <p className="text-[10px] text-[#525B66] truncate">{doc.qualification}</p>
+                        </div>
+                      </button>
+                    ))}
+                  </div>
+                </div>
+              )}
+
               {matchedPillars.length > 0 && (
                 <div className="space-y-2">
                   <p className="text-[11px] font-bold uppercase tracking-widest text-[#525B66]">
@@ -166,7 +206,7 @@ const SearchModal = ({ isOpen, onClose, onBookDepartment }) => {
                 </div>
               )}
 
-              {matchedDepartments.length === 0 && matchedPillars.length === 0 && (
+              {matchedDepartments.length === 0 && matchedDoctors.length === 0 && matchedPillars.length === 0 && (
                 <div className="text-center py-8 space-y-3">
                   <p className="font-serif text-2xl text-[#0D1117]">No exact clinical match found</p>
                   <p className="text-xs text-[#525B66]">

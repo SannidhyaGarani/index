@@ -6,7 +6,7 @@ import { DEPARTMENTS } from "../../../data/hospitalData";
 const DepartmentsSection = ({ onOpenBooking }) => {
   const [selectedCategory, setSelectedCategory] = useState("All");
 
-  const categories = ["All", "Cardiac & Neuro", "Surgical", "Diagnostics", "Women & Child", "Specialty Care"];
+  const categories = ["All", "Super Speciality", "Broad Speciality", "Surgical", "Women & Child", "Diagnostics"];
 
   const filtered =
     selectedCategory === "All"
@@ -26,8 +26,8 @@ const DepartmentsSection = ({ onOpenBooking }) => {
               </span>
             </div>
             <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl text-[#0D1117] leading-[1.08] tracking-tight">
-              50+ specialized departments,{" "}
-              <span className="italic text-[#8C001A]">led by senior consultants.</span>
+              Our Medical Departments —{" "}
+              <span className="italic text-[#8C001A]">comprehensive specialized care.</span>
             </h2>
           </div>
 

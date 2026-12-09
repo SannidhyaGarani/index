@@ -20,24 +20,24 @@ const Footer = ({ onOpenBooking }) => {
   const linkGroups = [
     {
       id: "hospital",
-      title: "Hospital",
+      title: "Quick Links",
       links: [
-        { label: "Institutional Overview", href: "#about" },
-        { label: "Accreditations & NABH", href: "#accreditations" },
-        { label: "Care Philosophy", href: "#philosophy" },
-        { label: "Clinical Suites & Gallery", href: "#gallery" },
-        { label: "News & Breakthroughs", href: "#news" },
+        { label: "Mission, Vision & Values", href: "#philosophy" },
+        { label: "Departments & Services", href: "#departments" },
+        { label: "Our Doctors", href: "#doctors" },
+        { label: "Gallery & Facilities", href: "#gallery" },
+        { label: "Latest News & Events", href: "#news" },
       ],
     },
     {
       id: "specialties",
-      title: "Centers of Excellence",
+      title: "Departments",
       links: [
         { label: "Cardiology & Cath Lab", href: "#departments" },
-        { label: "Neurology & Neurosurgery", href: "#departments" },
-        { label: "Orthopedics & Robotics", href: "#departments" },
-        { label: "Oncology & Cancer Care", href: "#departments" },
-        { label: "3T MRI & Diagnostics", href: "#departments" },
+        { label: "Neurology & Brain Care", href: "#departments" },
+        { label: "Orthopaedics & Joint Care", href: "#departments" },
+        { label: "Urology & Kidney Transplant", href: "#departments" },
+        { label: "Radio Diagnosis (MRI / CT)", href: "#departments" },
       ],
     },
   ];
@@ -87,53 +87,41 @@ const Footer = ({ onOpenBooking }) => {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10">
           {/* Brand & Academic Identity (4 cols) */}
           <div className="lg:col-span-4 space-y-5">
-            <div className="flex items-center gap-3">
-              <div className="w-12 h-12 rounded-2xl bg-white p-1.5 flex items-center justify-center shrink-0">
-                <img
-                  src="/logos/image_3.png"
-                  alt="Index Hospital Crest"
-                  className="w-full h-full object-contain"
-                />
-              </div>
-              <div>
-                <h3 className="font-serif text-2xl text-white leading-none">
-                  Index Hospital
-                </h3>
-                <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#C49B54] mt-1">
-                  Super Speciality · Indore
-                </p>
-              </div>
+            <div className="bg-white rounded-2xl px-3.5 py-2.5 inline-flex items-center">
+              <img
+                src={HOSPITAL_INFO.logos.officialWordmark}
+                alt="Index Medical College Hospital & R.C."
+                className="h-11 w-auto object-contain"
+              />
             </div>
 
             <p className="text-xs sm:text-sm text-white/65 leading-relaxed max-w-sm">
-              A 1,000+ bed NABH & NABL accredited tertiary healthcare destination under Malwanchal University,
-              delivering 24×7 emergency trauma, robotic surgery, and compassionate patient care.
+              Index Super Speciality Hospital, Indore delivers NABH & NABL accredited tertiary healthcare,
+              24×7 emergency & trauma care, and compassionate super-speciality treatment.
             </p>
 
             {/* Malwanchal University Crest Pill */}
-            <div className="inline-flex items-center gap-3 bg-white/[0.05] border border-white/10 rounded-2xl p-2.5 pr-4">
+            <div className="inline-flex items-center gap-3 bg-white rounded-2xl px-3 py-2">
               <img
-                src="/logos/image_5.png"
-                alt="Malwanchal University"
-                className="h-9 w-auto object-contain bg-white rounded-lg p-1"
+                src={HOSPITAL_INFO.logos.university}
+                alt="Malwanchal University Indore"
+                className="h-9 w-auto object-contain"
               />
-              <div className="text-[11px] leading-tight">
-                <p className="font-bold text-white">Malwanchal University</p>
-                <p className="text-white/55">Index Group of Institutions</p>
-              </div>
             </div>
 
             {/* Social Links */}
             <div className="flex items-center gap-2 pt-1">
               {[
-                { icon: <FaFacebookF />, label: "Facebook" },
-                { icon: <FaTwitter />, label: "Twitter" },
-                { icon: <FaInstagram />, label: "Instagram" },
-                { icon: <FaYoutube />, label: "YouTube" },
+                { icon: <FaFacebookF />, label: "Facebook", href: HOSPITAL_INFO.socials.facebook },
+                { icon: <FaTwitter />, label: "Twitter", href: HOSPITAL_INFO.socials.twitter },
+                { icon: <FaInstagram />, label: "Instagram", href: HOSPITAL_INFO.socials.instagram },
+                { icon: <FaYoutube />, label: "YouTube", href: HOSPITAL_INFO.socials.youtube },
               ].map((social) => (
                 <a
                   key={social.label}
-                  href="#contact-footer"
+                  href={social.href}
+                  target="_blank"
+                  rel="noreferrer"
                   aria-label={social.label}
                   className="w-9 h-9 rounded-full bg-white/[0.06] hover:bg-[#8C001A] border border-white/10 text-white/80 hover:text-white flex items-center justify-center text-xs transition-colors"
                 >
@@ -238,7 +226,7 @@ const Footer = ({ onOpenBooking }) => {
                   className="flex items-center gap-3 text-xs text-white/75 hover:text-white"
                 >
                   <FaEnvelope className="text-[#C49B54] text-sm shrink-0" />
-                  <span>{HOSPITAL_INFO.email}</span>
+                  <span>{HOSPITAL_INFO.email} · {HOSPITAL_INFO.marketingEmail}</span>
                 </a>
               </div>
             </div>

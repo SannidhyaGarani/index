@@ -15,7 +15,7 @@ import { DEPARTMENTS, HOSPITAL_INFO } from "../../data/hospitalData";
 
 const AppointmentModal = ({ isOpen, onClose, initialDepartment = "" }) => {
   const [visitType, setVisitType] = useState("opd");
-  const [department, setDepartment] = useState(initialDepartment || "Cardiology & Cardiac Sciences");
+  const [department, setDepartment] = useState(initialDepartment || "Department of Cardiology");
   const [dayChoice, setDayChoice] = useState("Today");
   const [slot, setSlot] = useState("10:00 AM – 12:30 PM");
   const [patientName, setPatientName] = useState("");

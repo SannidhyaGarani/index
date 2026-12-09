@@ -5,6 +5,7 @@ import AccreditationSection from "./AccreditationSection";
 import WhyChooseUs from "./WhyChooseUs";
 import PhilosophySection from "./PhilosophySection";
 import DepartmentsSection from "./DepartmentsSection";
+import DoctorsSection from "./DoctorsSection";
 import NewsSection from "./NewsSection";
 import GallerySection from "./GallerySection";
 
@@ -15,6 +16,7 @@ const Home = ({ onOpenBooking }) => {
       <AboutSection onOpenBooking={onOpenBooking} />
       <AccreditationSection />
       <DepartmentsSection onOpenBooking={onOpenBooking} />
+      <DoctorsSection onOpenBooking={onOpenBooking} />
       <WhyChooseUs onOpenBooking={onOpenBooking} />
       <PhilosophySection onOpenBooking={onOpenBooking} />
       <GallerySection />
