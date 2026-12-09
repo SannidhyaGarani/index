@@ -58,6 +58,13 @@ export const NAV_ITEMS = [
     ],
   },
   {
+    id: "doctors",
+    label: "Doctors",
+    href: "#doctors",
+    summary: "Senior specialists with 10+ years of clinical excellence.",
+    subItems: [],
+  },
+  {
     id: "facilities",
     label: "Facilities & Services",
     href: "#pillars",

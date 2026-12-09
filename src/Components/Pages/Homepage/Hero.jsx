@@ -64,7 +64,7 @@ const Hero = ({ onOpenBooking }) => {
           pagination={{ clickable: true, el: ".hero-editorial-pagination" }}
           navigation={{ nextEl: ".hero-next-btn", prevEl: ".hero-prev-btn" }}
           onSlideChange={(swiper) => setActiveIndex(swiper.realIndex)}
-          className="w-full h-[460px] sm:h-[540px] lg:h-[640px]"
+          className="w-full h-[490px] sm:h-[560px] lg:h-[640px]"
         >
           {HERO_SLIDES.map((slide, idx) => (
             <SwiperSlide key={slide.id}>
@@ -79,21 +79,21 @@ const Hero = ({ onOpenBooking }) => {
                 />
 
                 {/* Multi-layered editorial scrim for crisp contrast */}
-                <div className="absolute inset-0 bg-gradient-to-t from-[#0D1117] via-[#0D1117]/60 to-[#0D1117]/25 lg:bg-gradient-to-r lg:from-[#0D1117]/95 lg:via-[#0D1117]/65 lg:to-[#0D1117]/20" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#0D1117] via-[#0D1117]/65 to-[#0D1117]/25 lg:bg-gradient-to-r lg:from-[#0D1117]/95 lg:via-[#0D1117]/65 lg:to-[#0D1117]/20" />
 
                 {/* Content Container */}
-                <div className="relative z-10 max-w-[1400px] mx-auto w-full px-4 sm:px-6 xl:px-8 pb-12 sm:pb-14 lg:pb-0">
-                  <div className="max-w-2xl space-y-4 sm:space-y-5">
+                <div className="relative z-10 max-w-[1400px] mx-auto w-full px-4 sm:px-6 xl:px-8 pb-11 sm:pb-14 lg:pb-0">
+                  <div className="max-w-2xl space-y-3 min-[375px]:space-y-4 sm:space-y-5">
                     {/* Kicker */}
                     <motion.div
                       key={`kicker-${activeIndex}`}
                       initial={{ opacity: 0, y: 10 }}
                       animate={{ opacity: 1, y: 0 }}
                       transition={{ duration: 0.45 }}
-                      className="inline-flex items-center gap-2.5"
+                      className="inline-flex items-center gap-2 sm:gap-2.5"
                     >
-                      <span className="h-[1px] w-6 bg-[#C49B54]" />
-                      <span className="text-[11px] sm:text-xs font-bold uppercase tracking-[0.2em] text-[#C49B54]">
+                      <span className="h-[1px] w-4 sm:w-6 bg-[#C49B54]" />
+                      <span className="text-[10px] min-[375px]:text-[11px] sm:text-xs font-bold uppercase tracking-[0.16em] sm:tracking-[0.2em] text-[#C49B54]">
                         {slide.kicker}
                       </span>
                     </motion.div>
@@ -104,7 +104,7 @@ const Hero = ({ onOpenBooking }) => {
                       initial={{ opacity: 0, y: 16 }}
                       animate={{ opacity: 1, y: 0 }}
                       transition={{ duration: 0.55, delay: 0.06 }}
-                      className="font-serif text-[36px] leading-[1.04] sm:text-5xl lg:text-[64px] text-white tracking-tight"
+                      className="font-serif text-[30px] min-[375px]:text-[35px] leading-[1.06] sm:text-5xl lg:text-[64px] text-white tracking-tight"
                     >
                       {slide.headline}{" "}
                       <span className="italic text-[#E2C285] font-normal block sm:inline">
@@ -118,7 +118,7 @@ const Hero = ({ onOpenBooking }) => {
                       initial={{ opacity: 0, y: 16 }}
                       animate={{ opacity: 1, y: 0 }}
                       transition={{ duration: 0.55, delay: 0.12 }}
-                      className="text-xs sm:text-sm lg:text-base text-white/80 leading-relaxed max-w-xl"
+                      className="text-xs sm:text-sm lg:text-base text-white/85 leading-relaxed max-w-xl line-clamp-3 sm:line-clamp-none"
                     >
                       {slide.description}
                     </motion.p>
@@ -129,12 +129,12 @@ const Hero = ({ onOpenBooking }) => {
                       initial={{ opacity: 0, y: 14 }}
                       animate={{ opacity: 1, y: 0 }}
                       transition={{ duration: 0.5, delay: 0.18 }}
-                      className="flex flex-wrap items-center gap-3 pt-1"
+                      className="flex flex-wrap items-center gap-2.5 sm:gap-3 pt-1"
                     >
                       <button
                         type="button"
                         onClick={() => onOpenBooking?.("")}
-                        className="min-h-[46px] px-6 rounded-full bg-[#8C001A] hover:bg-[#A60020] text-white text-xs sm:text-sm font-bold inline-flex items-center gap-2.5 shadow-xl shadow-black/30 transition-all cursor-pointer"
+                        className="min-h-[44px] sm:min-h-[46px] px-5 sm:px-6 rounded-full bg-[#8C001A] hover:bg-[#A60020] text-white text-xs sm:text-sm font-bold inline-flex items-center gap-2 sm:gap-2.5 shadow-xl shadow-black/30 transition-all cursor-pointer"
                       >
                         <FaCalendarAlt className="text-[#C49B54] text-xs" />
                         <span>Book Consultation</span>
@@ -143,7 +143,7 @@ const Hero = ({ onOpenBooking }) => {
 
                       <a
                         href={HOSPITAL_INFO.emergencyTel}
-                        className="min-h-[46px] px-5 rounded-full bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/20 text-white text-xs sm:text-sm font-semibold inline-flex items-center gap-2 transition-all"
+                        className="min-h-[44px] sm:min-h-[46px] px-4 sm:px-5 rounded-full bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/20 text-white text-xs sm:text-sm font-semibold inline-flex items-center gap-2 transition-all"
                       >
                         <FaPhoneAlt className="text-[#C49B54] text-xs" />
                         <span className="tabular-nums">24×7: {HOSPITAL_INFO.emergencyDisplay}</span>
@@ -155,6 +155,11 @@ const Hero = ({ onOpenBooking }) => {
             </SwiperSlide>
           ))}
         </Swiper>
+
+        {/* Mobile Slide Indicators (< lg) */}
+        <div className="lg:hidden absolute bottom-3 left-4 right-4 z-20 flex items-center justify-center pointer-events-none">
+          <div className="hero-editorial-pagination flex items-center gap-2 pointer-events-auto" />
+        </div>
 
         {/* Desktop Floating Glass Metric & Controls Bar */}
         <div className="hidden lg:flex items-center justify-between max-w-[1400px] mx-auto px-6 xl:px-8 absolute bottom-7 left-0 right-0 z-20 pointer-events-none">
@@ -204,21 +209,21 @@ const Hero = ({ onOpenBooking }) => {
       </div>
 
       {/* ================= MOBILE-FIRST INSTANT CARE TRIAGE BAR (< lg) ================= */}
-      <div className="lg:hidden bg-[#FAF8F5] px-4 pt-4 pb-2">
-        <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+      <div className="lg:hidden bg-[#FAF8F5] px-3 min-[375px]:px-4 pt-3.5 pb-2">
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 min-[375px]:gap-2.5">
           {mobileQuickActions.map((item) =>
             item.onClick ? (
               <button
                 key={item.label}
                 type="button"
                 onClick={item.onClick}
-                className="p-3.5 rounded-2xl bg-[#8C001A] text-white text-left flex items-center gap-3 shadow-md shadow-[#8C001A]/15 active:scale-[0.98] transition-transform cursor-pointer"
+                className="p-3 min-[375px]:p-3.5 rounded-2xl bg-[#8C001A] text-white text-left flex items-center gap-2.5 min-[375px]:gap-3 shadow-md shadow-[#8C001A]/15 active:scale-[0.98] transition-transform cursor-pointer"
               >
-                <div className="w-9 h-9 rounded-xl bg-white/15 text-[#E2C285] flex items-center justify-center text-sm shrink-0">
+                <div className="w-8 h-8 min-[375px]:w-9 min-[375px]:h-9 rounded-xl bg-white/15 text-[#E2C285] flex items-center justify-center text-xs min-[375px]:text-sm shrink-0">
                   {item.icon}
                 </div>
                 <div className="min-w-0">
-                  <p className="text-xs font-bold leading-tight">{item.label}</p>
+                  <p className="text-[11px] min-[375px]:text-xs font-bold leading-tight">{item.label}</p>
                   <p className="text-[10px] text-white/75 truncate mt-0.5">{item.sub}</p>
                 </div>
               </button>
@@ -226,13 +231,13 @@ const Hero = ({ onOpenBooking }) => {
               <a
                 key={item.label}
                 href={item.href}
-                className="p-3.5 rounded-2xl bg-white border border-black/8 text-[#0D1117] text-left flex items-center gap-3 shadow-2xs active:scale-[0.98] transition-transform"
+                className="p-3 min-[375px]:p-3.5 rounded-2xl bg-white border border-black/8 text-[#0D1117] text-left flex items-center gap-2.5 min-[375px]:gap-3 shadow-2xs active:scale-[0.98] transition-transform"
               >
-                <div className="w-9 h-9 rounded-xl bg-[#FAF8F5] border border-black/6 text-[#8C001A] flex items-center justify-center text-sm shrink-0">
+                <div className="w-8 h-8 min-[375px]:w-9 min-[375px]:h-9 rounded-xl bg-[#FAF8F5] border border-black/6 text-[#8C001A] flex items-center justify-center text-xs min-[375px]:text-sm shrink-0">
                   {item.icon}
                 </div>
                 <div className="min-w-0">
-                  <p className="text-xs font-bold leading-tight">{item.label}</p>
+                  <p className="text-[11px] min-[375px]:text-xs font-bold leading-tight">{item.label}</p>
                   <p className="text-[10px] text-[#525B66] truncate mt-0.5 tabular-nums">{item.sub}</p>
                 </div>
               </a>

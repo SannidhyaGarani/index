@@ -1,10 +1,19 @@
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { FaArrowRight, FaTimes, FaCalendarAlt } from "react-icons/fa";
 import { NEWS_STORIES } from "../../../data/hospitalData";
 
 const NewsSection = ({ onOpenBooking }) => {
   const [selectedStory, setSelectedStory] = useState(null);
+
+  useEffect(() => {
+    if (!selectedStory) return;
+    const onKey = (e) => {
+      if (e.key === "Escape") setSelectedStory(null);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [selectedStory]);
 
   const leadStory = NEWS_STORIES[0];
   const secondaryStories = NEWS_STORIES.slice(1);
@@ -107,6 +116,9 @@ const NewsSection = ({ onOpenBooking }) => {
       <AnimatePresence>
         {selectedStory && (
           <motion.div
+            role="dialog"
+            aria-modal="true"
+            aria-label={selectedStory.title}
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}

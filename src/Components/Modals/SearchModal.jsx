@@ -11,13 +11,18 @@ const SearchModal = ({ isOpen, onClose, onBookDepartment }) => {
     if (isOpen) {
       setTimeout(() => inputRef.current?.focus(), 80);
       document.body.style.overflow = "hidden";
+      const onKey = (e) => {
+        if (e.key === "Escape") onClose();
+      };
+      window.addEventListener("keydown", onKey);
+      return () => {
+        document.body.style.overflow = "";
+        window.removeEventListener("keydown", onKey);
+      };
     } else {
       document.body.style.overflow = "";
     }
-    return () => {
-      document.body.style.overflow = "";
-    };
-  }, [isOpen]);
+  }, [isOpen, onClose]);
 
   const q = query.trim().toLowerCase();
 
@@ -47,6 +52,9 @@ const SearchModal = ({ isOpen, onClose, onBookDepartment }) => {
     <AnimatePresence>
       {isOpen && (
         <motion.div
+          role="dialog"
+          aria-modal="true"
+          aria-label="Search Index Hospital"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
@@ -163,7 +171,7 @@ const SearchModal = ({ isOpen, onClose, onBookDepartment }) => {
                         type="button"
                         onClick={() => {
                           onClose();
-                          onBookDepartment(doc.department);
+                          onBookDepartment(doc.department, doc.name);
                         }}
                         className="p-3 bg-white rounded-2xl border border-black/8 hover:border-[#8C001A]/40 transition-colors flex items-center gap-3 text-left cursor-pointer"
                       >

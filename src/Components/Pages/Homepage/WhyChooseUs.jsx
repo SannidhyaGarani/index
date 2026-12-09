@@ -112,17 +112,17 @@ const WhyChooseUs = ({ onOpenBooking }) => {
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#0D1117] via-[#0D1117]/30 to-transparent" />
 
-                  <div className="absolute bottom-4 left-5 right-5 flex items-end justify-between gap-4">
-                    <div>
+                  <div className="absolute bottom-3.5 left-4 right-4 sm:bottom-4 sm:left-5 sm:right-5 flex flex-col items-start min-[400px]:flex-row min-[400px]:items-end justify-between gap-2.5 sm:gap-4">
+                    <div className="min-w-0">
                       <span className="text-[10px] font-bold uppercase tracking-[0.18em] text-[#C49B54]">
                         {current.badge}
                       </span>
-                      <h3 className="font-serif text-2xl sm:text-3xl text-white mt-0.5">
+                      <h3 className="font-serif text-xl min-[375px]:text-2xl sm:text-3xl text-white mt-0.5 leading-tight">
                         {current.title}
                       </h3>
                     </div>
-                    <div className="bg-[#0D1117]/85 backdrop-blur-md border border-white/15 rounded-2xl px-4 py-2.5 text-right shrink-0">
-                      <p className="font-serif text-2xl sm:text-3xl text-[#E2C285] tabular-nums leading-none">
+                    <div className="bg-[#0D1117]/85 backdrop-blur-md border border-white/15 rounded-2xl px-3.5 py-2 sm:px-4 sm:py-2.5 min-[400px]:text-right shrink-0">
+                      <p className="font-serif text-xl sm:text-3xl text-[#E2C285] tabular-nums leading-none">
                         {current.metric}
                       </p>
                       <p className="text-[10px] text-white/70 mt-1">{current.metricLabel}</p>

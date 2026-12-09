@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { FaExpand, FaTimes, FaChevronLeft, FaChevronRight } from "react-icons/fa";
 import { CAMPUS_GALLERY } from "../../../data/hospitalData";
@@ -7,6 +7,21 @@ const GallerySection = () => {
   const [lightboxIdx, setLightboxIdx] = useState(null);
 
   const openItem = lightboxIdx !== null ? CAMPUS_GALLERY[lightboxIdx] : null;
+
+  useEffect(() => {
+    if (lightboxIdx === null) return;
+    const onKey = (e) => {
+      if (e.key === "Escape") setLightboxIdx(null);
+      if (e.key === "ArrowLeft") {
+        setLightboxIdx((i) => (i === 0 ? CAMPUS_GALLERY.length - 1 : i - 1));
+      }
+      if (e.key === "ArrowRight") {
+        setLightboxIdx((i) => (i === CAMPUS_GALLERY.length - 1 ? 0 : i + 1));
+      }
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [lightboxIdx]);
 
   const prev = (e) => {
     e.stopPropagation();
@@ -83,6 +98,9 @@ const GallerySection = () => {
       <AnimatePresence>
         {openItem && (
           <motion.div
+            role="dialog"
+            aria-modal="true"
+            aria-label={openItem.title}
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}

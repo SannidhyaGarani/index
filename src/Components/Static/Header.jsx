@@ -35,12 +35,16 @@ const Header = ({ onOpenBooking, onOpenSearch }) => {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  // Keyboard shortcut Cmd/Ctrl + K for clinical search
+  // Keyboard shortcut Cmd/Ctrl + K for clinical search & Escape to close mobile menu
   useEffect(() => {
     const onKeyDown = (e) => {
       if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
         e.preventDefault();
         onOpenSearch?.();
+      }
+      if (e.key === "Escape") {
+        setMobileMenuOpen(false);
+        setActiveDesktopMenu(null);
       }
     };
     window.addEventListener("keydown", onKeyDown);
@@ -116,14 +120,29 @@ const Header = ({ onOpenBooking, onOpenSearch }) => {
               : "bg-[#FAF8F5]/95 backdrop-blur-md border-black/8"
           }`}
         >
-          <div className="max-w-[1400px] mx-auto px-4 sm:px-6 xl:px-8 h-16 lg:h-[74px] flex items-center justify-between gap-4">
+          <div className="max-w-[1400px] mx-auto px-3 min-[375px]:px-4 sm:px-6 xl:px-8 h-16 lg:h-[74px] flex items-center justify-between gap-2 min-[375px]:gap-3 sm:gap-4">
             {/* Brand Signature */}
-            <a href="#" className="flex items-center gap-2.5 sm:gap-3 group shrink-0">
+            <a href="#" className="flex items-center gap-2 min-[375px]:gap-2.5 sm:gap-3 group shrink-0 min-w-0">
+              <div className="w-9 h-9 min-[375px]:w-10 min-[375px]:h-10 lg:w-11 lg:h-11 rounded-xl min-[375px]:rounded-2xl bg-white border border-black/8 shadow-xs flex items-center justify-center p-1 group-hover:border-[#8C001A]/35 transition-colors shrink-0">
                 <img
-                  src={HOSPITAL_INFO.logos.officialWordmark}
-                  alt="Index Medical College Hospital & R.C."
-                  className="h-9 sm:h-10 lg:h-11 w-auto object-contain"
+                  src="/logos/image_3.png"
+                  alt="Index Super Speciality Hospital"
+                  className="w-full h-full object-contain"
                 />
+              </div>
+              <div className="flex flex-col min-w-0">
+                <div className="flex items-baseline gap-1 min-[375px]:gap-1.5">
+                  <span className="font-serif text-lg min-[375px]:text-xl sm:text-2xl lg:text-[26px] tracking-tight text-[#0D1117] leading-none">
+                    Index
+                  </span>
+                  <span className="text-[9px] min-[375px]:text-[10px] sm:text-[11px] font-bold uppercase tracking-[0.18em] min-[375px]:tracking-[0.22em] text-[#8C001A]">
+                    Hospital
+                  </span>
+                </div>
+                <span className="text-[9px] min-[375px]:text-[10px] text-[#525B66] font-medium tracking-wide leading-none mt-1 truncate">
+                  <span className="hidden min-[375px]:inline">Super Speciality · </span>Indore
+                </span>
+              </div>
             </a>
 
             {/* Desktop Editorial Navigation */}
@@ -140,7 +159,8 @@ const Header = ({ onOpenBooking, onOpenSearch }) => {
                   >
                     <a
                       href={item.href}
-                      className={`px-3.5 py-2 rounded-full text-[13px] font-semibold inline-flex items-center gap-1.5 transition-colors ${
+                      aria-expanded={hasDropdown ? isOpen : undefined}
+                      className={`px-2.5 xl:px-3.5 py-2 rounded-full text-[13px] font-semibold inline-flex items-center gap-1.5 transition-colors whitespace-nowrap ${
                         isOpen
                           ? "bg-[#0D1117] text-white"
                           : "text-[#0D1117]/80 hover:text-[#8C001A] hover:bg-black/[0.03]"
@@ -211,15 +231,15 @@ const Header = ({ onOpenBooking, onOpenSearch }) => {
             </nav>
 
             {/* Desktop Right Actions */}
-            <div className="hidden lg:flex items-center gap-2.5 shrink-0">
+            <div className="hidden lg:flex items-center gap-2 xl:gap-2.5 shrink-0">
               <button
                 type="button"
                 onClick={onOpenSearch}
                 aria-label="Search doctors and departments"
-                className="h-10 px-3.5 rounded-full bg-white border border-black/10 hover:border-black/25 text-[#525B66] hover:text-[#0D1117] text-xs font-medium inline-flex items-center gap-2.5 transition-all cursor-pointer"
+                className="w-10 h-10 xl:w-auto xl:px-3.5 rounded-full bg-white border border-black/10 hover:border-black/25 text-[#525B66] hover:text-[#0D1117] text-xs font-medium inline-flex items-center justify-center gap-2 transition-all cursor-pointer"
               >
                 <FaSearch className="text-[11px] text-[#8C001A]" />
-                <span>Search specialties</span>
+                <span className="hidden xl:inline">Search specialties</span>
                 <kbd className="hidden xl:inline-block px-1.5 py-0.5 text-[10px] font-semibold bg-[#FAF8F5] border border-black/10 rounded text-[#525B66]">
                   ⌘K
                 </kbd>
@@ -228,20 +248,20 @@ const Header = ({ onOpenBooking, onOpenSearch }) => {
               <button
                 type="button"
                 onClick={() => onOpenBooking?.("")}
-                className="h-10 px-5 rounded-full bg-[#8C001A] hover:bg-[#5E0011] text-white text-xs font-bold inline-flex items-center gap-2 shadow-sm shadow-[#8C001A]/20 transition-all cursor-pointer"
+                className="h-10 px-4 xl:px-5 rounded-full bg-[#8C001A] hover:bg-[#5E0011] text-white text-xs font-bold inline-flex items-center gap-2 shadow-sm shadow-[#8C001A]/20 transition-all cursor-pointer whitespace-nowrap"
               >
                 <FaCalendarAlt className="text-[11px] text-[#C49B54]" />
                 <span>Book Appointment</span>
               </button>
             </div>
 
-            {/* Mobile Right Controls (< 1024px) — Clean, Thumb-Friendly */}
-            <div className="flex lg:hidden items-center gap-2 shrink-0">
+            {/* Mobile Right Controls (< 1024px) — Clean, Thumb-Friendly even at 320px */}
+            <div className="flex lg:hidden items-center gap-1.5 min-[375px]:gap-2 shrink-0">
               <button
                 type="button"
                 onClick={onOpenSearch}
                 aria-label="Search hospital"
-                className="w-10 h-10 rounded-full bg-white border border-black/10 text-[#0D1117] flex items-center justify-center active:scale-95 transition-transform cursor-pointer"
+                className="w-9 h-9 min-[375px]:w-10 min-[375px]:h-10 rounded-full bg-white border border-black/10 text-[#0D1117] flex items-center justify-center active:scale-95 transition-transform cursor-pointer"
               >
                 <FaSearch className="text-xs" />
               </button>
@@ -249,7 +269,7 @@ const Header = ({ onOpenBooking, onOpenSearch }) => {
               <a
                 href={HOSPITAL_INFO.emergencyTel}
                 aria-label="Call 24x7 Emergency"
-                className="h-10 px-3 rounded-full bg-[#8C001A] text-white text-[11px] font-bold inline-flex items-center gap-1.5 shadow-sm active:scale-95 transition-transform"
+                className="h-9 min-[375px]:h-10 px-2.5 min-[375px]:px-3 rounded-full bg-[#8C001A] text-white text-[11px] font-bold inline-flex items-center gap-1.5 shadow-sm active:scale-95 transition-transform"
               >
                 <span className="relative flex h-1.5 w-1.5">
                   <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-white opacity-80" />
@@ -262,7 +282,8 @@ const Header = ({ onOpenBooking, onOpenSearch }) => {
                 type="button"
                 onClick={() => setMobileMenuOpen(true)}
                 aria-label="Open menu"
-                className="w-10 h-10 rounded-full bg-[#0D1117] text-white flex items-center justify-center active:scale-95 transition-transform cursor-pointer"
+                aria-expanded={mobileMenuOpen}
+                className="w-9 h-9 min-[375px]:w-10 min-[375px]:h-10 rounded-full bg-[#0D1117] text-white flex items-center justify-center active:scale-95 transition-transform cursor-pointer"
               >
                 <FaBars className="text-sm" />
               </button>
@@ -275,6 +296,9 @@ const Header = ({ onOpenBooking, onOpenSearch }) => {
       <AnimatePresence>
         {mobileMenuOpen && (
           <motion.div
+            role="dialog"
+            aria-modal="true"
+            aria-label="Mobile navigation menu"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
@@ -292,8 +316,14 @@ const Header = ({ onOpenBooking, onOpenSearch }) => {
               {/* Top Brand Bar */}
               <div className="bg-[#0D1117] text-white px-5 py-4 flex items-center justify-between">
                 <div className="flex items-center gap-3">
-                  <div className="bg-white rounded-xl px-2 py-1 flex items-center justify-center">
-                    <img src={HOSPITAL_INFO.logos.officialWordmark} alt="Index Hospital Logo" className="h-7 w-auto object-contain" />
+                  <div className="w-9 h-9 rounded-xl bg-white p-1 flex items-center justify-center">
+                    <img src="/logos/image_3.png" alt="Index Logo" className="w-full h-full object-contain" />
+                  </div>
+                  <div>
+                    <p className="font-serif text-xl leading-none">Index Hospital</p>
+                    <p className="text-[10px] text-[#C49B54] font-semibold tracking-wider uppercase mt-0.5">
+                      Super Speciality · Indore
+                    </p>
                   </div>
                 </div>
                 <button
@@ -379,6 +409,7 @@ const Header = ({ onOpenBooking, onOpenSearch }) => {
                         {hasSub ? (
                           <button
                             type="button"
+                            aria-expanded={expanded}
                             onClick={() => setActiveMobileAccordion(expanded ? null : item.id)}
                             className="w-full px-4 py-3.5 flex items-center justify-between text-left cursor-pointer"
                           >

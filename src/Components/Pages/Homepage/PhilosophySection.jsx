@@ -58,13 +58,19 @@ const PhilosophySection = ({ onOpenBooking }) => {
 
             {/* Segmented Tab Control */}
             <div className="space-y-3">
-              <div className="inline-flex p-1 rounded-full bg-white border border-black/8">
+              <div
+                role="tablist"
+                aria-label="Hospital core values"
+                className="grid grid-cols-3 w-full sm:w-auto sm:inline-flex p-1 rounded-full bg-white border border-black/8"
+              >
                 {values.map((v) => (
                   <button
                     key={v.name}
                     type="button"
+                    role="tab"
+                    aria-selected={activeTab === v.name}
                     onClick={() => setActiveTab(v.name)}
-                    className={`min-h-[38px] px-4 sm:px-5 rounded-full text-xs font-bold transition-all cursor-pointer ${
+                    className={`min-h-[38px] px-2.5 sm:px-5 rounded-full text-xs font-bold transition-all cursor-pointer text-center ${
                       activeTab === v.name
                         ? "bg-[#0D1117] text-white shadow-xs"
                         : "text-[#525B66] hover:text-[#0D1117]"

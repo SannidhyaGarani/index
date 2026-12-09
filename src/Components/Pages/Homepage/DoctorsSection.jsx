@@ -24,10 +24,10 @@ const DoctorsSection = ({ onOpenBooking }) => {
 
           <button
             type="button"
-            onClick={() => onOpenBooking?.("")}
-            className="self-start sm:self-auto min-h-[42px] px-5 rounded-full bg-[#FAF8F5] hover:bg-[#0D1117] text-[#0D1117] hover:text-white border border-black/10 text-xs font-bold inline-flex items-center gap-2 transition-colors cursor-pointer shrink-0"
+            onClick={() => onOpenBooking?.("", "")}
+            className="group self-start sm:self-auto min-h-[42px] px-5 rounded-full bg-[#FAF8F5] hover:bg-[#0D1117] text-[#0D1117] hover:text-white border border-black/10 text-xs font-bold inline-flex items-center gap-2 transition-colors cursor-pointer shrink-0"
           >
-            <FaUserMd className="text-[#8C001A] group-hover:text-white" />
+            <FaUserMd className="text-[#8C001A] group-hover:text-[#E2C285] transition-colors" />
             <span>Book With Any Specialist</span>
           </button>
         </div>
@@ -67,7 +67,7 @@ const DoctorsSection = ({ onOpenBooking }) => {
               <div className="px-4 sm:px-5 pb-4 sm:pb-5 pt-2 border-t border-black/5">
                 <button
                   type="button"
-                  onClick={() => onOpenBooking?.(doc.department)}
+                  onClick={() => onOpenBooking?.(doc.department, doc.name)}
                   className="w-full min-h-[40px] rounded-xl bg-white hover:bg-[#8C001A] text-[#0D1117] hover:text-white border border-black/10 hover:border-[#8C001A] text-xs font-bold inline-flex items-center justify-center gap-2 transition-colors cursor-pointer"
                 >
                   <FaCalendarAlt className="text-[10px] text-[#C49B54]" />

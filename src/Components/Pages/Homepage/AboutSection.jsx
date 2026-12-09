@@ -47,8 +47,8 @@ const AboutSection = ({ onOpenBooking }) => {
               <div className="absolute inset-0 bg-gradient-to-t from-[#0D1117]/85 via-transparent to-transparent" />
 
               {/* Bottom Campus Badge & Virtual Tour Trigger */}
-              <div className="absolute bottom-4 left-4 right-4 sm:bottom-6 sm:left-6 sm:right-6 flex items-end justify-between gap-3">
-                <div className="bg-white/95 backdrop-blur-md rounded-2xl px-4 py-3 border border-white/40 shadow-lg max-w-[255px]">
+              <div className="absolute bottom-3 left-3 right-3 sm:bottom-6 sm:left-6 sm:right-6 flex flex-col items-start min-[420px]:flex-row min-[420px]:items-end justify-between gap-2.5 sm:gap-3">
+                <div className="bg-white/95 backdrop-blur-md rounded-2xl px-3.5 py-2.5 sm:px-4 sm:py-3 border border-white/40 shadow-lg max-w-[255px]">
                   <p className="text-[10px] font-bold uppercase tracking-[0.16em] text-[#8C001A]">
                     Near Khudel · Nemawar Road
                   </p>
@@ -60,7 +60,7 @@ const AboutSection = ({ onOpenBooking }) => {
                 <button
                   type="button"
                   onClick={() => setTourOpen(true)}
-                  className="h-12 px-4 sm:px-5 rounded-full bg-[#0D1117]/90 hover:bg-[#8C001A] text-white backdrop-blur-md border border-white/20 flex items-center gap-2.5 text-xs font-bold shadow-lg transition-colors cursor-pointer shrink-0"
+                  className="h-11 sm:h-12 px-4 sm:px-5 rounded-full bg-[#0D1117]/90 hover:bg-[#8C001A] text-white backdrop-blur-md border border-white/20 flex items-center gap-2 text-xs font-bold shadow-lg transition-colors cursor-pointer shrink-0"
                 >
                   <span className="w-6 h-6 rounded-full bg-[#C49B54] text-[#0D1117] flex items-center justify-center text-[9px]">
                     <FaPlay className="ml-0.5" />
@@ -155,6 +155,9 @@ const AboutSection = ({ onOpenBooking }) => {
       <AnimatePresence>
         {tourOpen && (
           <motion.div
+            role="dialog"
+            aria-modal="true"
+            aria-label="Hospital Virtual Tour"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
