@@ -142,8 +142,9 @@ const Footer = ({ onOpenBooking }) => {
                 >
                   <button
                     type="button"
+                    aria-expanded={isOpen}
                     onClick={() => setOpenSection(isOpen ? null : group.id)}
-                    className="w-full sm:pointer-events-none flex items-center justify-between py-2 sm:py-0 text-left"
+                    className="w-full sm:pointer-events-none flex items-center justify-between py-2 sm:py-0 text-left cursor-pointer"
                   >
                     <h4 className="text-xs font-bold uppercase tracking-[0.18em] text-[#C49B54]">
                       {group.title}
@@ -221,13 +222,18 @@ const Footer = ({ onOpenBooking }) => {
                   <span className="text-xs text-white/70">{HOSPITAL_INFO.opdHours}</span>
                 </div>
 
-                <a
-                  href={`mailto:${HOSPITAL_INFO.email}`}
-                  className="flex items-center gap-3 text-xs text-white/75 hover:text-white"
-                >
-                  <FaEnvelope className="text-[#C49B54] text-sm shrink-0" />
-                  <span>{HOSPITAL_INFO.email} · {HOSPITAL_INFO.marketingEmail}</span>
-                </a>
+                <div className="flex items-start gap-3 text-xs text-white/75">
+                  <FaEnvelope className="text-[#C49B54] text-sm shrink-0 mt-0.5" />
+                  <div className="flex flex-wrap gap-x-2 gap-y-0.5 min-w-0">
+                    <a href={`mailto:${HOSPITAL_INFO.email}`} className="hover:text-white break-all">
+                      {HOSPITAL_INFO.email}
+                    </a>
+                    <span className="text-white/30">·</span>
+                    <a href={`mailto:${HOSPITAL_INFO.marketingEmail}`} className="hover:text-white break-all">
+                      {HOSPITAL_INFO.marketingEmail}
+                    </a>
+                  </div>
+                </div>
               </div>
             </div>
           </div>

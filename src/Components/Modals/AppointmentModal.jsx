@@ -11,11 +11,12 @@ import {
   FaMapMarkerAlt,
   FaArrowRight,
 } from "react-icons/fa";
-import { DEPARTMENTS, HOSPITAL_INFO } from "../../data/hospitalData";
+import { DEPARTMENTS, DOCTORS, HOSPITAL_INFO } from "../../data/hospitalData";
 
-const AppointmentModal = ({ isOpen, onClose, initialDepartment = "" }) => {
+const AppointmentModal = ({ isOpen, onClose, initialDepartment = "", initialDoctor = "" }) => {
   const [visitType, setVisitType] = useState("opd");
   const [department, setDepartment] = useState(initialDepartment || "Department of Cardiology");
+  const [doctor, setDoctor] = useState(initialDoctor || "Any Available Senior Specialist");
   const [dayChoice, setDayChoice] = useState("Today");
   const [slot, setSlot] = useState("10:00 AM – 12:30 PM");
   const [patientName, setPatientName] = useState("");
@@ -26,18 +27,28 @@ const AppointmentModal = ({ isOpen, onClose, initialDepartment = "" }) => {
     if (initialDepartment) {
       setDepartment(initialDepartment);
     }
-  }, [initialDepartment]);
+    if (initialDoctor) {
+      setDoctor(initialDoctor);
+    } else if (isOpen && !initialDoctor) {
+      setDoctor("Any Available Senior Specialist");
+    }
+  }, [initialDepartment, initialDoctor, isOpen]);
 
   useEffect(() => {
     if (isOpen) {
       document.body.style.overflow = "hidden";
+      const onKey = (e) => {
+        if (e.key === "Escape") onClose();
+      };
+      window.addEventListener("keydown", onKey);
+      return () => {
+        document.body.style.overflow = "";
+        window.removeEventListener("keydown", onKey);
+      };
     } else {
       document.body.style.overflow = "";
     }
-    return () => {
-      document.body.style.overflow = "";
-    };
-  }, [isOpen]);
+  }, [isOpen, onClose]);
 
   const handleSubmit = (e) => {
     e.preventDefault();
@@ -65,6 +76,9 @@ const AppointmentModal = ({ isOpen, onClose, initialDepartment = "" }) => {
     <AnimatePresence>
       {isOpen && (
         <motion.div
+          role="dialog"
+          aria-modal="true"
+          aria-label="Schedule Your Visit"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
@@ -120,7 +134,7 @@ const AppointmentModal = ({ isOpen, onClose, initialDepartment = "" }) => {
                     </h4>
                     <p className="text-xs sm:text-sm text-[#525B66] leading-relaxed">
                       Our OPD coordinator will confirm your <strong className="text-[#0D1117]">{department}</strong>{" "}
-                      ({visitType.toUpperCase()}) slot for <strong className="text-[#0D1117]">{dayChoice}, {slot}</strong>{" "}
+                      ({doctor}) slot for <strong className="text-[#0D1117]">{dayChoice}, {slot}</strong>{" "}
                       on <span className="tabular-nums font-semibold text-[#0D1117]">{phone}</span> within 15 minutes.
                     </p>
                   </div>
@@ -175,26 +189,52 @@ const AppointmentModal = ({ isOpen, onClose, initialDepartment = "" }) => {
                     </div>
                   </div>
 
-                  {/* Department */}
-                  <div className="space-y-1.5">
-                    <label htmlFor="appt-dept" className="text-[11px] font-bold uppercase tracking-wider text-[#525B66]">
-                      Medical Specialty
-                    </label>
-                    <select
-                      id="appt-dept"
-                      value={department}
-                      onChange={(e) => setDepartment(e.target.value)}
-                      className="w-full min-h-[46px] bg-white border border-black/12 rounded-xl px-3.5 text-sm font-medium text-[#0D1117] focus:outline-none focus:border-[#8C001A]"
-                    >
-                      {DEPARTMENTS.map((d) => (
-                        <option key={d.id} value={d.name}>
-                          {d.name}
+                  {/* Department & Preferred Doctor */}
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div className="space-y-1.5">
+                      <label htmlFor="appt-dept" className="text-[11px] font-bold uppercase tracking-wider text-[#525B66]">
+                        Medical Specialty
+                      </label>
+                      <select
+                        id="appt-dept"
+                        value={department}
+                        onChange={(e) => setDepartment(e.target.value)}
+                        className="w-full min-h-[46px] bg-white border border-black/12 rounded-xl px-3.5 text-sm font-medium text-[#0D1117] focus:outline-none focus:border-[#8C001A]"
+                      >
+                        {DEPARTMENTS.map((d) => (
+                          <option key={d.id} value={d.name}>
+                            {d.name}
+                          </option>
+                        ))}
+                        <option value="General & Laparoscopic Surgery">
+                          General & Laparoscopic Surgery
                         </option>
-                      ))}
-                      <option value="General Medicine & Preventive Health">
-                        General Medicine & Preventive Health
-                      </option>
-                    </select>
+                        <option value="General Medicine & Preventive Health">
+                          General Medicine & Preventive Health
+                        </option>
+                      </select>
+                    </div>
+
+                    <div className="space-y-1.5">
+                      <label htmlFor="appt-doc" className="text-[11px] font-bold uppercase tracking-wider text-[#525B66]">
+                        Preferred Specialist
+                      </label>
+                      <select
+                        id="appt-doc"
+                        value={doctor}
+                        onChange={(e) => setDoctor(e.target.value)}
+                        className="w-full min-h-[46px] bg-white border border-black/12 rounded-xl px-3.5 text-sm font-medium text-[#0D1117] focus:outline-none focus:border-[#8C001A]"
+                      >
+                        <option value="Any Available Senior Specialist">
+                          Any Available Specialist
+                        </option>
+                        {DOCTORS.map((doc) => (
+                          <option key={doc.name} value={doc.name}>
+                            {doc.name} ({doc.department})
+                          </option>
+                        ))}
+                      </select>
+                    </div>
                   </div>
 
                   {/* Day & Slot */}
