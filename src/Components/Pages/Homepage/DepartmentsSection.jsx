@@ -1,142 +1,133 @@
 import React, { useState } from "react";
 import { motion } from "framer-motion";
-import {
-  FaStethoscope,
-  FaHeartbeat,
-  FaBrain,
-  FaBone,
-  FaEye,
-  FaUserMd,
-  FaArrowRight,
-  FaLungs,
-  FaMicroscope,
-  FaSyringe,
-} from "react-icons/fa";
+import { FaArrowRight, FaCalendarAlt } from "react-icons/fa";
+import { DEPARTMENTS } from "../../../data/hospitalData";
 
-const DepartmentsSection = () => {
+const DepartmentsSection = ({ onOpenBooking }) => {
   const [selectedCategory, setSelectedCategory] = useState("All");
 
-  const categories = [
-    "All",
-    "Urology",
-    "IVF",
-    "Pediatrics",
-    "Dermatology",
-    "ENT",
-    "Eye Care",
-    "Orthopedics",
-    "Neurology",
-  ];
-
-  const departments = [
-    { id: 1, name: "Cardiology Department", category: "Cardiology", icon: <FaHeartbeat /> },
-    { id: 2, name: "ENT Department", category: "ENT", icon: <FaStethoscope /> },
-    { id: 3, name: "General Medicine", category: "All", icon: <FaUserMd /> },
-    { id: 4, name: "Neurology Department", category: "Neurology", icon: <FaBrain /> },
-    { id: 5, name: "Orthopedics Department", category: "Orthopedics", icon: <FaBone /> },
-    { id: 6, name: "Ophthalmology Department", category: "Eye Care", icon: <FaEye /> },
-    { id: 7, name: "Dermatology Department", category: "Dermatology", icon: <FaMicroscope /> },
-    { id: 8, name: "Urology Department", category: "Urology", icon: <FaSyringe /> },
-  ];
+  const categories = ["All", "Cardiac & Neuro", "Surgical", "Diagnostics", "Women & Child", "Specialty Care"];
 
   const filtered =
     selectedCategory === "All"
-      ? departments
-      : departments.filter(
-          (d) => d.category.toLowerCase() === selectedCategory.toLowerCase() || d.name.toLowerCase().includes(selectedCategory.toLowerCase())
-        );
+      ? DEPARTMENTS
+      : DEPARTMENTS.filter((d) => d.category === selectedCategory);
 
   return (
-    <section id="departments" className="w-full bg-gradient-to-b from-gray-50 via-white to-gray-50 py-12 md:py-16 font-sans relative overflow-hidden">
-      
-      {/* Background Orbs */}
-      <div className="absolute top-1/3 left-10 w-96 h-96 bg-red-100/30 rounded-full blur-3xl pointer-events-none" />
-
-      <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10 space-y-10">
-        
-        {/* ================= COMMON PREMIUM SECTION TITLE ================= */}
-        <div className="flex flex-col items-center justify-center text-center space-y-2">
-          <div className="flex items-center gap-3">
-            <span className="h-[1.5px] w-10 sm:w-16 bg-gradient-to-r from-transparent to-[#A50000]" />
-            <span className="inline-flex items-center gap-1.5 bg-red-50 border border-red-200/80 px-3.5 py-1 rounded-full text-[#A50000] text-[11px] font-black tracking-widest uppercase shadow-2xs">
-              <FaStethoscope className="text-xs" />
-              <span>SPECIALITIES & SERVICES</span>
-            </span>
-            <span className="h-[1.5px] w-10 sm:w-16 bg-gradient-to-l from-transparent to-[#A50000]" />
+    <section id="departments" className="w-full bg-[#FAF8F5] py-14 sm:py-20 lg:py-24 font-sans">
+      <div className="max-w-[1400px] mx-auto px-4 sm:px-6 xl:px-8 space-y-8 sm:space-y-10">
+        {/* Section Header */}
+        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-5">
+          <div className="space-y-2 max-w-2xl">
+            <div className="inline-flex items-center gap-2.5">
+              <span className="h-[1px] w-6 bg-[#8C001A]" />
+              <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#8C001A]">
+                Centers of Excellence
+              </span>
+            </div>
+            <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl text-[#0D1117] leading-[1.08] tracking-tight">
+              50+ specialized departments,{" "}
+              <span className="italic text-[#8C001A]">led by senior consultants.</span>
+            </h2>
           </div>
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black font-serif text-gray-900 tracking-tight leading-tight uppercase">
-            OUR MEDICAL <span className="text-[#A50000]">DEPARTMENTS</span>
-          </h2>
-          <p className="text-xs sm:text-sm text-gray-600 font-medium max-w-xl mx-auto leading-relaxed">
-            Index Super Speciality Hospital provides advanced medical care through a wide range of specialized clinical departments.
-          </p>
+
+          {/* Horizontal Scrollable Category Filter Pills (Mobile-Optimized!) */}
+          <div className="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1 -mx-4 px-4 sm:mx-0 sm:px-0">
+            {categories.map((cat) => (
+              <button
+                key={cat}
+                type="button"
+                onClick={() => setSelectedCategory(cat)}
+                className={`shrink-0 min-h-[38px] px-4 rounded-full text-xs font-semibold transition-all cursor-pointer border ${
+                  selectedCategory === cat
+                    ? "bg-[#0D1117] text-white border-[#0D1117] shadow-sm"
+                    : "bg-white text-[#525B66] border-black/10 hover:border-[#8C001A]/40 hover:text-[#0D1117]"
+                }`}
+              >
+                {cat}
+              </button>
+            ))}
+          </div>
         </div>
 
-        {/* ================= INTERACTIVE CATEGORY FILTER PILLS ================= */}
-        <div className="flex items-center justify-center flex-wrap gap-2 max-w-3xl mx-auto">
-          {categories.map((cat) => (
-            <button
-              key={cat}
-              onClick={() => setSelectedCategory(cat)}
-              className={`px-4 py-1.5 rounded-full text-xs font-bold transition-all cursor-pointer border ${
-                selectedCategory === cat
-                  ? "bg-[#A50000] text-white border-[#A50000] shadow-md scale-105"
-                  : "bg-white text-gray-700 border-gray-200 hover:bg-red-50 hover:text-[#A50000] hover:border-red-200"
-              }`}
-            >
-              {cat}
-            </button>
-          ))}
-        </div>
-
-        {/* ================= 8 DEPARTMENT CARDS GRID (WITH BLANK IMAGE FRAMES) ================= */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        {/* Mobile: Smooth Snap-Scroll Horizontal Deck | Desktop: 4-Col Editorial Grid */}
+        <div className="flex sm:grid sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5 overflow-x-auto no-scrollbar snap-x snap-mandatory -mx-4 px-4 sm:mx-0 sm:px-0 pb-2 sm:pb-0">
           {filtered.map((dept, idx) => (
-            <motion.div
+            <motion.article
               key={dept.id}
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 0, y: 16 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.4, delay: 0.05 * idx }}
-              whileHover={{ y: -8, boxShadow: "0 20px 25px -5px rgba(165, 0, 0, 0.12)" }}
-              className="bg-white rounded-3xl overflow-hidden border border-gray-200/80 shadow-md hover:border-red-300 transition-all flex flex-col group cursor-pointer"
+              viewport={{ once: true, amount: 0.15 }}
+              transition={{ duration: 0.35, delay: Math.min(idx * 0.04, 0.2) }}
+              className="snap-start shrink-0 w-[80vw] sm:w-auto bg-white rounded-3xl overflow-hidden border border-black/8 shadow-[0_8px_24px_rgba(13,17,23,0.04)] hover:shadow-[0_18px_40px_rgba(13,17,23,0.09)] hover:border-[#8C001A]/25 transition-all flex flex-col justify-between group"
             >
-              {/* Blank Image Placeholder Frame (as requested: "leave images blank") */}
-              <div className="w-full h-40 bg-gradient-to-br from-red-950 via-[#800000] to-gray-900 relative flex items-center justify-center p-4 overflow-hidden">
-                <div className="absolute inset-0 bg-black/20 pointer-events-none" />
-                <div className="w-14 h-14 rounded-2xl bg-white/10 backdrop-blur-md border border-white/20 text-amber-300 text-2xl flex items-center justify-center shadow-lg group-hover:scale-110 group-hover:bg-amber-400 group-hover:text-gray-950 transition-all duration-300">
-                  {dept.icon}
+              {/* Clean Editorial Photography */}
+              <div>
+                <div className="relative h-44 sm:h-48 overflow-hidden bg-[#0D1117]">
+                  <img
+                    src={dept.image}
+                    alt={dept.name}
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#0D1117]/75 via-transparent to-transparent" />
+                  <span className="absolute top-3 left-3 bg-white/95 backdrop-blur-md text-[#0D1117] text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full shadow-xs">
+                    {dept.leadTag}
+                  </span>
+                </div>
+
+                {/* Body */}
+                <div className="p-5 space-y-2.5">
+                  <p className="text-[10px] font-bold uppercase tracking-[0.16em] text-[#8C001A]">
+                    {dept.category}
+                  </p>
+                  <h3 className="font-serif text-xl sm:text-2xl text-[#0D1117] leading-snug group-hover:text-[#8C001A] transition-colors">
+                    {dept.name}
+                  </h3>
+                  <p className="text-xs text-[#525B66] leading-relaxed line-clamp-2">
+                    {dept.description}
+                  </p>
+
+                  {/* Procedures List */}
+                  <div className="flex flex-wrap gap-1.5 pt-1">
+                    {dept.procedures.slice(0, 2).map((proc) => (
+                      <span
+                        key={proc}
+                        className="text-[10px] font-medium text-[#0D1117]/80 bg-[#FAF8F5] border border-black/6 px-2.5 py-1 rounded-full"
+                      >
+                        {proc}
+                      </span>
+                    ))}
+                  </div>
                 </div>
               </div>
 
-              {/* Department Name & Details */}
-              <div className="p-5 text-center flex-1 flex flex-col justify-between space-y-3">
-                <h3 className="font-extrabold text-gray-900 text-sm tracking-wide group-hover:text-[#A50000] transition-colors">
-                  {dept.name}
-                </h3>
-                <span className="block h-[2px] w-8 bg-red-100 mx-auto group-hover:w-16 group-hover:bg-[#A50000] transition-all duration-300" />
-                <span className="text-[11px] font-bold text-[#A50000] flex items-center justify-center gap-1 group-hover:translate-x-1 transition-transform">
-                  <span>Explore Department</span>
-                  <FaArrowRight className="text-[9px]" />
-                </span>
+              {/* Action Footer */}
+              <div className="px-5 pb-5 pt-2 border-t border-black/5 flex items-center justify-between">
+                <button
+                  type="button"
+                  onClick={() => onOpenBooking?.(dept.name)}
+                  className="text-xs font-bold text-[#8C001A] hover:text-[#5E0011] inline-flex items-center gap-1.5 cursor-pointer py-1"
+                >
+                  <FaCalendarAlt className="text-[10px]" />
+                  <span>Book Consultation</span>
+                </button>
+                <button
+                  type="button"
+                  onClick={() => onOpenBooking?.(dept.name)}
+                  aria-label={`Explore ${dept.name}`}
+                  className="w-8 h-8 rounded-full bg-[#FAF8F5] group-hover:bg-[#8C001A] text-[#0D1117] group-hover:text-white flex items-center justify-center transition-colors cursor-pointer"
+                >
+                  <FaArrowRight className="text-[10px]" />
+                </button>
               </div>
-            </motion.div>
+            </motion.article>
           ))}
         </div>
 
-        {/* ================= VIEW ALL DEPARTMENTS CTA ================= */}
-        <div className="text-center pt-2">
-          <motion.a
-            whileHover={{ scale: 1.05 }}
-            whileTap={{ scale: 0.95 }}
-            href="#all-departments"
-            className="inline-flex items-center gap-2 bg-[#A50000] hover:bg-[#800000] text-white font-extrabold text-xs sm:text-sm px-7 py-3 rounded-full shadow-lg hover:shadow-xl transition-all border border-red-700/30 uppercase tracking-wider cursor-pointer"
-          >
-            <span>View All Departments</span>
-            <FaArrowRight className="text-amber-300 text-xs" />
-          </motion.a>
-        </div>
-
+        {/* Mobile Swipe Hint */}
+        <p className="sm:hidden text-center text-[11px] font-medium text-[#525B66]">
+          Swipe horizontally to explore all {filtered.length} clinical centers →
+        </p>
       </div>
     </section>
   );

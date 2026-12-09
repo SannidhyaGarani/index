@@ -1,295 +1,259 @@
 import React, { useState } from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
-import { Autoplay, Pagination, Navigation, EffectFade } from "swiper/modules";
-import { motion, AnimatePresence } from "framer-motion";
-
-// Import Swiper styles
-import "swiper/css";
-import "swiper/css/pagination";
-import "swiper/css/navigation";
-import "swiper/css/effect-fade";
-
+import { Autoplay, EffectFade, Navigation, Pagination } from "swiper/modules";
+import { motion } from "framer-motion";
 import {
   FaCalendarAlt,
   FaPhoneAlt,
-  FaUserMd,
-  FaShieldAlt,
-  FaStethoscope,
   FaArrowRight,
   FaChevronLeft,
   FaChevronRight,
+  FaStethoscope,
+  FaAmbulance,
+  FaMicroscope,
 } from "react-icons/fa";
+import "swiper/css";
+import "swiper/css/effect-fade";
+import "swiper/css/navigation";
+import "swiper/css/pagination";
+import { HERO_SLIDES, HOSPITAL_INFO } from "../../../data/hospitalData";
 
-const Hero = () => {
+const Hero = ({ onOpenBooking }) => {
   const [activeIndex, setActiveIndex] = useState(0);
 
-  const slides = [
+  const mobileQuickActions = [
     {
-      id: 1,
-      image: "/hero/hero1.png",
-      badge: "NABH ACCREDITED SUPER SPECIALITY HOSPITAL",
-      title: "Advanced Medical Expertise, Compassionate Care",
-      highlight: "In Indore",
-      subtitle:
-        "Index Super Speciality Hospital features 1000+ beds, 50+ medical specialties, and state-of-the-art ICU trauma units available 24 hours a day.",
-      stats: [
-        { count: "1000+", label: "Hospital Beds" },
-        { count: "50+", label: "Specialties" },
-        { count: "200+", label: "Specialist Doctors" },
-        { count: "24x7", label: "Emergency Care" },
-      ],
-      primaryCta: { text: "Book Appointment", href: "#book-appointment", icon: <FaCalendarAlt /> },
-      secondaryCta: { text: "Explore Specialties", href: "#departments", icon: <FaArrowRight /> },
+      label: "Book OPD",
+      sub: "Same-day slots",
+      icon: <FaCalendarAlt />,
+      onClick: () => onOpenBooking?.(""),
+      accent: true,
     },
     {
-      id: 2,
-      image: "/hero/hero2.png",
-      badge: "EXPERT MEDICAL TEAM & SPECIALISTS",
-      title: "World-Class Doctors & Surgical Specialists",
-      highlight: "For Your Health",
-      subtitle:
-        "Our team of 200+ top-rated physicians and surgeons deliver comprehensive healthcare using global treatment protocols.",
-      stats: [
-        { count: "200+", label: "Expert Doctors" },
-        { count: "25+", label: "Super Specialties" },
-        { count: "99%", label: "Patient Satisfaction" },
-        { count: "24x7", label: "Consultation" },
-      ],
-      primaryCta: { text: "Find Doctor", href: "#doctors", icon: <FaUserMd /> },
-      secondaryCta: { text: "View Departments", href: "#departments", icon: <FaArrowRight /> },
+      label: "24×7 Trauma",
+      sub: HOSPITAL_INFO.emergencyDisplay,
+      icon: <FaAmbulance />,
+      href: HOSPITAL_INFO.emergencyTel,
     },
     {
-      id: 3,
-      image: "/hero/hero3.png",
-      badge: "24/7 CRITICAL & EMERGENCY TRAUMA CARE",
-      title: "Rapid Emergency & Advanced Cardiac Care",
-      highlight: "Center",
-      subtitle:
-        "Instant ICU response, modern Cath Labs, and expert cardiologists equipped for critical care when every second matters.",
-      stats: [
-        { count: "24/7", label: "Cath Lab Ready" },
-        { count: "100+", label: "ICU Beds" },
-        { count: "< 15m", label: "Trauma Response" },
-        { count: "100%", label: "Dedicated Care" },
-      ],
-      primaryCta: { text: "Call Emergency: 0731-X00000XX", href: "tel:07311000000", icon: <FaPhoneAlt /> },
-      secondaryCta: { text: "Emergency Facilities", href: "#facilities", icon: <FaArrowRight /> },
+      label: "Specialties",
+      sub: "50+ Departments",
+      icon: <FaStethoscope />,
+      href: "#departments",
     },
     {
-      id: 4,
-      image: "/hero/hero4.png",
-      badge: "SURGICAL EXCELLENCE & ROBOTICS",
-      title: "Precision Surgery with Next-Gen Technology",
-      highlight: "& Expertise",
-      subtitle:
-        "Pioneering laparoscopic and minimally invasive surgeries in 15+ modular operation theaters for faster recovery and minimal pain.",
-      stats: [
-        { count: "15+", label: "Modular OTs" },
-        { count: "10k+", label: "Successful Surgeries" },
-        { count: "Fast", label: "Patient Recovery" },
-        { count: "Modern", label: "Robotic Tech" },
-      ],
-      primaryCta: { text: "Consult Specialist", href: "#doctors", icon: <FaStethoscope /> },
-      secondaryCta: { text: "Surgical Departments", href: "#departments", icon: <FaArrowRight /> },
+      label: "3T MRI & Lab",
+      sub: "NABL Accredited",
+      icon: <FaMicroscope />,
+      href: "#gallery",
     },
   ];
 
+  const currentSlide = HERO_SLIDES[activeIndex] || HERO_SLIDES[0];
+
   return (
-    <section className="relative w-full overflow-hidden bg-gray-950 font-sans">
-      {/* ================= HERO SWIPER SLIDER WITH FRAMER MOTION ANIMATIONS ================= */}
-      <Swiper
-        modules={[Autoplay, Pagination, Navigation, EffectFade]}
-        effect="fade"
-        speed={900}
-        autoplay={{
-          delay: 5500,
-          disableOnInteraction: false,
-        }}
-        pagination={{
-          clickable: true,
-          el: ".custom-swiper-pagination",
-        }}
-        navigation={{
-          nextEl: ".custom-swiper-next",
-          prevEl: ".custom-swiper-prev",
-        }}
-        loop={true}
-        onSlideChange={(swiper) => setActiveIndex(swiper.realIndex)}
-        className="w-full min-h-[480px] md:min-h-[520px] lg:min-h-[550px] hero-swiper"
-      >
-        {slides.map((slide, index) => (
-          <SwiperSlide key={slide.id}>
-            <div className="w-full min-h-[480px] md:min-h-[520px] lg:min-h-[550px] relative flex items-center justify-center py-10 md:py-14 overflow-hidden">
-              
-              {/* Background Hero Image with Zoom effect */}
-              <div
-                className="absolute inset-0 bg-cover bg-center transition-transform duration-1000 scale-105"
-                style={{ backgroundImage: `url(${slide.image})` }}
-              />
+    <section className="relative w-full bg-[#0D1117] font-sans overflow-hidden">
+      {/* ================= CINEMATIC HERO SLIDER ================= */}
+      <div className="relative">
+        <Swiper
+          modules={[Autoplay, EffectFade, Navigation, Pagination]}
+          effect="fade"
+          speed={950}
+          autoplay={{ delay: 6000, disableOnInteraction: false }}
+          loop={true}
+          pagination={{ clickable: true, el: ".hero-editorial-pagination" }}
+          navigation={{ nextEl: ".hero-next-btn", prevEl: ".hero-prev-btn" }}
+          onSlideChange={(swiper) => setActiveIndex(swiper.realIndex)}
+          className="w-full h-[460px] sm:h-[540px] lg:h-[640px]"
+        >
+          {HERO_SLIDES.map((slide, idx) => (
+            <SwiperSlide key={slide.id}>
+              <div className="relative w-full h-full flex items-end lg:items-center">
+                {/* Architectural / Clinical Background Image with gentle scale */}
+                <img
+                  src={slide.image}
+                  alt={slide.kicker}
+                  className={`absolute inset-0 w-full h-full object-cover object-center transition-transform duration-[6500ms] ease-out ${
+                    activeIndex === idx ? "scale-105" : "scale-100"
+                  }`}
+                />
 
-              {/* Lighter Gradient Overlay for Crisp Image & Text Readability */}
-              <div className="absolute inset-0 bg-gradient-to-r from-black/90 via-black/55 to-black/35" />
+                {/* Multi-layered editorial scrim for crisp contrast */}
+                <div className="absolute inset-0 bg-gradient-to-t from-[#0D1117] via-[#0D1117]/60 to-[#0D1117]/25 lg:bg-gradient-to-r lg:from-[#0D1117]/95 lg:via-[#0D1117]/65 lg:to-[#0D1117]/20" />
 
-              {/* Slide Content Grid */}
-              <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 w-full z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-                
-                {/* Left Animated Text Column */}
-                <div className="lg:col-span-7 text-white space-y-3 md:space-y-4 text-center lg:text-left">
-                  
-                  {/* Accreditation Badge */}
-                  <AnimatePresence mode="wait">
-                    {activeIndex === index && (
-                      <motion.div
-                        initial={{ opacity: 0, y: -20 }}
-                        animate={{ opacity: 1, y: 0 }}
-                        transition={{ duration: 0.5, delay: 0.1 }}
-                        className="inline-flex items-center gap-2 bg-amber-400/20 border border-amber-400/40 px-3.5 py-1.5 rounded-full text-amber-300 text-[11px] font-black tracking-widest uppercase shadow-md backdrop-blur-md"
+                {/* Content Container */}
+                <div className="relative z-10 max-w-[1400px] mx-auto w-full px-4 sm:px-6 xl:px-8 pb-12 sm:pb-14 lg:pb-0">
+                  <div className="max-w-2xl space-y-4 sm:space-y-5">
+                    {/* Kicker */}
+                    <motion.div
+                      key={`kicker-${activeIndex}`}
+                      initial={{ opacity: 0, y: 10 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      transition={{ duration: 0.45 }}
+                      className="inline-flex items-center gap-2.5"
+                    >
+                      <span className="h-[1px] w-6 bg-[#C49B54]" />
+                      <span className="text-[11px] sm:text-xs font-bold uppercase tracking-[0.2em] text-[#C49B54]">
+                        {slide.kicker}
+                      </span>
+                    </motion.div>
+
+                    {/* Editorial Display Headline */}
+                    <motion.h1
+                      key={`title-${activeIndex}`}
+                      initial={{ opacity: 0, y: 16 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      transition={{ duration: 0.55, delay: 0.06 }}
+                      className="font-serif text-[36px] leading-[1.04] sm:text-5xl lg:text-[64px] text-white tracking-tight"
+                    >
+                      {slide.headline}{" "}
+                      <span className="italic text-[#E2C285] font-normal block sm:inline">
+                        {slide.italicAccent}
+                      </span>
+                    </motion.h1>
+
+                    {/* Concise Copy */}
+                    <motion.p
+                      key={`desc-${activeIndex}`}
+                      initial={{ opacity: 0, y: 16 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      transition={{ duration: 0.55, delay: 0.12 }}
+                      className="text-xs sm:text-sm lg:text-base text-white/80 leading-relaxed max-w-xl"
+                    >
+                      {slide.description}
+                    </motion.p>
+
+                    {/* Action Row */}
+                    <motion.div
+                      key={`cta-${activeIndex}`}
+                      initial={{ opacity: 0, y: 14 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      transition={{ duration: 0.5, delay: 0.18 }}
+                      className="flex flex-wrap items-center gap-3 pt-1"
+                    >
+                      <button
+                        type="button"
+                        onClick={() => onOpenBooking?.("")}
+                        className="min-h-[46px] px-6 rounded-full bg-[#8C001A] hover:bg-[#A60020] text-white text-xs sm:text-sm font-bold inline-flex items-center gap-2.5 shadow-xl shadow-black/30 transition-all cursor-pointer"
                       >
-                        <FaShieldAlt className="text-amber-300 text-[10px]" />
-                        <span>{slide.badge}</span>
-                      </motion.div>
-                    )}
-                  </AnimatePresence>
+                        <FaCalendarAlt className="text-[#C49B54] text-xs" />
+                        <span>Book Consultation</span>
+                        <FaArrowRight className="text-[10px]" />
+                      </button>
 
-                  {/* Animated Headline */}
-                  <AnimatePresence mode="wait">
-                    {activeIndex === index && (
-                      <motion.h2
-                        initial={{ opacity: 0, y: 25 }}
-                        animate={{ opacity: 1, y: 0 }}
-                        transition={{ duration: 0.6, delay: 0.2 }}
-                        className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-black font-serif leading-tight tracking-tight text-white drop-shadow-lg"
+                      <a
+                        href={HOSPITAL_INFO.emergencyTel}
+                        className="min-h-[46px] px-5 rounded-full bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/20 text-white text-xs sm:text-sm font-semibold inline-flex items-center gap-2 transition-all"
                       >
-                        {slide.title}{" "}
-                        <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-300 via-amber-200 to-amber-400">
-                          {slide.highlight}
-                        </span>
-                      </motion.h2>
-                    )}
-                  </AnimatePresence>
-
-                  {/* Animated Subtitle Paragraph */}
-                  <AnimatePresence mode="wait">
-                    {activeIndex === index && (
-                      <motion.p
-                        initial={{ opacity: 0, y: 20 }}
-                        animate={{ opacity: 1, y: 0 }}
-                        transition={{ duration: 0.6, delay: 0.3 }}
-                        className="text-xs sm:text-sm md:text-base text-gray-200 font-medium leading-relaxed max-w-xl mx-auto lg:mx-0 drop-shadow"
-                      >
-                        {slide.subtitle}
-                      </motion.p>
-                    )}
-                  </AnimatePresence>
-
-                  {/* Animated Action Buttons */}
-                  <AnimatePresence mode="wait">
-                    {activeIndex === index && (
-                      <motion.div
-                        initial={{ opacity: 0, y: 20 }}
-                        animate={{ opacity: 1, y: 0 }}
-                        transition={{ duration: 0.6, delay: 0.4 }}
-                        className="flex flex-wrap items-center justify-center lg:justify-start gap-3 pt-2"
-                      >
-                        <motion.a
-                          whileHover={{ scale: 1.05 }}
-                          whileTap={{ scale: 0.95 }}
-                          href={slide.primaryCta.href}
-                          className="flex items-center gap-2.5 bg-gradient-to-r from-amber-400 via-amber-300 to-amber-500 hover:from-amber-300 hover:to-amber-400 text-gray-950 font-black text-xs px-6 py-3 rounded-xl shadow-xl border border-amber-200 uppercase tracking-wider cursor-pointer"
-                        >
-                          <span className="text-[#8E0000] text-sm">{slide.primaryCta.icon}</span>
-                          <span>{slide.primaryCta.text}</span>
-                        </motion.a>
-
-                        <motion.a
-                          whileHover={{ scale: 1.05 }}
-                          whileTap={{ scale: 0.95 }}
-                          href={slide.secondaryCta.href}
-                          className="flex items-center gap-2 bg-white/15 hover:bg-white/25 text-white font-bold text-xs px-5 py-3 rounded-xl shadow-md backdrop-blur-md border border-white/30 hover:border-white/50 transition-all cursor-pointer"
-                        >
-                          <span>{slide.secondaryCta.text}</span>
-                          <span className="text-[10px]">{slide.secondaryCta.icon}</span>
-                        </motion.a>
-                      </motion.div>
-                    )}
-                  </AnimatePresence>
+                        <FaPhoneAlt className="text-[#C49B54] text-xs" />
+                        <span className="tabular-nums">24×7: {HOSPITAL_INFO.emergencyDisplay}</span>
+                      </a>
+                    </motion.div>
+                  </div>
                 </div>
+              </div>
+            </SwiperSlide>
+          ))}
+        </Swiper>
 
-                {/* Right Column: Animated Stats Cards */}
-                <div className="lg:col-span-5 hidden sm:grid grid-cols-2 gap-3 max-w-md mx-auto lg:max-w-none w-full">
-                  {slide.stats.map((stat, idx) => (
-                    <AnimatePresence key={idx} mode="wait">
-                      {activeIndex === index && (
-                        <motion.div
-                          initial={{ opacity: 0, scale: 0.85 }}
-                          animate={{ opacity: 1, scale: 1 }}
-                          transition={{ duration: 0.4, delay: 0.2 + idx * 0.1 }}
-                          whileHover={{ scale: 1.04, borderColor: "rgba(252, 211, 77, 0.6)" }}
-                          className="bg-black/40 backdrop-blur-md border border-white/20 p-4 rounded-2xl text-center shadow-xl group cursor-default"
-                        >
-                          <span className="block text-2xl md:text-3xl font-black font-serif text-transparent bg-clip-text bg-gradient-to-r from-amber-300 to-amber-100 group-hover:scale-105 transition-transform">
-                            {stat.count}
-                          </span>
-                          <span className="block text-[11px] font-bold text-gray-200 mt-1 uppercase tracking-wider">
-                            {stat.label}
-                          </span>
-                        </motion.div>
-                      )}
-                    </AnimatePresence>
-                  ))}
-                </div>
+        {/* Desktop Floating Glass Metric & Controls Bar */}
+        <div className="hidden lg:flex items-center justify-between max-w-[1400px] mx-auto px-6 xl:px-8 absolute bottom-7 left-0 right-0 z-20 pointer-events-none">
+          {/* Pagination Dots */}
+          <div className="hero-editorial-pagination flex items-center gap-2 pointer-events-auto" />
 
+          {/* Live Slide Metric + Prev/Next */}
+          <div className="flex items-center gap-4 pointer-events-auto">
+            <div className="bg-[#0D1117]/75 backdrop-blur-xl border border-white/15 rounded-2xl px-5 py-3 flex items-center gap-6 text-white">
+              <div>
+                <p className="font-serif text-2xl leading-none text-[#E2C285] tabular-nums">
+                  {currentSlide.metric.value}
+                </p>
+                <p className="text-[10px] font-semibold uppercase tracking-wider text-white/65 mt-1">
+                  {currentSlide.metric.label}
+                </p>
+              </div>
+              <div className="h-7 w-[1px] bg-white/15" />
+              <div>
+                <p className="font-serif text-2xl leading-none text-white tabular-nums">
+                  {currentSlide.secondaryMetric.value}
+                </p>
+                <p className="text-[10px] font-semibold uppercase tracking-wider text-white/65 mt-1">
+                  {currentSlide.secondaryMetric.label}
+                </p>
               </div>
             </div>
-          </SwiperSlide>
-        ))}
-      </Swiper>
 
-      {/* ================= ULTRA-LUXURY CUSTOM NAVIGATION BUTTONS ================= */}
-      <div className="absolute bottom-5 right-6 md:right-12 z-20 flex items-center gap-3">
-        {/* Custom Previous Button */}
-        <motion.button
-          whileHover={{ scale: 1.1, backgroundColor: "#fcd34d", color: "#09090b" }}
-          whileTap={{ scale: 0.9 }}
-          aria-label="Previous Slide"
-          className="custom-swiper-prev w-10 h-10 rounded-full bg-black/60 backdrop-blur-md text-amber-300 border border-amber-400/40 flex items-center justify-center shadow-xl transition-all cursor-pointer"
-        >
-          <FaChevronLeft className="text-sm" />
-        </motion.button>
-
-        {/* Custom Next Button */}
-        <motion.button
-          whileHover={{ scale: 1.1, backgroundColor: "#fcd34d", color: "#09090b" }}
-          whileTap={{ scale: 0.9 }}
-          aria-label="Next Slide"
-          className="custom-swiper-next w-10 h-10 rounded-full bg-black/60 backdrop-blur-md text-amber-300 border border-amber-400/40 flex items-center justify-center shadow-xl transition-all cursor-pointer"
-        >
-          <FaChevronRight className="text-sm" />
-        </motion.button>
+            <div className="flex items-center gap-2">
+              <button
+                type="button"
+                aria-label="Previous slide"
+                className="hero-prev-btn w-11 h-11 rounded-full bg-white/10 hover:bg-white hover:text-[#0D1117] text-white border border-white/20 backdrop-blur-md flex items-center justify-center transition-all cursor-pointer"
+              >
+                <FaChevronLeft className="text-xs" />
+              </button>
+              <button
+                type="button"
+                aria-label="Next slide"
+                className="hero-next-btn w-11 h-11 rounded-full bg-white/10 hover:bg-white hover:text-[#0D1117] text-white border border-white/20 backdrop-blur-md flex items-center justify-center transition-all cursor-pointer"
+              >
+                <FaChevronRight className="text-xs" />
+              </button>
+            </div>
+          </div>
+        </div>
       </div>
 
-      {/* Custom Pagination Indicator Pill container */}
-      <div className="absolute bottom-6 left-6 md:left-12 z-20 flex items-center">
-        <div className="custom-swiper-pagination flex items-center gap-2" />
+      {/* ================= MOBILE-FIRST INSTANT CARE TRIAGE BAR (< lg) ================= */}
+      <div className="lg:hidden bg-[#FAF8F5] px-4 pt-4 pb-2">
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+          {mobileQuickActions.map((item) =>
+            item.onClick ? (
+              <button
+                key={item.label}
+                type="button"
+                onClick={item.onClick}
+                className="p-3.5 rounded-2xl bg-[#8C001A] text-white text-left flex items-center gap-3 shadow-md shadow-[#8C001A]/15 active:scale-[0.98] transition-transform cursor-pointer"
+              >
+                <div className="w-9 h-9 rounded-xl bg-white/15 text-[#E2C285] flex items-center justify-center text-sm shrink-0">
+                  {item.icon}
+                </div>
+                <div className="min-w-0">
+                  <p className="text-xs font-bold leading-tight">{item.label}</p>
+                  <p className="text-[10px] text-white/75 truncate mt-0.5">{item.sub}</p>
+                </div>
+              </button>
+            ) : (
+              <a
+                key={item.label}
+                href={item.href}
+                className="p-3.5 rounded-2xl bg-white border border-black/8 text-[#0D1117] text-left flex items-center gap-3 shadow-2xs active:scale-[0.98] transition-transform"
+              >
+                <div className="w-9 h-9 rounded-xl bg-[#FAF8F5] border border-black/6 text-[#8C001A] flex items-center justify-center text-sm shrink-0">
+                  {item.icon}
+                </div>
+                <div className="min-w-0">
+                  <p className="text-xs font-bold leading-tight">{item.label}</p>
+                  <p className="text-[10px] text-[#525B66] truncate mt-0.5 tabular-nums">{item.sub}</p>
+                </div>
+              </a>
+            )
+          )}
+        </div>
       </div>
 
-      {/* Custom Swiper Pagination CSS Overrides */}
       <style>{`
-        .custom-swiper-pagination .swiper-pagination-bullet {
-          background: #ffffff;
-          opacity: 0.4;
-          width: 8px;
-          height: 8px;
-          margin: 0 3px !important;
-          transition: all 0.3s ease;
-          border-radius: 50%;
-        }
-        .custom-swiper-pagination .swiper-pagination-bullet-active {
-          background: #fcd34d;
+        .hero-editorial-pagination .swiper-pagination-bullet {
+          width: 24px;
+          height: 3px;
+          border-radius: 999px;
+          background: rgba(255, 255, 255, 0.35);
           opacity: 1;
-          width: 26px;
-          border-radius: 6px;
-          box-shadow: 0 0 10px rgba(252, 211, 77, 0.6);
+          transition: all 0.3s ease;
+          margin: 0 !important;
+        }
+        .hero-editorial-pagination .swiper-pagination-bullet-active {
+          width: 44px;
+          background: #C49B54;
         }
       `}</style>
     </section>
