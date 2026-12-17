@@ -1,0 +1,757 @@
+{
+  "directory": {
+    "slug": "/other/",
+    "aliases": ["/departments/", "/departments", "/all-departments/"],
+    "pageTitle": "All Medical Departments | Index Super Speciality Hospital, Indore",
+    "metaDescription": "Explore all 19 specialized clinical, surgical, diagnostic, and academic medical departments at Index Super Speciality Hospital, Indore.",
+    "kicker": "Departments Directory",
+    "title": "Our Medical Departments",
+    "subtitle": "Comprehensive clinical, super-speciality, diagnostic, and academic departments at Index Super Speciality Hospital, Indore."
+  },
+  "departments": [
+    {
+      "id": "cardiology",
+      "slug": "/cardiology-departments/",
+      "menuTitle": "Cardiology Departments",
+      "title": "Department of Cardiology",
+      "category": "Super Speciality",
+      "kicker": "Department",
+      "badge": "Cardiology • Advanced Care",
+      "image": "/images/departments/cardiology-department.jpg",
+      "imageAlt": "Cardiology Department at Index Super Speciality Hospital",
+      "shortDesc": "Our Department of Cardiology at Index Super Speciality Hospital is committed to achieving new levels of excellence in the diagnosis, treatment, and prevention of heart-related conditions, thereby enhancing cardiovascular care.",
+      "intro": "Welcome to the Department of Cardiology at Index Super Speciality Hospital, where our commitment to cardiac care meets excellence in medical expertise. Our Cardiology Department is dedicated to providing comprehensive and state-of-the-art cardiovascular services, ensuring the highest standards of patient-centric care.",
+      "paragraphs": [
+        "Led by a team of eminent cardiologists and supported by skilled healthcare professionals, our department is equipped with advanced diagnostic and therapeutic technologies. We specialize in the diagnosis, treatment, and prevention of a wide spectrum of cardiovascular conditions, ranging from routine screenings to complex cardiac interventions.",
+        "Our services encompass echocardiography, stress testing, and cardiac catheterization with a strong emphasis on preventive cardiology, postoperative care, and long-term heart health management."
+      ],
+      "highlights": [
+        "Advanced cardiac diagnostics & interventions",
+        "Preventive cardiology & lifestyle management",
+        "Compassionate postoperative & follow-up care"
+      ],
+      "email": "appointment@indexgroup.in",
+      "phone": "+91 78801 54609",
+      "doctors": [],
+      "museumItems": [],
+      "pageTitle": "Department of Cardiology | Index Super Speciality Hospital, Indore",
+      "metaDescription": "Welcome to the Department of Cardiology at Index Super Speciality Hospital, Indore. Echocardiography, stress testing, cardiac catheterization, and preventive cardiology."
+    },
+    {
+      "id": "ent",
+      "slug": "/ent-department/",
+      "menuTitle": "ENT Department",
+      "title": "Department of ENT",
+      "category": "Clinical & Surgical",
+      "kicker": "Department",
+      "badge": "ENT • Advanced Care",
+      "image": "/images/departments/ent-department.jpg",
+      "imageAlt": "ENT Department at Index Super Speciality Hospital",
+      "shortDesc": "Index Super Speciality Hospital's ENT Department offers outstanding care for ear, nose, and throat conditions, combining expert knowledge with a compassionate approach that prioritizes the needs of each patient.",
+      "intro": "Welcome to the Department of Ear, Nose, and Throat (ENT) at Index Super Speciality Hospital, where we prioritize comprehensive and compassionate care for all your ENT needs. Our specialized team of ENT specialists, surgeons, and dedicated healthcare professionals is committed to delivering top-notch medical services.",
+      "paragraphs": [
+        "Our department is equipped with state-of-the-art technology to provide accurate diagnostics and advanced treatment options for a wide range of ENT conditions. From common ailments like sinusitis and ear infections to complex surgeries, we offer personalized and patient-centric care.",
+        "At Index Super Speciality Hospital, our ENT specialists leverage their expertise in the latest medical advancements to address issues related to hearing, balance, breathing, and vocal health. We emphasize a multidisciplinary approach, collaborating with other departments to ensure holistic patient care.",
+        "Whether you seek routine check-ups, diagnostic evaluations, or intricate surgical interventions, our Department of ENT is dedicated to enhancing your quality of life. We are committed to staying at the forefront of medical innovation to provide our patients with the highest standard of care in a warm and supportive environment. Trust us with your ENT health, and let us be your partner on the journey to optimal well-being."
+      ],
+      "highlights": [
+        "Advanced ENT diagnostics & surgeries",
+        "Hearing, balance & voice disorder care",
+        "Multidisciplinary & patient-focused approach"
+      ],
+      "email": "appointment@indexgroup.in",
+      "phone": "+91 78801 54609",
+      "doctors": [],
+      "museumItems": [],
+      "pageTitle": "ENT Department | Index Super Speciality Hospital, Indore",
+      "metaDescription": "Department of Ear, Nose, and Throat (ENT) at Index Super Speciality Hospital, Indore — hearing, balance, sinus, voice care, and ENT surgeries."
+    },
+    {
+      "id": "general-medicine",
+      "slug": "/general-medcine/",
+      "menuTitle": "General Medicine",
+      "title": "Department of General Medicine",
+      "category": "Clinical & Surgical",
+      "kicker": "Department",
+      "badge": "General Medicine • Comprehensive Care",
+      "image": "/images/departments/general-medicine-department.jpg",
+      "imageAlt": "General Medicine Department at Index Super Speciality Hospital",
+      "shortDesc": "At Index Super Speciality Hospital's General Medicine Department, patients receive thorough and empathetic care from our skilled physicians who provide tailored healthcare remedies for various medical ailments.",
+      "intro": "Welcome to the Department of General Medicine at Index Super Speciality Hospital, where we prioritize comprehensive healthcare and patient well-being. Our department is staffed with highly skilled and experienced physicians committed to delivering exceptional medical care.",
+      "paragraphs": [
+        "In the pursuit of excellence, our General Medicine department encompasses a wide spectrum of medical services, covering diagnostics, treatment, and preventive healthcare. Our dedicated team of internists and specialists collaborates to provide personalized and holistic care to patients.",
+        "Equipped with state-of-the-art facilities and cutting-edge medical technology, we offer a range of services, including routine health check-ups, management of chronic illnesses, and timely interventions for acute medical conditions. Our emphasis on preventive care and health promotion underscores our commitment to ensuring the overall well-being of our patients.",
+        "At the core of our philosophy is the belief that every patient deserves compassionate, evidence-based, and patient-centric medical attention. Whether you require routine medical consultations or specialized interventions, the Department of General Medicine at Index Super Speciality Hospital is dedicated to being your trusted partner in health, providing excellence in medical care and fostering a healthier community."
+      ],
+      "highlights": [
+        "Comprehensive diagnostics & acute care",
+        "Chronic disease management & follow-up",
+        "Preventive health checks & wellness programs"
+      ],
+      "email": "appointment@indexgroup.in",
+      "phone": "+91 78801 54609",
+      "doctors": [
+        {
+          "name": "Dr. Ajay Singh",
+          "role": "Consultant",
+          "qualification": "MD (General Medicine)",
+          "department": "Department of General Medicine",
+          "image": "/images/doctors/ajay-singh.jpg"
+        },
+        {
+          "name": "Dr. Bushra Khanam",
+          "role": "Consultant",
+          "qualification": "MD (General Medicine)",
+          "department": "Department of General Medicine",
+          "image": "/images/doctors/bushra-khanam.jpg"
+        },
+        {
+          "name": "Dr. Deepak Sharma",
+          "role": "Senior Consultant",
+          "qualification": "MD (General Medicine)",
+          "department": "Department of General Medicine",
+          "image": "/images/doctors/deepak-sharma.jpg"
+        },
+        {
+          "name": "Dr. H. S. Holkar",
+          "role": "Consultant",
+          "qualification": "MD (General Medicine)",
+          "department": "Department of General Medicine",
+          "image": "/images/doctors/h.s.holkar.jpg"
+        },
+        {
+          "name": "Dr. Pankaj Sharma",
+          "role": "Consultant",
+          "qualification": "MD (General Medicine)",
+          "department": "Department of General Medicine",
+          "image": "/images/doctors/pankaj-sharma.jpg"
+        },
+        {
+          "name": "Dr. Prasanna Yadav",
+          "role": "Consultant",
+          "qualification": "MD (General Medicine)",
+          "department": "Department of General Medicine",
+          "image": "/images/doctors/prasanna-yadav.jpg"
+        },
+        {
+          "name": "Dr. Sanjay Kasliwal",
+          "role": "Consultant",
+          "qualification": "MD (General Medicine)",
+          "department": "Department of General Medicine",
+          "image": "/images/doctors/sanjay-kasliwal.jpg"
+        },
+        {
+          "name": "Dr. Sudhir Maurya",
+          "role": "Consultant",
+          "qualification": "MD (General Medicine)",
+          "department": "Department of General Medicine",
+          "image": "/images/doctors/sudhir-maurya.jpg"
+        }
+      ],
+      "museumItems": [],
+      "pageTitle": "General Medicine Department | Index Super Speciality Hospital, Indore",
+      "metaDescription": "Department of General Medicine at Index Super Speciality Hospital, Indore — diagnostics, chronic disease management, and preventive healthcare."
+    },
+    {
+      "id": "orthopaedics",
+      "slug": "/orthopaedics-department/",
+      "menuTitle": "Orthopaedics Department",
+      "title": "Department of Orthopaedics",
+      "category": "Clinical & Surgical",
+      "kicker": "Department",
+      "badge": "Orthopaedics • Bone & Joint Care",
+      "image": "/images/departments/orthopaedics-department.jpg",
+      "imageAlt": "Orthopaedics Department at Index Super Speciality Hospital",
+      "shortDesc": "At Index Super Speciality Hospital, expect exceptional orthopaedic care that is unmatched. Our Department of Orthopaedics blends extensive knowledge and genuine empathy to improve mobility and elevate overall well-being.",
+      "intro": "Welcome to the Department of Orthopaedics at Index Super Speciality Hospital, where compassionate care meets cutting-edge medical expertise. Our dedicated team of orthopaedic specialists is committed to providing comprehensive and personalized care for a wide range of musculoskeletal conditions.",
+      "paragraphs": [
+        "At Index Super Speciality Hospital, we pride ourselves on delivering advanced orthopaedic services that encompass diagnosis, treatment, and rehabilitation. Our orthopaedic department is equipped with state-of-the-art facilities, including modern operating rooms and diagnostic imaging technology, ensuring precise and efficient care.",
+        "Our team of orthopaedic surgeons, physiotherapists, and support staff collaborate to offer a multidisciplinary approach to orthopaedic care. From common orthopaedic issues to complex surgical interventions, we strive to achieve optimal outcomes for our patients.",
+        "We specialize in various orthopaedic subspecialties, including joint replacement surgery, sports medicine, spine surgery, and trauma care. Whether you're seeking relief from joint pain, recovering from an injury, or exploring surgical options, our orthopaedic experts are here to guide you on your journey to recovery.",
+        "At Index Super Speciality Hospital, we prioritize patient well-being, and our commitment to excellence in orthopaedic care reflects in our outcomes. Join us in the pursuit of a healthier, more active life through the expert care provided by our Department of Orthopaedics."
+      ],
+      "highlights": [
+        "Joint replacement & spine surgery",
+        "Sports injury & trauma care",
+        "Physiotherapy & rehabilitation"
+      ],
+      "email": "appointment@indexgroup.in",
+      "phone": "+91 78801 54609",
+      "doctors": [
+        {
+          "name": "Dr. Abhay Manchanda",
+          "role": "Consultant",
+          "qualification": "Orthopaedics",
+          "department": "Department of Orthopaedics",
+          "image": "/images/doctors/abhay-manchanda.jpg"
+        },
+        {
+          "name": "Dr. Ajay Singh Thakur",
+          "role": "Consultant",
+          "qualification": "Orthopaedics",
+          "department": "Department of Orthopaedics",
+          "image": "/images/doctors/ajay-singh-thakore.jpg"
+        },
+        {
+          "name": "Dr. Anil Pandey",
+          "role": "Consultant",
+          "qualification": "Orthopaedics",
+          "department": "Department of Orthopaedics",
+          "image": "/images/doctors/anil-pandey.jpg"
+        },
+        {
+          "name": "Dr. Anmol Daniel",
+          "role": "Consultant",
+          "qualification": "Orthopaedics",
+          "department": "Department of Orthopaedics",
+          "image": "/images/doctors/anmol-daniel.jpg"
+        },
+        {
+          "name": "Dr. Avinash Jain",
+          "role": "Consultant",
+          "qualification": "Orthopaedics",
+          "department": "Department of Orthopaedics",
+          "image": "/images/doctors/avinash-jain.jpg"
+        },
+        {
+          "name": "Dr. Juzer Hamid",
+          "role": "Consultant",
+          "qualification": "Orthopaedics",
+          "department": "Department of Orthopaedics",
+          "image": "/images/doctors/juzer-hamid.jpg"
+        },
+        {
+          "name": "Dr. Krishan Kabra",
+          "role": "Consultant",
+          "qualification": "Orthopaedics",
+          "department": "Department of Orthopaedics",
+          "image": "/images/doctors/krishan-kabra.jpg"
+        },
+        {
+          "name": "Dr. Lavesh Agarwal",
+          "role": "Consultant",
+          "qualification": "Orthopaedics",
+          "department": "Department of Orthopaedics",
+          "image": "/images/doctors/lavesh-agarwal.jpg"
+        },
+        {
+          "name": "Dr. Raunak Dagaliya",
+          "role": "Consultant",
+          "qualification": "Orthopaedics",
+          "department": "Department of Orthopaedics",
+          "image": "/images/doctors/raunak-dagaliya.jpg"
+        },
+        {
+          "name": "Dr. Zainul Khan",
+          "role": "Consultant",
+          "qualification": "Orthopaedics",
+          "department": "Department of Orthopaedics",
+          "image": "/images/doctors/zainul-khan.jpg"
+        }
+      ],
+      "museumItems": [],
+      "pageTitle": "Orthopaedics Department | Index Super Speciality Hospital, Indore",
+      "metaDescription": "Department of Orthopaedics at Index Super Speciality Hospital, Indore — joint replacement, spine surgery, sports medicine, and trauma care."
+    },
+    {
+      "id": "ophthalmology",
+      "slug": "/ophthalmology-department/",
+      "menuTitle": "Ophthalmology Department",
+      "title": "Department of Ophthalmology",
+      "category": "Clinical & Surgical",
+      "kicker": "Department",
+      "badge": "Ophthalmology • Advanced Eye Care",
+      "image": "/images/departments/ophthalmology-department.jpg",
+      "imageAlt": "Ophthalmology Department at Index Super Speciality Hospital",
+      "shortDesc": "Elevating eye care with precision and compassion, our Department of Ophthalmology at Index Super Speciality Hospital is dedicated to ensuring optimal vision health for every patient.",
+      "intro": "Welcome to the Department of Ophthalmology at Index Super Speciality Hospital, a beacon of excellence in eye care. Our dedicated team of highly skilled ophthalmologists and support staff is committed to delivering cutting-edge treatments and compassionate care for a spectrum of eye conditions.",
+      "paragraphs": [
+        "Our state-of-the-art facilities are equipped with advanced diagnostic tools and surgical technology, ensuring accurate assessments and effective interventions. From routine eye examinations to intricate surgical procedures, we cater to a diverse range of ophthalmic needs.",
+        "The Department of Ophthalmology specializes in comprehensive eye care services, including cataract surgery, refractive procedures, glaucoma management, retina treatments, and pediatric ophthalmology. Our experienced ophthalmic surgeons employ innovative techniques to achieve optimal visual outcomes for our patients.",
+        "We prioritize patient education, offering detailed consultations to explain diagnoses and treatment options. Our commitment to personalized care extends beyond medical interventions, emphasizing the importance of preventive measures and long-term eye health.",
+        "At Index Super Speciality Hospital, the Department of Ophthalmology combines expertise, technology, and compassion to ensure the highest standards of eye care. Whether addressing common vision issues or complex eye conditions, our team is dedicated to preserving and enhancing the precious gift of sight for every individual we serve."
+      ],
+      "highlights": [
+        "Cataract & refractive surgeries",
+        "Glaucoma & retina care",
+        "Pediatric ophthalmology & vision screening"
+      ],
+      "email": "appointment@indexgroup.in",
+      "phone": "+91 78801 54609",
+      "doctors": [
+        {
+          "name": "Dr. Ekta Rarikar",
+          "role": "Consultant",
+          "qualification": "MS (Ophthalmology)",
+          "department": "Department of Ophthalmology",
+          "image": "/images/doctors/ekta-rarikar.jpg"
+        },
+        {
+          "name": "Dr. Sonalee Mittal",
+          "role": "Senior Consultant",
+          "qualification": "MS (Ophthalmology)",
+          "department": "Department of Ophthalmology",
+          "image": "/images/doctors/sonalee-mittal.jpg"
+        },
+        {
+          "name": "Dr. Supriya Mushriff",
+          "role": "Consultant",
+          "qualification": "MS (Ophthalmology)",
+          "department": "Department of Ophthalmology",
+          "image": "/images/doctors/su-priya-mushriff.jpg"
+        },
+        {
+          "name": "Dr. Sudhir Mahashabde",
+          "role": "Senior Consultant",
+          "qualification": "MS (Ophthalmology)",
+          "department": "Department of Ophthalmology",
+          "image": "/images/doctors/sudhir-mahashabde.jpg"
+        },
+        {
+          "name": "Dr. Swati Saxena",
+          "role": "Consultant",
+          "qualification": "MS (Ophthalmology)",
+          "department": "Department of Ophthalmology",
+          "image": "/images/doctors/swati-saxena.jpg"
+        },
+        {
+          "name": "Dr. U. S. Tiwari",
+          "role": "Senior Consultant",
+          "qualification": "MS (Ophthalmology)",
+          "department": "Department of Ophthalmology",
+          "image": "/images/doctors/u.s.tiwari.jpg"
+        }
+      ],
+      "museumItems": [],
+      "pageTitle": "Ophthalmology Department | Index Super Speciality Hospital, Indore",
+      "metaDescription": "Department of Ophthalmology at Index Super Speciality Hospital, Indore — cataract surgery, glaucoma, retina care, and pediatric ophthalmology."
+    },
+    {
+      "id": "pediatrics",
+      "slug": "/department-of-pediatrics-2/",
+      "menuTitle": "Department Pediatrics",
+      "title": "Department of Pediatrics",
+      "category": "Clinical & Surgical",
+      "kicker": "Department",
+      "badge": "Pediatrics • Child Care",
+      "image": "/images/departments/pediatrics-department.jpg",
+      "imageAlt": "Pediatrics Department at Index Super Speciality Hospital",
+      "shortDesc": "At Index Super Speciality Hospital's Department of Pediatrics, you can explore a realm of empathetic and tailored healthcare services for your young ones, where the well-being of children intertwines with genuine compassion.",
+      "intro": "Welcome to the Department of Pediatrics at Index Super Speciality Hospital, where we are dedicated to providing comprehensive and compassionate healthcare for children. Our pediatric experts are committed to ensuring the well-being of your little ones from infancy through adolescence.",
+      "paragraphs": [
+        "At Index, we understand the unique healthcare needs of children and strive to create a child-friendly environment that eases anxiety and promotes healing. Our team of skilled pediatricians, nurses, and support staff work collaboratively to deliver the highest standard of care.",
+        "Our department covers a spectrum of pediatric specialties, including neonatology, pediatric cardiology, gastroenterology, and more. We are equipped with state-of-the-art facilities, including a neonatal intensive care unit (NICU) and pediatric intensive care unit (PICU), ensuring that even the tiniest patients receive specialized care.",
+        "We believe in preventive care, early intervention, and family-centered healthcare. Our pediatricians focus on building lasting relationships with both children and their families, fostering open communication and trust.",
+        "Whether it's routine check-ups, vaccinations, or specialized pediatric consultations, the Department of Pediatrics at Index Super Speciality Hospital is dedicated to providing exceptional healthcare for the future generation. Your child's health and happiness are our top priorities, and we look forward to being your trusted partners in their journey to a healthy life."
+      ],
+      "highlights": [
+        "NICU & PICU facilities",
+        "Preventive child healthcare & vaccination",
+        "Specialized pediatric consultations"
+      ],
+      "email": "appointment@indexgroup.in",
+      "phone": "+91 78801 54609",
+      "doctors": [],
+      "museumItems": [],
+      "pageTitle": "Department of Pediatrics | Index Super Speciality Hospital, Indore",
+      "metaDescription": "Department of Pediatrics at Index Super Speciality Hospital, Indore — NICU, PICU, neonatology, vaccinations, and child healthcare."
+    },
+    {
+      "id": "neurology",
+      "slug": "/neurologist-departments/",
+      "menuTitle": "Neurologist Departments",
+      "title": "Department of Neurology",
+      "category": "Super Speciality",
+      "kicker": "Department",
+      "badge": "Neurology • Brain & Nerves",
+      "image": "/images/departments/neurology-department.jpg",
+      "imageAlt": "Neurology Department at Index Super Speciality Hospital",
+      "shortDesc": "The Department of Neurology at Index Super Speciality Hospital is dedicated to enhancing neurological well-being by utilizing advanced knowledge and empathetic treatment approaches.",
+      "intro": "Welcome to the Department of Neurology at Index Super Speciality Hospital, where we are dedicated to providing exceptional neurological care with a patient-centric approach. Our team of highly skilled neurologists, supported by state-of-the-art technology, delivers comprehensive services for the diagnosis and treatment of a wide range of neurological disorders.",
+      "paragraphs": [
+        "In our pursuit of excellence, we specialize in the management of neurological conditions such as epilepsy, stroke, neurodegenerative diseases, and movement disorders. Our neurologists are committed to staying at the forefront of medical advancements, ensuring that our patients receive the most effective and innovative treatments available.",
+        "Our department is equipped with advanced diagnostic tools, including neuroimaging and neurophysiological studies, facilitating precise and efficient assessments. Collaborating seamlessly with other departments, we provide integrated and multidisciplinary care, tailoring treatment plans to meet the unique needs of each patient.",
+        "At Index Super Speciality Hospital, the Department of Neurology combines expertise, compassion, and cutting-edge technology to offer unparalleled neurological care. Whether addressing complex conditions or providing routine consultations, our commitment remains unwavering—to enhance the quality of life for our patients through excellence in neurological healthcare."
+      ],
+      "highlights": [
+        "Advanced neuroimaging & diagnostics",
+        "Stroke, epilepsy & movement disorder care",
+        "Multidisciplinary neurological treatment"
+      ],
+      "email": "appointment@indexgroup.in",
+      "phone": "+91 78801 54609",
+      "doctors": [],
+      "museumItems": [],
+      "pageTitle": "Department of Neurology | Index Super Speciality Hospital, Indore",
+      "metaDescription": "Department of Neurology at Index Super Speciality Hospital, Indore — stroke, epilepsy, movement disorders, and neuroimaging."
+    },
+    {
+      "id": "physiology",
+      "slug": "/department-of-physiology/",
+      "menuTitle": "Department Physiology",
+      "title": "Department of Physiology",
+      "category": "Pre-Clinical & Academic",
+      "kicker": "Department",
+      "badge": "Physiology • Human Science",
+      "image": "/images/departments/physiology-department.jpg",
+      "imageAlt": "Physiology Department at Index Super Speciality Hospital",
+      "shortDesc": "Discover the complexities of the human body and its functionalities at the Department of Physiology in Index Super Speciality Hospital, where advanced research intersects with empathetic patient care.",
+      "intro": "The Department of Physiology at Index Super Speciality Hospital is at the forefront of promoting health and wellness through a deep understanding of the human body's intricate functions. Committed to excellence, our department integrates cutting-edge research, academic rigor, and patient-centric care to create a holistic approach to healthcare.",
+      "paragraphs": [
+        "Our team of seasoned physiologists is dedicated to unraveling the complexities of the human body's physiological processes. From studying cellular functions to investigating organ systems, our faculty strives to impart comprehensive knowledge to the next generation of healthcare professionals.",
+        "In addition to academic pursuits, the Department of Physiology actively contributes to clinical research, exploring innovative ways to enhance diagnostics and treatment modalities. This interdisciplinary approach ensures that our students are not only well-versed in theoretical foundations but also equipped with practical insights to address real-world healthcare challenges.",
+        "At Index Super Speciality Hospital, the Department of Physiology plays a pivotal role in fostering a culture of continuous learning and evidence-based practice. By instilling a deep appreciation for the physiological underpinnings of health and disease, we aim to produce healthcare professionals who are not just practitioners but compassionate contributors to the well-being of society. Join us in unraveling the wonders of the human body and advancing the frontiers of medical science at Index Super Speciality Hospital's Department of Physiology."
+      ],
+      "highlights": [
+        "Advanced human physiology research",
+        "Academic excellence & clinical integration",
+        "Evidence-based medical education"
+      ],
+      "email": "appointment@indexgroup.in",
+      "phone": "+91 78801 54609",
+      "doctors": [],
+      "museumItems": [],
+      "pageTitle": "Department of Physiology | Index Super Speciality Hospital, Indore",
+      "metaDescription": "Department of Physiology at Index Super Speciality Hospital, Indore — human physiology research, academic excellence, and clinical integration."
+    },
+    {
+      "id": "biochemistry",
+      "slug": "/department-of-biochemistry/",
+      "menuTitle": "Department Biochemistry",
+      "title": "Department of Biochemistry",
+      "category": "Diagnostics & Lab",
+      "kicker": "Department",
+      "badge": "Biochemistry • Diagnostics",
+      "image": "/images/departments/biochemistry-department.jpg",
+      "imageAlt": "Biochemistry Department at Index Super Speciality Hospital",
+      "shortDesc": "Discover the intricate biochemical mechanisms that are essential for the provision of patient care and the accurate diagnosis of medical conditions within the Department of Biochemistry at Index Super Speciality Hospital.",
+      "intro": "The Department of Biochemistry at Index Super Speciality Hospital is a cornerstone of our commitment to delivering comprehensive and patient-centric healthcare. Our distinguished team of biochemists plays a pivotal role in diagnosing, monitoring, and guiding treatment strategies for various medical conditions.",
+      "paragraphs": [
+        "Equipped with cutting-edge technology and state-of-the-art laboratories, the Department of Biochemistry at Index ensures accurate and timely analysis of biochemical parameters. Our skilled professionals collaborate seamlessly with other medical departments, contributing valuable insights that aid in holistic patient care.",
+        "From routine diagnostic tests to complex biochemical analyses, our department covers a spectrum of services, including lipid profiles, enzyme assays, hormonal assessments, and metabolic screenings. We prioritize precision and efficiency in delivering results, enabling swift decision-making for healthcare practitioners.",
+        "In addition to supporting clinical diagnostics, our biochemistry department is actively involved in research endeavors, contributing to advancements in medical science. We emphasize continuous learning and stay abreast of emerging trends, ensuring that our patients benefit from the latest developments in biochemistry.",
+        "At Index Super Speciality Hospital, the Department of Biochemistry stands as a beacon of excellence, embodying our commitment to providing quality healthcare that goes beyond conventional boundaries. Join us in our journey towards a healthier and brighter future."
+      ],
+      "highlights": [
+        "Lipid profiles, enzyme assays & hormonal assessments",
+        "Metabolic screenings & precision lab testing",
+        "Clinical research & rapid diagnostic turnaround"
+      ],
+      "email": "appointment@indexgroup.in",
+      "phone": "+91 78801 54609",
+      "doctors": [],
+      "museumItems": [],
+      "pageTitle": "Department of Biochemistry | Index Super Speciality Hospital, Indore",
+      "metaDescription": "Department of Biochemistry at Index Super Speciality Hospital, Indore — biochemical diagnostics, hormonal assessments, and metabolic screenings."
+    },
+    {
+      "id": "microbiology",
+      "slug": "/department-of-microbiology/",
+      "menuTitle": "Department Microbiology",
+      "title": "Department of Microbiology",
+      "category": "Diagnostics & Lab",
+      "kicker": "Department",
+      "badge": "Microbiology • Diagnostics",
+      "image": "/images/departments/microbiology-department.jpg",
+      "imageAlt": "Microbiology Department at Index Super Speciality Hospital",
+      "shortDesc": "Discover cutting-edge diagnostics and research at Index Super Speciality Hospital's Microbiology Department. We strive to revolutionize healthcare through advanced microbiological expertise and techniques.",
+      "intro": "Welcome to the Department of Microbiology at Index Super Speciality Hospital, a hub of excellence dedicated to advancing healthcare through cutting-edge research and diagnostics. Our department is committed to fostering innovation and providing comprehensive microbiological services to ensure the highest standards of patient care.",
+      "paragraphs": [
+        "Our team of skilled microbiologists is at the forefront of infectious disease management, utilizing state-of-the-art technology and methodologies. We play a pivotal role in disease diagnosis, employing advanced techniques to identify pathogens accurately and guide effective treatment strategies.",
+        "The Microbiology Department collaborates closely with other medical specialties, contributing valuable insights to interdisciplinary patient care. Our research initiatives focus on understanding microbial behavior, drug resistance patterns, and the development of novel diagnostic approaches.",
+        "At Index Super Speciality Hospital, we prioritize continual learning and professional development. Our microbiologists actively engage in training programs, workshops, and research projects, ensuring they remain at the forefront of microbiological advancements.",
+        "We take pride in our commitment to patient-centric care, where the Department of Microbiology plays a vital role in enhancing diagnostic precision and contributing to the overall success of our healthcare services. Join us in our mission to redefine healthcare standards through excellence in microbiology at Index Super Speciality Hospital."
+      ],
+      "highlights": [
+        "Pathogen identification & infectious disease diagnostics",
+        "Antimicrobial drug resistance profiling",
+        "Interdisciplinary clinical support & research"
+      ],
+      "email": "appointment@indexgroup.in",
+      "phone": "+91 78801 54609",
+      "doctors": [],
+      "museumItems": [],
+      "pageTitle": "Department of Microbiology | Index Super Speciality Hospital, Indore",
+      "metaDescription": "Department of Microbiology at Index Super Speciality Hospital, Indore — infectious disease diagnostics, pathogen testing, and research."
+    },
+    {
+      "id": "urology",
+      "slug": "/urology-departments/",
+      "menuTitle": "Department of Urology",
+      "title": "Department of Urology",
+      "category": "Super Speciality",
+      "kicker": "Department",
+      "badge": "Urology • Super Specialty",
+      "image": "/images/departments/urology-department.jpg",
+      "imageAlt": "Urology Department at Index Super Speciality Hospital",
+      "shortDesc": "Index Super Speciality Hospital's Department of Urology provides exceptional care for urological conditions, offering tailored solutions and advanced treatments.",
+      "intro": "Urology is a super specialty branch of surgery that focuses on diagnosing, treating, and managing disorders of the male and female urinary tracts and the male genital system.",
+      "paragraphs": [
+        "All forms of endourological procedures (for stone disease, prostate disorders, stricture urethra, and bladder tumors), reconstructive procedures, surgeries for urological malignancies, and management of male infertility are performed here at the most reasonable rates.",
+        "The Department of Urology at Index Hospital provides state-of-the-art diagnostic and treatment facilities for various genito-urinary problems of infants, children, young adults, and geriatric age groups of patients."
+      ],
+      "highlights": [
+        "Endourological stone, prostate & stricture procedures",
+        "Urological malignancies & reconstructive surgery",
+        "Pediatric, adult & geriatric genito-urinary care"
+      ],
+      "email": "appointment@indexgroup.in",
+      "phone": "+91 78801 54609",
+      "doctors": [],
+      "museumItems": [],
+      "pageTitle": "Department of Urology | Index Super Speciality Hospital, Indore",
+      "metaDescription": "Department of Urology at Index Super Speciality Hospital, Indore — endourology, stone care, prostate treatment, and reconstructive urology."
+    },
+    {
+      "id": "dermatology",
+      "slug": "/dermatology-department/",
+      "menuTitle": "Department of Dermatology",
+      "title": "Department of Dermatology",
+      "category": "Clinical & Surgical",
+      "kicker": "Department",
+      "badge": "Dermatology • Skin Care",
+      "image": "/images/departments/dermatology-department.jpg",
+      "imageAlt": "Dermatology Department at Index Super Speciality Hospital",
+      "shortDesc": "Explore the realm of skin health and beauty at the Dermatology Department of Index Super Speciality Hospital, where a fusion of expertise and individualized care awaits.",
+      "intro": "Welcome to the Department of Dermatology at Index Super Speciality Hospital, where we prioritize skin health and beauty with a holistic approach. Our dedicated team of dermatologists is committed to providing comprehensive and advanced dermatological care to our patients.",
+      "paragraphs": [
+        "In our state-of-the-art Dermatology Department, we offer a wide array of services encompassing diagnostic, therapeutic, and cosmetic dermatology. Our experienced dermatologists specialize in the diagnosis and treatment of various skin conditions, including dermatitis, psoriasis, acne, and skin cancers.",
+        "Equipped with cutting-edge technology, our department provides advanced treatments such as laser therapy, chemical peels, and microdermabrasion for skin rejuvenation. We also offer specialized care for hair and nail disorders, ensuring a comprehensive approach to dermatological well-being.",
+        "Our commitment extends beyond treatment; we emphasize patient education and preventive care. Our dermatologists work collaboratively with patients, educating them on proper skincare practices and lifestyle choices that contribute to long-term skin health.",
+        "At Index Super Speciality Hospital, the Department of Dermatology is dedicated to promoting healthy and radiant skin. Whether addressing medical concerns or enhancing aesthetic appeal, our dermatologists strive to deliver personalized care, ensuring the well-being and confidence of our patients."
+      ],
+      "highlights": [
+        "Dermatitis, psoriasis, acne & skin cancer care",
+        "Laser therapy, chemical peels & microdermabrasion",
+        "Specialized hair and nail disorder treatments"
+      ],
+      "email": "appointment@indexgroup.in",
+      "phone": "+91 78801 54609",
+      "doctors": [],
+      "museumItems": [],
+      "pageTitle": "Dermatology Department | Index Super Speciality Hospital, Indore",
+      "metaDescription": "Department of Dermatology at Index Super Speciality Hospital, Indore — clinical dermatology, laser therapy, and hair & nail care."
+    },
+    {
+      "id": "obgyn",
+      "slug": "/department-of-obstetrics-and-gynecology/",
+      "menuTitle": "Obstetrics & Gynecology",
+      "title": "Department of Obstetrics and Gynecology",
+      "category": "Clinical & Surgical",
+      "kicker": "Department",
+      "badge": "Women's Health • Care",
+      "image": "/images/departments/obstetrics-gynecology-department.jpg",
+      "imageAlt": "Obstetrics and Gynecology Department at Index Super Speciality Hospital",
+      "shortDesc": "At Index Super Speciality Hospital, our Obstetrics and Gynecology Department offers a compassionate approach to healthcare, providing comprehensive services that cater to the unique needs of women.",
+      "intro": "Welcome to the Department of Obstetrics and Gynecology at Index Super Speciality Hospital, where compassionate care meets cutting-edge medical expertise. Our department is dedicated to providing comprehensive healthcare services for women at every stage of life.",
+      "paragraphs": [
+        "Our team of highly skilled and experienced obstetricians and gynecologists is committed to ensuring the well-being of women by offering a wide range of services. From routine check-ups to complex surgeries and maternity care, we prioritize personalized and evidence-based healthcare.",
+        "In the field of obstetrics, we specialize in antenatal care, ensuring a healthy pregnancy journey for expecting mothers. Our state-of-the-art labor and delivery suites are equipped to handle diverse birthing experiences with the utmost care and safety.",
+        "For gynecological care, our department offers a spectrum of services, including preventive screenings, fertility treatments, and minimally invasive surgeries. We understand the unique healthcare needs of women and strive to provide comprehensive solutions tailored to individual requirements.",
+        "At Index Super Speciality Hospital, the Department of Obstetrics and Gynecology is not just a medical facility; it's a compassionate space where women's health is prioritized. Our commitment to excellence, combined with a patient-centric approach, ensures that every woman receives the highest standard of care throughout her healthcare journey."
+      ],
+      "highlights": [
+        "Antenatal care & modern labor and delivery suites",
+        "Preventive screenings & fertility care",
+        "Minimally invasive gynecological surgeries"
+      ],
+      "email": "appointment@indexgroup.in",
+      "phone": "+91 78801 54609",
+      "doctors": [],
+      "museumItems": [],
+      "pageTitle": "Obstetrics & Gynecology | Index Super Speciality Hospital, Indore",
+      "metaDescription": "Department of Obstetrics and Gynecology at Index Super Speciality Hospital, Indore — maternity care, antenatal suites, and minimally invasive surgery."
+    },
+    {
+      "id": "ivf",
+      "slug": "/department-of-ivf/",
+      "menuTitle": "Department of IVF",
+      "title": "Department of IVF",
+      "category": "Super Speciality",
+      "kicker": "Department",
+      "badge": "IVF • Fertility Care",
+      "image": "/images/departments/ivf-department.jpg",
+      "imageAlt": "IVF Department at Index Super Speciality Hospital",
+      "shortDesc": "Welcome to the Department of In Vitro Fertilization (IVF) at Index Super Speciality Hospital, where we bring hope and create families with cutting-edge reproductive technologies.",
+      "intro": "Welcome to the Department of In Vitro Fertilization (IVF) at Index Super Speciality Hospital, where we bring hope and create families. Our state-of-the-art IVF department is dedicated to providing comprehensive fertility solutions with cutting-edge medical technologies and a compassionate approach.",
+      "paragraphs": [
+        "At Index Super Speciality Hospital, we understand the emotional journey of those seeking fertility treatments. Our highly skilled and experienced team of reproductive specialists, embryologists, and support staff collaboratively work to tailor personalized treatment plans for each patient. We prioritize transparency, empathy, and ethical practices throughout the entire IVF process.",
+        "Equipped with advanced reproductive technologies, our IVF department offers a range of services, including in vitro fertilization, intracytoplasmic sperm injection (ICSI), pre-implantation genetic testing (PGT), and egg freezing. Our commitment is to offer not just medical expertise but also emotional support, ensuring a holistic approach to fertility care.",
+        "Whether you are exploring fertility preservation options or pursuing assisted reproductive techniques, Index Super Speciality Hospital's IVF department is dedicated to turning dreams into reality. We invite you to embark on this journey with us, where science meets compassion, and every step is taken with your unique needs in mind."
+      ],
+      "highlights": [
+        "In vitro fertilization (IVF) & ICSI",
+        "Pre-implantation genetic testing (PGT)",
+        "Egg freezing & personalized fertility plans"
+      ],
+      "email": "appointment@indexgroup.in",
+      "phone": "+91 78801 54609",
+      "doctors": [],
+      "museumItems": [],
+      "pageTitle": "Department of IVF | Index Super Speciality Hospital, Indore",
+      "metaDescription": "Department of In Vitro Fertilization (IVF) at Index Super Speciality Hospital, Indore — IVF, ICSI, PGT, and fertility preservation."
+    },
+    {
+      "id": "radiodiagnosis",
+      "slug": "/department-of-radiodiagnosis/",
+      "menuTitle": "Department of Radiodiagnosis",
+      "title": "Department of Radiodiagnosis",
+      "category": "Diagnostics & Lab",
+      "kicker": "Department",
+      "badge": "Radiodiagnosis • Imaging",
+      "image": "/images/departments/radiodiagnosis-department.jpg",
+      "imageAlt": "Radiodiagnosis Department at Index Super Speciality Hospital",
+      "shortDesc": "The Department of Radio-diagnosis at Index Super Speciality Hospital offers a remarkable blend of advanced technology and compassionate care, ensuring unparalleled precision and excellence in diagnostics.",
+      "intro": "Welcome to the Department of Radiodiagnosis at Index Super Speciality Hospital, a pioneering center for advanced medical imaging and diagnostic services. Our commitment to precision and patient care is at the forefront of medical excellence.",
+      "paragraphs": [
+        "Equipped with state-of-the-art imaging technology, our Radiodiagnosis Department plays a pivotal role in accurate and timely disease detection. Our team of skilled radiologists, technicians, and support staff collaborates seamlessly to provide a wide range of diagnostic services, including X-rays, CT scans, MRIs, ultrasounds, and interventional radiology procedures.",
+        "The department is dedicated to delivering comprehensive and detailed imaging reports, aiding clinicians in making informed decisions about patient care. We prioritize patient comfort, ensuring a reassuring environment during imaging procedures.",
+        "Our radiologists are not only experts in interpreting images but also actively engage in continuous research and training to stay abreast of evolving medical technologies. With a commitment to excellence, the Department of Radiodiagnosis at Index Super Speciality Hospital remains at the forefront of diagnostic imaging, contributing significantly to the delivery of precise and personalized healthcare services to our valued patients."
+      ],
+      "highlights": [
+        "X-rays, CT scans, MRIs & ultrasounds",
+        "Interventional radiology procedures",
+        "Detailed imaging reports & patient comfort"
+      ],
+      "email": "appointment@indexgroup.in",
+      "phone": "+91 78801 54609",
+      "doctors": [],
+      "museumItems": [],
+      "pageTitle": "Department of Radiodiagnosis | Index Super Speciality Hospital, Indore",
+      "metaDescription": "Department of Radiodiagnosis at Index Super Speciality Hospital, Indore — MRI, CT scan, ultrasound, X-ray, and interventional radiology."
+    },
+    {
+      "id": "pathology",
+      "slug": "/department-of-pathology/",
+      "menuTitle": "Department of Pathology",
+      "title": "Department of Pathology",
+      "category": "Diagnostics & Lab",
+      "kicker": "Department",
+      "badge": "Pathology • Diagnostics",
+      "image": "/images/departments/pathology-department.jpg",
+      "imageAlt": "Pathology Department at Index Super Speciality Hospital",
+      "shortDesc": "Advanced pathology services at Index Super Speciality Hospital are revolutionizing the field of diagnostics and healthcare by empowering accurate and targeted diagnoses.",
+      "intro": "The Department of Pathology at Index Super Speciality Hospital stands as a cornerstone in the pursuit of diagnostic excellence and patient care. Comprising a team of seasoned pathologists, researchers, and skilled technicians, our department is dedicated to unraveling the complexities of diseases through precise and reliable diagnostics.",
+      "paragraphs": [
+        "Equipped with state-of-the-art technology, our pathology laboratory conducts a comprehensive array of tests, from routine blood work to advanced molecular diagnostics. Our pathologists leverage their expertise to interpret results accurately, providing crucial insights for clinicians in formulating tailored treatment plans.",
+        "In alignment with our commitment to advancing medical knowledge, the Department of Pathology at Index actively engages in research endeavors, contributing to medical literature and fostering innovation in diagnostic methodologies. We prioritize continuous learning, ensuring our team remains at the forefront of evolving diagnostic techniques and technologies.",
+        "As a vital component of the healthcare ecosystem, the Department of Pathology at Index Super Speciality Hospital plays a pivotal role in delivering precise and timely diagnostic services. Our unwavering dedication to excellence reflects our mission to enhance patient outcomes and uphold the highest standards in healthcare. Join us in our journey to redefine pathology services and make a lasting impact on the landscape of diagnostic medicine."
+      ],
+      "highlights": [
+        "Routine blood work to molecular diagnostics",
+        "Accurate clinician-guided pathology reporting",
+        "Dedicated Pathology Museum & research"
+      ],
+      "museumItems": [
+        "Bones and Soft Tissues",
+        "Renal System",
+        "Male Genital",
+        "Respiratory System",
+        "GIT Museum",
+        "Head & Neck Museum",
+        "FGT Museum",
+        "Breast Museum",
+        "Renal Museum",
+        "General Path",
+        "Hepatobiliary System",
+        "Lymph Node",
+        "Spleen",
+        "GIT"
+      ],
+      "email": "appointment@indexgroup.in",
+      "phone": "+91 78801 54609",
+      "doctors": [],
+      "pageTitle": "Department of Pathology | Index Super Speciality Hospital, Indore",
+      "metaDescription": "Department of Pathology at Index Super Speciality Hospital, Indore — clinical pathology, molecular diagnostics, and pathology museum."
+    },
+    {
+      "id": "anatomy",
+      "slug": "/anatomy-department/",
+      "menuTitle": "Anatomy Department",
+      "title": "Department of Anatomy",
+      "category": "Pre-Clinical & Academic",
+      "kicker": "Department",
+      "badge": "Anatomy • Medical Education",
+      "image": "/images/departments/anatomy-department.jpg",
+      "imageAlt": "Anatomy Department at Index Super Speciality Hospital",
+      "shortDesc": "Discover the complex underpinnings of life at the Department of Anatomy in Index Super Speciality Hospital, where a comprehensive comprehension of the human body serves as the cornerstone for achieving healthcare excellence.",
+      "intro": "Welcome to the Department of Anatomy at Index Super Speciality Hospital, a cornerstone in our commitment to medical excellence and patient-centric care. Our anatomy department plays a pivotal role in nurturing the foundation of medical education, providing students with a profound understanding of the human body's structure and function.",
+      "paragraphs": [
+        "Led by a team of seasoned anatomists and educators, the department integrates traditional teaching methods with innovative approaches to create a dynamic learning environment. Our state-of-the-art anatomy labs are equipped with advanced facilities, enabling students to explore the intricacies of human anatomy through hands-on dissections and cutting-edge technologies.",
+        "In addition to supporting medical education, the Department of Anatomy at Index contributes to groundbreaking research initiatives, advancing our understanding of the human body and its complexities. Our commitment extends beyond academics, fostering a culture of curiosity and exploration.",
+        "By instilling a deep appreciation for anatomy, we empower future healthcare professionals with the knowledge and skills needed to make informed diagnoses and deliver compassionate patient care. Join us at the Department of Anatomy, where education meets innovation, and together, we shape the future of medical excellence."
+      ],
+      "highlights": [
+        "Hands-on dissection & advanced anatomy labs",
+        "Foundational medical education & training",
+        "Anatomical research initiatives"
+      ],
+      "email": "appointment@indexgroup.in",
+      "phone": "+91 78801 54609",
+      "doctors": [],
+      "museumItems": [],
+      "pageTitle": "Anatomy Department | Index Super Speciality Hospital, Indore",
+      "metaDescription": "Department of Anatomy at Index Super Speciality Hospital, Indore — anatomy labs, dissection training, and medical research."
+    },
+    {
+      "id": "forensic-medicine",
+      "slug": "/forensic-medicine/",
+      "menuTitle": "Forensic Medicine",
+      "title": "Department of Forensic Medicine",
+      "category": "Pre-Clinical & Academic",
+      "kicker": "Department",
+      "badge": "Forensic Medicine • Medicolegal",
+      "image": "/images/departments/forensic-medicine-department.jpg",
+      "imageAlt": "Forensic Medicine Department at Index Super Speciality Hospital",
+      "shortDesc": "Discover the forefront of forensic medicine at Index Super Speciality Hospital, where our specialists utilize state-of-the-art methodologies for meticulous examination and evaluation.",
+      "intro": "Welcome to the Department of Forensic Medicine at Index Super Speciality Hospital, where we blend medical expertise with investigative acumen to contribute to the pursuit of justice and healthcare. Our department plays a pivotal role in unraveling medical mysteries, offering specialized services in medicolegal investigations and forensic pathology.",
+      "paragraphs": [
+        "Led by a team of seasoned forensic pathologists and experts, our department is equipped with state-of-the-art facilities, including modern autopsy suites and forensic laboratories. We pride ourselves on delivering meticulous post-mortem examinations, expert witness testimonies, and forensic consultations.",
+        "The Department of Forensic Medicine at Index is committed to the ethical application of forensic sciences, ensuring accuracy and reliability in every investigation. Our comprehensive approach encompasses diverse areas such as forensic toxicology, DNA analysis, and crime scene analysis.",
+        "Collaborating closely with law enforcement agencies, legal professionals, and healthcare providers, we strive to bridge the realms of medicine and justice. Our educational initiatives aim to train the next generation of forensic experts, emphasizing the importance of scientific rigor and ethical conduct in the field.",
+        "At Index Super Speciality Hospital, the Department of Forensic Medicine stands as a beacon of excellence, dedicated to unraveling the intricacies of medicolegal cases and contributing to advancements in forensic sciences and patient care."
+      ],
+      "highlights": [
+        "Medicolegal investigations & post-mortem care",
+        "Forensic toxicology & DNA analysis",
+        "Modern autopsy suites & forensic laboratories"
+      ],
+      "email": "appointment@indexgroup.in",
+      "phone": "+91 78801 54609",
+      "doctors": [],
+      "museumItems": [],
+      "pageTitle": "Forensic Medicine Department | Index Super Speciality Hospital, Indore",
+      "metaDescription": "Department of Forensic Medicine at Index Super Speciality Hospital, Indore — medicolegal investigations, toxicology, and forensic pathology."
+    },
+    {
+      "id": "pharmacology",
+      "slug": "/pharmacology/",
+      "menuTitle": "Pharmacology",
+      "title": "Department of Pharmacology",
+      "category": "Pre-Clinical & Academic",
+      "kicker": "Department",
+      "badge": "Pharmacology • Research",
+      "image": "/images/departments/pharmacology-department.jpg",
+      "imageAlt": "Pharmacology Department at Index Super Speciality Hospital",
+      "shortDesc": "Discover revolutionary progress in the field of medicine at the Department of Pharmacology in Index Super Speciality Hospital, where the convergence of research and patient care leads to pioneering healthcare solutions.",
+      "intro": "Welcome to the Department of Pharmacology at Index Super Speciality Hospital, where excellence in pharmaceutical sciences converges with a commitment to patient care and safety. Our department plays a pivotal role in ensuring the judicious use of medications, optimizing therapeutic outcomes, and minimizing potential risks.",
+      "paragraphs": [
+        "At Index, our Pharmacology team comprises highly skilled professionals and researchers dedicated to advancing pharmaceutical knowledge and practice. Through rigorous academic programs, we empower our students with a profound understanding of drug mechanisms, interactions, and pharmacotherapeutic strategies.",
+        "In the clinical realm, our department collaborates closely with other medical specialties to personalize treatment plans for patients. We contribute to the hospital's commitment to evidence-based medicine, ensuring that medication regimens align with the latest research and best practices.",
+        "Research initiatives within the Department of Pharmacology focus on drug discovery, efficacy, and safety, contributing to advancements in medical science. Our endeavors extend beyond the classroom, aiming to enhance patient care through innovative pharmaceutical solutions.",
+        "Join us at the forefront of pharmaceutical excellence and patient-centered care. The Department of Pharmacology at Index Super Speciality Hospital is dedicated to shaping the future of healthcare through education, research, and the responsible use of pharmacotherapeutics."
+      ],
+      "highlights": [
+        "Drug mechanism, safety & interaction research",
+        "Evidence-based pharmacotherapeutic support",
+        "Clinical collaboration across specialties"
+      ],
+      "email": "appointment@indexgroup.in",
+      "phone": "+91 78801 54609",
+      "doctors": [],
+      "museumItems": [],
+      "pageTitle": "Department of Pharmacology | Index Super Speciality Hospital, Indore",
+      "metaDescription": "Department of Pharmacology at Index Super Speciality Hospital, Indore — pharmaceutical sciences, drug safety research, and clinical support."
+    }
+  ]
+}

@@ -1,37 +1,38 @@
+// Dynamic clinical search overlay searching all 19 departments from departments.json and specialist doctors.
 import React, { useState, useEffect, useRef } from "react";
+import { Link } from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
 import { FaSearch, FaTimes, FaArrowRight, FaPhoneAlt, FaCalendarAlt } from "react-icons/fa";
-import { DEPARTMENTS, DOCTORS, HOSPITAL_INFO, PILLARS } from "../../data/hospitalData";
+import departmentsData from "../../content/departments/departments.json";
+import { DOCTORS } from "../../data/hospitalData";
+import { SITE } from "../../content/site";
 
 const SearchModal = ({ isOpen, onClose, onBookDepartment }) => {
   const [query, setQuery] = useState("");
   const inputRef = useRef(null);
 
   useEffect(() => {
-    if (isOpen) {
-      setTimeout(() => inputRef.current?.focus(), 80);
-      document.body.style.overflow = "hidden";
-      const onKey = (e) => {
-        if (e.key === "Escape") onClose();
-      };
-      window.addEventListener("keydown", onKey);
-      return () => {
-        document.body.style.overflow = "";
-        window.removeEventListener("keydown", onKey);
-      };
-    } else {
+    if (!isOpen) {
       document.body.style.overflow = "";
+      return;
     }
+    setTimeout(() => inputRef.current?.focus(), 80);
+    document.body.style.overflow = "hidden";
+    const onKey = (e) => e.key === "Escape" && onClose();
+    window.addEventListener("keydown", onKey);
+    return () => {
+      document.body.style.overflow = "";
+      window.removeEventListener("keydown", onKey);
+    };
   }, [isOpen, onClose]);
 
   const q = query.trim().toLowerCase();
-
-  const matchedDepartments = DEPARTMENTS.filter(
+  const matchedDepartments = departmentsData.departments.filter(
     (d) =>
       !q ||
-      d.name.toLowerCase().includes(q) ||
+      d.title.toLowerCase().includes(q) ||
       d.category.toLowerCase().includes(q) ||
-      d.procedures.some((p) => p.toLowerCase().includes(q))
+      d.shortDesc.toLowerCase().includes(q)
   );
 
   const matchedDoctors = DOCTORS.filter(
@@ -42,11 +43,7 @@ const SearchModal = ({ isOpen, onClose, onBookDepartment }) => {
       doc.qualification.toLowerCase().includes(q)
   );
 
-  const matchedPillars = PILLARS.filter(
-    (p) => !q || p.title.toLowerCase().includes(q) || p.summary.toLowerCase().includes(q)
-  );
-
-  const quickTags = ["Cardiology", "Neurology", "Dr. Sudhir", "Urology", "IVF", "CT Scan"];
+  const quickTags = ["Cardiology", "ENT", "Orthopaedics", "Ophthalmology", "Neurology", "IVF", "Pathology"];
 
   return (
     <AnimatePresence>
@@ -69,7 +66,6 @@ const SearchModal = ({ isOpen, onClose, onBookDepartment }) => {
             className="w-full max-w-2xl bg-[#FAF8F5] rounded-3xl shadow-2xl border border-black/10 overflow-hidden max-h-[85vh] flex flex-col"
             onClick={(e) => e.stopPropagation()}
           >
-            {/* Search Input Bar */}
             <div className="bg-white px-4 sm:px-5 py-3.5 border-b border-black/8 flex items-center gap-3">
               <FaSearch className="text-[#8C001A] text-sm shrink-0" />
               <input
@@ -77,15 +73,11 @@ const SearchModal = ({ isOpen, onClose, onBookDepartment }) => {
                 type="text"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
-                placeholder="Search specialties, 3T MRI, robotic surgery, ICU..."
+                placeholder={SITE.ui.searchPlaceholder}
                 className="flex-1 bg-transparent text-sm sm:text-base text-[#0D1117] placeholder:text-gray-400 focus:outline-none"
               />
               {query && (
-                <button
-                  type="button"
-                  onClick={() => setQuery("")}
-                  className="text-xs font-semibold text-[#525B66] hover:text-[#0D1117] px-2 py-1 cursor-pointer"
-                >
+                <button type="button" onClick={() => setQuery("")} className="text-xs font-semibold text-[#525B66] px-2 py-1 cursor-pointer">
                   Clear
                 </button>
               )}
@@ -99,60 +91,44 @@ const SearchModal = ({ isOpen, onClose, onBookDepartment }) => {
               </button>
             </div>
 
-            {/* Quick Tags */}
             <div className="px-4 sm:px-5 py-2.5 bg-white/60 border-b border-black/5 flex items-center gap-1.5 overflow-x-auto no-scrollbar">
-              <span className="text-[10px] font-bold uppercase tracking-wider text-[#525B66] shrink-0 mr-1">
-                Quick:
-              </span>
+              <span className="text-[10px] font-bold uppercase tracking-wider text-[#525B66] shrink-0 mr-1">Quick:</span>
               {quickTags.map((tag) => (
                 <button
                   key={tag}
                   type="button"
                   onClick={() => setQuery(tag)}
-                  className="px-2.5 py-1 rounded-full bg-white border border-black/10 text-[11px] font-semibold text-[#0D1117] hover:border-[#8C001A] hover:text-[#8C001A] shrink-0 transition-colors cursor-pointer"
+                  className="px-2.5 py-1 rounded-full bg-white border border-black/10 text-[11px] font-semibold text-[#0D1117] hover:border-[#8C001A] hover:text-[#8C001A] shrink-0 cursor-pointer"
                 >
                   {tag}
                 </button>
               ))}
             </div>
 
-            {/* Results */}
             <div className="p-4 sm:p-5 overflow-y-auto space-y-5">
               {matchedDepartments.length > 0 && (
                 <div className="space-y-2">
                   <p className="text-[11px] font-bold uppercase tracking-widest text-[#525B66]">
-                    Centers of Excellence ({matchedDepartments.length})
+                    Departments ({matchedDepartments.length})
                   </p>
                   <div className="divide-y divide-black/6 bg-white rounded-2xl border border-black/8 overflow-hidden">
                     {matchedDepartments.map((dept) => (
-                      <div
-                        key={dept.id}
-                        className="p-3.5 flex items-center justify-between gap-3 hover:bg-[#FAF8F5] transition-colors"
-                      >
-                        <div className="flex items-center gap-3 min-w-0">
-                          <img
-                            src={dept.image}
-                            alt={dept.name}
-                            className="w-12 h-12 rounded-xl object-cover shrink-0 border border-black/8"
-                          />
+                      <div key={dept.id} className="p-3.5 flex items-center justify-between gap-3 hover:bg-[#FAF8F5]">
+                        <Link to={dept.slug} onClick={onClose} className="flex items-center gap-3 min-w-0 flex-1">
+                          <img src={dept.image} alt={dept.title} className="w-12 h-12 rounded-xl object-cover shrink-0 border border-black/8" />
                           <div className="min-w-0">
-                            <p className="text-sm font-bold text-[#0D1117] truncate">{dept.name}</p>
-                            <p className="text-[11px] text-[#525B66] truncate">
-                              {dept.procedures.join(" · ")}
-                            </p>
+                            <p className="text-sm font-bold text-[#0D1117] truncate">{dept.title}</p>
+                            <p className="text-[11px] text-[#525B66] truncate">{dept.category}</p>
                           </div>
-                        </div>
-                        <button
-                          type="button"
-                          onClick={() => {
-                            onClose();
-                            onBookDepartment(dept.name);
-                          }}
-                          className="shrink-0 min-h-[36px] px-3 rounded-lg bg-[#8C001A]/8 hover:bg-[#8C001A] text-[#8C001A] hover:text-white text-xs font-bold flex items-center gap-1.5 transition-colors cursor-pointer"
+                        </Link>
+                        <Link
+                          to={dept.slug}
+                          onClick={onClose}
+                          className="shrink-0 min-h-[36px] px-3 rounded-lg bg-[#8C001A]/8 hover:bg-[#8C001A] text-[#8C001A] hover:text-white text-xs font-bold inline-flex items-center gap-1.5 transition-colors"
                         >
-                          <span>Book</span>
+                          <span>View</span>
                           <FaArrowRight className="text-[10px]" />
-                        </button>
+                        </Link>
                       </div>
                     ))}
                   </div>
@@ -173,17 +149,12 @@ const SearchModal = ({ isOpen, onClose, onBookDepartment }) => {
                           onClose();
                           onBookDepartment(doc.department, doc.name);
                         }}
-                        className="p-3 bg-white rounded-2xl border border-black/8 hover:border-[#8C001A]/40 transition-colors flex items-center gap-3 text-left cursor-pointer"
+                        className="p-3 bg-white rounded-2xl border border-black/8 hover:border-[#8C001A]/40 flex items-center gap-3 text-left cursor-pointer"
                       >
-                        <img
-                          src={doc.image}
-                          alt={doc.name}
-                          className="w-11 h-11 rounded-xl object-cover object-top shrink-0"
-                        />
+                        <img src={doc.image} alt={doc.name} className="w-11 h-11 rounded-xl object-cover object-top shrink-0" />
                         <div className="min-w-0">
                           <p className="text-xs font-bold text-[#0D1117] truncate">{doc.name}</p>
                           <p className="text-[10px] text-[#8C001A] font-semibold truncate">{doc.department}</p>
-                          <p className="text-[10px] text-[#525B66] truncate">{doc.qualification}</p>
                         </div>
                       </button>
                     ))}
@@ -191,42 +162,13 @@ const SearchModal = ({ isOpen, onClose, onBookDepartment }) => {
                 </div>
               )}
 
-              {matchedPillars.length > 0 && (
-                <div className="space-y-2">
-                  <p className="text-[11px] font-bold uppercase tracking-widest text-[#525B66]">
-                    Hospital Capabilities
-                  </p>
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-                    {matchedPillars.map((p) => (
-                      <a
-                        key={p.id}
-                        href="#pillars"
-                        onClick={onClose}
-                        className="p-3.5 bg-white rounded-2xl border border-black/8 hover:border-[#8C001A]/40 transition-colors"
-                      >
-                        <span className="text-[10px] font-bold uppercase tracking-wider text-[#8C001A]">
-                          {p.badge}
-                        </span>
-                        <p className="text-xs font-bold text-[#0D1117] mt-0.5">{p.title}</p>
-                      </a>
-                    ))}
-                  </div>
-                </div>
-              )}
-
-              {matchedDepartments.length === 0 && matchedDoctors.length === 0 && matchedPillars.length === 0 && (
+              {matchedDepartments.length === 0 && matchedDoctors.length === 0 && (
                 <div className="text-center py-8 space-y-3">
                   <p className="font-serif text-2xl text-[#0D1117]">No exact clinical match found</p>
-                  <p className="text-xs text-[#525B66]">
-                    Speak directly with our 24×7 medical concierge or schedule a general physician consultation.
-                  </p>
-                  <div className="flex items-center justify-center gap-2.5 pt-1">
-                    <a
-                      href={HOSPITAL_INFO.helplineTel}
-                      className="px-4 py-2.5 rounded-xl bg-white border border-black/12 text-xs font-bold text-[#0D1117] inline-flex items-center gap-2"
-                    >
+                  <div className="flex items-center justify-center gap-2.5">
+                    <a href={SITE.phoneHref} className="px-4 py-2.5 rounded-xl bg-white border border-black/12 text-xs font-bold text-[#0D1117] inline-flex items-center gap-2">
                       <FaPhoneAlt className="text-[#8C001A]" />
-                      <span>{HOSPITAL_INFO.helplineDisplay}</span>
+                      <span>{SITE.phoneDisplay}</span>
                     </a>
                     <button
                       type="button"
@@ -237,7 +179,7 @@ const SearchModal = ({ isOpen, onClose, onBookDepartment }) => {
                       className="px-4 py-2.5 rounded-xl bg-[#8C001A] text-white text-xs font-bold inline-flex items-center gap-2 cursor-pointer"
                     >
                       <FaCalendarAlt />
-                      <span>Book General OPD</span>
+                      <span>{SITE.ui.bookCta}</span>
                     </button>
                   </div>
                 </div>

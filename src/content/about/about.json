@@ -1,0 +1,247 @@
+{
+  "pages": [
+    {
+      "id": "about-us",
+      "slug": "/about-us/",
+      "kicker": "About Index Hospital",
+      "title": "About Us",
+      "subtitle": "Compassionate Care, Advanced Expertise — Welcome to Index Super Speciality Hospital, Indore.",
+      "image": "/images/about/campus-overview.jpg",
+      "imageAlt": "Index Super Speciality Hospital Campus, Indore",
+      "pageTitle": "About Us | Index Super Speciality Hospital, Indore",
+      "metaDescription": "Index Super Speciality Hospital in Indore delivers comprehensive multi-disciplinary healthcare, cutting-edge technology, and compassionate patient-centric care.",
+      "sections": [
+        {
+          "heading": "Welcome to Index Super Speciality Hospital, Indore",
+          "paragraphs": [
+            "Index Super Speciality Hospital, located in the heart of the city, is renowned for its exceptional healthcare services. With a strong commitment to providing superior medical care, we have become a trusted destination for the community, offering a wide range of services to meet the diverse needs of our patients.",
+            "At Index Super Speciality Hospital, we believe in delivering a comprehensive healthcare experience that goes beyond just medical expertise. Our state-of-the-art facility is equipped with cutting-edge technologies, allowing us to provide the highest quality of care to our patients. Our team of compassionate healthcare professionals ensures that each patient receives personalized attention and support throughout their journey to recovery.",
+            "As a leading healthcare institution in Indore, we are dedicated to the well-being of our community. From routine check-ups to advanced treatments, we strive to enhance the health and lives of our patients by offering a wide range of medical services. At Index Super Speciality Hospital, your health is our top priority, and we are committed to creating a healthier and happier community through innovation, compassion, and unwavering dedication."
+          ]
+        },
+        {
+          "heading": "Why Choose Us?",
+          "bullets": [
+            "Expertise and Experience: Our team consists of highly skilled and experienced healthcare professionals dedicated to providing top-notch medical care.",
+            "Comprehensive Healthcare Services: From preventive care to specialized treatments, we offer a wide range of medical services, ensuring all your healthcare needs are met under one roof.",
+            "Focus on Quality and Safety: We adhere to the highest standards of quality and safety protocols, providing a secure and reliable environment for your healthcare journey.",
+            "Community Trust and Reputation: Index Super Speciality Hospital is a trusted name in the community, known for its reliability, integrity, and commitment to delivering exceptional healthcare services."
+          ]
+        },
+        {
+          "heading": "Our Core Clinical Services",
+          "bullets": [
+            "Cardiology: Comprehensive heart care including diagnostics, interventions, and cardiac rehabilitation.",
+            "Neurology and Neurosurgery: Advanced treatments for neurological disorders and surgical interventions.",
+            "Oncology: Comprehensive cancer care including chemotherapy, radiation therapy, and surgical options.",
+            "Orthopedics: Specialized care for bone and joint-related conditions, from diagnosis to rehabilitation.",
+            "Gastroenterology: Diagnosis and treatment of digestive system disorders using advanced procedures.",
+            "Maternity and Pediatrics: Expert care for expecting mothers and comprehensive pediatric services.",
+            "Critical Care: State-of-the-art facilities for critical and intensive care management."
+          ]
+        },
+        {
+          "heading": "Community Engagement",
+          "paragraphs": [
+            "We are deeply rooted in our community and actively engage in various health awareness programs, screenings, and outreach initiatives to promote well-being and preventive healthcare.",
+            "At Index Super Speciality Hospital, we understand the trust you place in us for your health needs, and we are committed to exceeding your expectations at every step of your healthcare journey. Your health and comfort are our priority, and we strive to make a meaningful difference in your life. Your Health, Our Priority."
+          ]
+        }
+      ],
+      "gallery": [
+        { "image": "/images/about/emergency-care.jpg", "title": "Emergency Care Unit", "category": "Critical Care" },
+        { "image": "/images/about/mri-unit.jpg", "title": "MRI Diagnostic Unit", "category": "Imaging" },
+        { "image": "/images/about/campus-overview.jpg", "title": "Hospital Campus", "category": "Campus" }
+      ],
+      "links": [
+        { "label": "Chairman's Message", "to": "/chairman/" },
+        { "label": "Mission, Vision & Values", "to": "/mission-visions/" },
+        { "label": "Certificates & Accreditations", "to": "/certificates/" }
+      ]
+    },
+    {
+      "id": "chairman",
+      "slug": "/chairman/",
+      "kicker": "Leadership Message",
+      "title": "Chairman's Message",
+      "subtitle": "Shri Suresh Singh Bhadoria — Chairman, Index Group of Institutions & Mayank Welfare Foundation",
+      "image": "/images/about/chairman.png",
+      "imageAlt": "Shri Suresh Singh Bhadoria, Chairman, Index Group of Institutions",
+      "pageTitle": "Chairman's Message | Index Super Speciality Hospital, Indore",
+      "metaDescription": "Message from Shri Suresh Singh Bhadoria, Chairman of Index Group of Institutions and Index Super Speciality Hospital, Indore.",
+      "sections": [
+        {
+          "heading": "Greetings from Shri Suresh Singh Bhadoria",
+          "paragraphs": [
+            "It is with immense pleasure and a deep sense of responsibility that I extend a warm welcome to you on behalf of Index Super Speciality Hospital. As the Chairman of this esteemed institution, I take great pride in sharing our commitment to fostering a healthier tomorrow.",
+            "At Index Super Speciality Hospital, we believe that healthcare is not merely a service; it is a calling, a responsibility, and a commitment to the well-being of our community. Our journey began with a vision to redefine healthcare by blending compassion, innovation, and excellence. Today, as we stand at the forefront of medical care, our commitment to this vision remains unwavering.",
+            "Our primary goal is to provide accessible and comprehensive healthcare that meets the evolving needs of our diverse community. We understand that health is not just the absence of illness but a state of complete physical, mental, and social well-being. With this holistic perspective, we have developed a healthcare ecosystem that focuses on prevention, early diagnosis, and advanced treatment modalities.",
+            "Index Super Speciality Hospital is more than just a medical facility; it is a sanctuary of healing where every patient is treated with dignity and respect. Our dedicated team of healthcare professionals, from skilled physicians to compassionate support staff, works tirelessly to ensure that every individual receives personalized care.",
+            "As we navigate the complexities of the ever-evolving healthcare landscape, innovation remains at the core of our approach. We continually invest in state-of-the-art technology and medical advancements to provide our patients with the best possible outcomes across Cardiology, Neurosurgery, Neurology, Pediatrics, Psychiatry, Orthopedics, and Gastroenterology.",
+            "Moreover, we understand the significance of community engagement in promoting a culture of health. Through various outreach programs, health camps, and educational initiatives, we actively work towards creating awareness and encouraging preventive healthcare practices.",
+            "In closing, I invite you to explore Index Super Speciality Hospital — a place where healing is not just a service but a way of life. Best regards, Shri Suresh Singh Bhadoria (Chairman, Index Group of Institutions, Indore)."
+          ]
+        }
+      ],
+      "links": [
+        { "label": "Vice-Chairman's Message", "to": "/vice-chairman/" },
+        { "label": "Medical Superintendent", "to": "/medical-superintendent/" },
+        { "label": "About Index Hospital", "to": "/about-us/" }
+      ]
+    },
+    {
+      "id": "vice-chairman",
+      "slug": "/vice-chairman/",
+      "kicker": "Leadership Message",
+      "title": "Vice-Chairman's Message",
+      "subtitle": "Mr. Mayankraj Singh Bhadoria — Vice-Chairman, Index Medical College & Mayank Welfare Foundation",
+      "image": "/images/about/vice-chairman.png",
+      "imageAlt": "Mr. Mayankraj Singh Bhadoria, Vice-Chairman",
+      "pageTitle": "Vice-Chairman's Message | Index Super Speciality Hospital, Indore",
+      "metaDescription": "Message from Mr. Mayankraj Singh Bhadoria, Vice-Chairman of Index Medical College and Super Speciality Hospital, Indore.",
+      "sections": [
+        {
+          "heading": "Dear Members of the Index Hospital Community",
+          "paragraphs": [
+            "It is both an honor and a privilege to address you as the Vice-Chairman of Index Super Speciality Hospital. Our institution stands as a testament to the unwavering commitment we have towards providing exceptional healthcare services to our community. In the dynamic landscape of healthcare, Index Super Speciality Hospital strives to be a beacon of hope and healing, embodying the values of compassion, innovation, and excellence.",
+            "As we navigate the complex and evolving field of healthcare, our commitment to patient-centered care remains at the forefront of our mission. We recognize that each individual who walks through our doors is unique, and their journey to health is a personal one. It is our responsibility to provide not only medical expertise but also a compassionate and supportive environment that fosters healing and well-being.",
+            "At Index Super Speciality Hospital, we believe in pushing the boundaries of medical innovation. Our state-of-the-art facilities and cutting-edge technology are a testament to our dedication to staying at the forefront of medical advancements.",
+            "Our journey is guided by a vision — a vision to create a healthier and happier community. Health goes beyond the absence of illness; it encompasses physical, mental, and social well-being. We strive to be a holistic healthcare provider, addressing not only immediate medical needs but also promoting preventive care and health education.",
+            "Our array of services spans from advanced cardiac care to specialized pediatric services, comprehensive neurosurgery, and mental health support. We believe in treating not just the illness but the individual, acknowledging the unique circumstances and needs of each patient.",
+            "Thank you for entrusting us with your health. Best regards, Mr. Mayankraj Singh Bhadoria (Vice-Chairman, Index Medical College, Indore & Mayank Welfare Foundation)."
+          ]
+        }
+      ],
+      "links": [
+        { "label": "Chairman's Message", "to": "/chairman/" },
+        { "label": "Medical Superintendent", "to": "/medical-superintendent/" },
+        { "label": "Mission, Vision & Values", "to": "/mission-visions/" }
+      ]
+    },
+    {
+      "id": "medical-superintendent",
+      "slug": "/medical-superintendent/",
+      "kicker": "Clinical Leadership",
+      "title": "Medical Superintendent's Message",
+      "subtitle": "Dr. Swati Prashant — Medical Superintendent, Index Super Speciality Hospital, Indore",
+      "image": "/images/about/medical-superintendent.jpg",
+      "imageAlt": "Dr. Swati Prashant, Medical Superintendent",
+      "pageTitle": "Medical Superintendent | Index Super Speciality Hospital, Indore",
+      "metaDescription": "Message from Dr. Swati Prashant, Medical Superintendent at Index Super Speciality Hospital, Indore.",
+      "sections": [
+        {
+          "heading": "Dear Patients, Families, and Well-Wishers",
+          "paragraphs": [
+            "I am delighted to extend a warm welcome to you on behalf of Index Super Speciality Hospital as the Medical Superintendent. It is both an honor and a privilege to be a part of a healthcare institution committed to excellence, compassion, and the well-being of our community.",
+            "At Index Super Speciality Hospital, our mission is clear — to provide the highest quality of healthcare services with a patient-centered approach. We understand that health is a delicate and personal matter, and our team of dedicated professionals is committed to ensuring that you receive the best care possible.",
+            "As the Medical Superintendent, my role is not only to oversee the day-to-day operations of the hospital but also to ensure that every patient receives individualized and comprehensive care. We believe in fostering an environment of healing, where medical expertise is complemented by empathy and understanding.",
+            "Index Super Speciality Hospital is equipped with state-of-the-art facilities and technology, enabling us to provide accurate diagnoses and innovative treatments. Our commitment to excellence is reflected in the continuous professional development of our staff and the incorporation of the latest medical practices into our services.",
+            "It is our firm belief that healthcare should be accessible to all, and we strive to create an inclusive environment where every patient feels valued and cared for. Beyond treatment, we focus on prevention and community engagement through health camps and awareness initiatives.",
+            "Thank you for choosing Index Super Speciality Hospital. We look forward to being your healthcare partner on your journey to optimal health and well-being. Best regards, Dr. Swati Prashant (Medical Superintendent)."
+          ]
+        }
+      ],
+      "links": [
+        { "label": "About Index Hospital", "to": "/about-us/" },
+        { "label": "All Departments", "to": "/other/" },
+        { "label": "Certificates & Accreditations", "to": "/certificates/" }
+      ]
+    },
+    {
+      "id": "mission-visions",
+      "slug": "/mission-visions/",
+      "aliases": ["/mission-vision/"],
+      "kicker": "Core Purpose",
+      "title": "Mission, Vision & Values",
+      "subtitle": "Committed to world-class, compassionate, and ethical care for every patient, every time.",
+      "image": "/images/about/mission-1.jpg",
+      "imageAlt": "Index Super Speciality Hospital Team & Care",
+      "pageTitle": "Mission, Vision & Values | Index Super Speciality Hospital, Indore",
+      "metaDescription": "Mission, Vision, and Core Values (Respect, Quality & Safety, Integrity, Teamwork, Innovation) at Index Super Speciality Hospital, Indore.",
+      "sections": [
+        {
+          "heading": "Our Mission",
+          "paragraphs": [
+            "Index Super Speciality Hospital is dedicated to providing exceptional, patient-centred healthcare that emphasizes compassion, innovation, and collaboration. Our mission is to enhance the well-being of our community by delivering high-quality medical services, fostering a culture of continuous learning, and embracing cutting-edge technologies to ensure the best possible outcomes for our patients."
+          ]
+        },
+        {
+          "heading": "Our Vision",
+          "paragraphs": [
+            "Index Super Speciality Hospital envisions a healthier and happier society where every individual has access to world-class healthcare. We aspire to be a leader in medical excellence, setting new standards for patient care, medical research, and education. Through our unwavering commitment to innovation and empathy, we strive to positively transform the healthcare landscape, ensuring that our patients receive personalized, comprehensive, and holistic treatment, and empowering them to lead fulfilling lives."
+          ]
+        },
+        {
+          "heading": "Our Core Values",
+          "bullets": [
+            "Respect: We promise to honour the dignity, individuality and rights of everyone at Index Super Speciality Hospital, and to pay particular attention to patients' rights to privacy, confidentiality and information.",
+            "Quality & Safety: We ensure the highest standards and excellent outcomes through effective interactions, decision-making, and actions.",
+            "Integrity: We adhere to high moral principles and professional standards by a commitment to honesty, confidentiality, trust, respect, and transparency.",
+            "Teamwork: We work together to ensure the best possible care, safety, and well-being of our patients and fellow caregivers.",
+            "Innovation: We drive small and large changes to transform healthcare everywhere.",
+            "Equity & Access: Affordable care for all sections of society."
+          ]
+        }
+      ],
+      "gallery": [
+        { "image": "/images/about/mission-1.jpg", "title": "Patient-First Care", "category": "Values" },
+        { "image": "/images/about/mission-2.jpg", "title": "Clinical Quality & Training", "category": "Excellence" }
+      ],
+      "links": [
+        { "label": "About Index Hospital", "to": "/about-us/" },
+        { "label": "Certificates & Accreditations", "to": "/certificates/" },
+        { "label": "Chairman's Message", "to": "/chairman/" }
+      ]
+    },
+    {
+      "id": "certificates",
+      "slug": "/certificates/",
+      "kicker": "Accreditations & Licences",
+      "title": "Certificates & Accreditations",
+      "subtitle": "Official NABH, NABL, ISO-IIDS, ISO-IMCHRC certifications and Madhya Pradesh Nursing Home Registration.",
+      "image": "/images/certificates/malwanchal-cert.png",
+      "imageAlt": "Index Hospital Certifications",
+      "pageTitle": "Certificates & Accreditations | Index Super Speciality Hospital",
+      "metaDescription": "Verified NABH, NABL, ISO-IIDS, ISO-IMCHRC certifications and official hospital licenses of Index Super Speciality Hospital, Indore.",
+      "sections": [
+        {
+          "heading": "NABH Accreditation",
+          "paragraphs": [
+            "Index Super Speciality Hospital is honored to possess the esteemed NABH certification, which serves as evidence of our steadfast dedication to providing top-notch healthcare. This recognition from the National Accreditation Board for Hospitals & Healthcare Providers demonstrates our strict adherence to rigorous global standards in terms of patient care, safety, and service excellence."
+          ]
+        },
+        {
+          "heading": "NABL Certification",
+          "paragraphs": [
+            "Index Super Speciality Hospital is honored to possess the esteemed NABL (National Accreditation Board for Testing and Calibration Laboratories) certification, validating precision, accuracy, and safety across diagnostic and laboratory procedures."
+          ]
+        },
+        {
+          "heading": "ISO-IIDS & ISO-IMCHRC Certifications",
+          "paragraphs": [
+            "Our ISO-IIDS and ISO-IMCHRC certifications signify our dedication to quality patient care, implementing advanced medical practices, maintaining a secure information management system, and upholding global benchmarks for patient safety."
+          ]
+        },
+        {
+          "heading": "Official Nursing Home Registration & License",
+          "paragraphs": [
+            "Certificate of Registration & License under Section 4 and Sub-Section (3) of Section 4 of the Madhya Pradesh Upcharyagriha Tatha Rujopchar Sambandhi Sthapanaye (Registrikaran Tatha Anugyapan) Adhiniyam, 1973 and Rules 1997 — Registration No. 243 dated 01-Apr-2023, issued to Shri Suresh Bhadoria for Index Medical College Hospital and Research Center (Allopathy system, valid 01-Apr-2023 to 31-Mar-2026)."
+          ]
+        }
+      ],
+      "documents": [
+        { "label": "NABH Entry Level Certificate (PDF)", "url": "/docs/NABH-ENTRY-LEVEL.pdf" }
+      ],
+      "gallery": [
+        { "image": "/images/certificates/malwanchal-cert.png", "title": "University & Institutional Certificate", "category": "Certificate" },
+        { "image": "/images/certificates/license-1.jpg", "title": "MP Nursing Home License (Sec. 4)", "category": "License" },
+        { "image": "/images/certificates/license-2.jpg", "title": "Certificate of Registration (Reg. 243)", "category": "Registration" }
+      ],
+      "links": [
+        { "label": "About Us", "to": "/about-us/" },
+        { "label": "Government Schemes", "to": "/government-schemes/" },
+        { "label": "All Departments", "to": "/other/" }
+      ]
+    }
+  ]
+}

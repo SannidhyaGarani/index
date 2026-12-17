@@ -1,0 +1,461 @@
+{
+  "pages": [
+    {
+      "id": "our-advanced-healthcare-technology",
+      "slug": "/our-advanced-healthcare-technology/",
+      "kicker": "Medical Infrastructure",
+      "title": "Advanced Health Care Technology",
+      "subtitle": "Super Speciality Infrastructure & Diagnostic / Surgical Treatment Systems at Index Super Speciality Hospital.",
+      "image": "/images/services/tech-cath-lab.webp",
+      "imageAlt": "Modern Cath Lab and Diagnostic Systems at Index Hospital",
+      "pageTitle": "Advanced Health Care Technology | Index Super Speciality Hospital",
+      "metaDescription": "CT & MRI (3T), PET-CT Scan, Ortho Replacement Robot, Cath Lab, Auto Analysers, Arthroscopy & Laparoscopy units at Index Hospital, Indore.",
+      "paragraphs": [
+        "Index Super Speciality Hospital invests in next-generation diagnostic imaging, interventional cardiac suites, and minimally invasive surgical systems to ensure rapid clinical accuracy and faster patient recovery."
+      ],
+      "techCards": [
+        { "title": "CT & MRI (3T) Scan", "desc": "High precision multi-slice neuro and body imaging.", "image": "/official/hero/hero-diagnostics.jpg" },
+        { "title": "PET-CT Scan", "desc": "Advanced metabolic cancer screening.", "image": "/images/services/tech-pet-ct.jpg" },
+        { "title": "BMD Dexa Scanning", "desc": "Bone mineral density assessment.", "image": "/images/services/tech-bmd-dexa.png" },
+        { "title": "Ortho Replacement Robot", "desc": "Robotic-assisted joint replacement systems.", "image": "/images/services/tech-ortho-robot.png" },
+        { "title": "Auto Analysers", "desc": "Fully automated biochemistry diagnostics.", "image": "/images/services/tech-auto-analyser.png" },
+        { "title": "Cath Lab", "desc": "Interventional cardiac & vascular suites.", "image": "/images/services/tech-cath-lab.webp" },
+        { "title": "DR Digital Radiography", "desc": "Instant ultra-low dose digital X-Rays.", "image": "/images/services/tech-digital-xray.jpg" },
+        { "title": "Flat Panel C-Arm", "desc": "High definition real-time surgical imaging.", "image": "/images/services/tech-flat-carm.png" },
+        { "title": "Arthroscopy Unit", "desc": "Minimally invasive keyhole joint surgeries.", "image": "/images/services/tech-arthroscopy.png" },
+        { "title": "Laparoscopy Unit", "desc": "Advanced laser and keyhole abdominal setups.", "image": "/images/services/tech-laparoscopy.png" },
+        { "title": "Laser Surgical Equipments", "desc": "Precision laser treatment workstations.", "image": "/images/services/tech-laser.png" },
+        { "title": "Cosmetic Aesthetic Surgeries", "desc": "Advanced laser & reconstructive workflows.", "image": "/images/services/tech-cosmetic.png" }
+      ],
+      "items": []
+    },
+    {
+      "id": "hospital-services",
+      "slug": "/hospital-services/",
+      "kicker": "Facilities & Support",
+      "title": "Hospital Services",
+      "subtitle": "Explore our comprehensive facilities across Imaging, Cardiology, Labs, Therapy, Support, and 24×7 Emergency.",
+      "image": "/images/services/services-available.jpg",
+      "imageAlt": "Hospital Services at Index Super Speciality Hospital",
+      "pageTitle": "Hospital Services | Index Super Speciality Hospital, Indore",
+      "metaDescription": "24x7 Pharmacy, Blood Bank, Ambulance, 384 Slice CT Scanner, 1.5T MRI, EEG/EMG, 2D Echo, ICCU, and Central Lab at Index Hospital.",
+      "paragraphs": [
+        "Every clinical, diagnostic, therapeutic, and emergency support wing operates seamlessly around the clock to support inpatient and outpatient care."
+      ],
+      "items": [
+        { "title": "24×7 Pharmacy", "desc": "Emergency" },
+        { "title": "24×7 Blood Bank", "desc": "Emergency" },
+        { "title": "24×7 Ambulance Services", "desc": "Emergency" },
+        { "title": "384 Slice CT Scanner", "desc": "Imaging" },
+        { "title": "1.5 Tesla MRI", "desc": "Imaging" },
+        { "title": "Digital X-ray", "desc": "Imaging" },
+        { "title": "Ultrasonography & Color Doppler", "desc": "Imaging" },
+        { "title": "Mammography", "desc": "Imaging" },
+        { "title": "Endoscopy / Colonoscopy / Bronchoscopy", "desc": "Imaging" },
+        { "title": "EEG, EMG & NCV", "desc": "Cardio & Neuro" },
+        { "title": "ECG, 2D Echo & TMT", "desc": "Cardio" },
+        { "title": "Audiometry & BERA Test", "desc": "Labs" },
+        { "title": "Speech Therapy & Clinical Psychology", "desc": "Therapy" },
+        { "title": "ICCU & Central Laboratory", "desc": "Critical Care & Labs" },
+        { "title": "Bio-Medical Engineering & Optometry", "desc": "Support" },
+        { "title": "De-Addiction Centre & Special School", "desc": "Support" }
+      ]
+    },
+    {
+      "id": "wards-rooms",
+      "slug": "/wards-rooms/",
+      "kicker": "Inpatient Accommodation",
+      "title": "Wards & Rooms",
+      "subtitle": "From spacious General Wards to Super Deluxe private accommodations designed for comfort and serene recovery.",
+      "image": "/images/services/wards-rooms.jpg",
+      "imageAlt": "Hospital Wards and Private Rooms at Index Hospital",
+      "pageTitle": "Wards & Rooms | Index Super Speciality Hospital, Indore",
+      "metaDescription": "Super Deluxe Rooms, Deluxe Rooms, Private Rooms, Semi-Private Rooms, and 40 General Wards at Index Super Speciality Hospital, Indore.",
+      "paragraphs": [
+        "Index Super Speciality Hospital offers a spectrum of inpatient accommodations tailored to patient comfort, medical safety, and family convenience."
+      ],
+      "items": [
+        {
+          "title": "Super Deluxe Rooms (20 Beds)",
+          "desc": "Expansive accommodations furnished with a patient bed, air-conditioning, storage drawers, cozy attendant couch, attached washroom, satellite TV, hot water, and extra linen."
+        },
+        {
+          "title": "Deluxe Rooms (25 Beds)",
+          "desc": "Sunlit, spacious rooms with space for one attendant, air-conditioning, storage drawers, attendant couch, attached bathroom, satellite TV, and extra linen."
+        },
+        {
+          "title": "Private Rooms",
+          "desc": "Secluded private accommodations with private bathroom, sofa-cum-bed for a loved one, TV, direct dialing, two-way nurse call system, and personal safe."
+        },
+        {
+          "title": "Semi-Private Rooms",
+          "desc": "Designed for two patients to share while preserving individual space, separate attendant couch, personal TV, direct dialing, two-way nurse call system, and safe."
+        },
+        {
+          "title": "General Wards (40 Spacious Wards)",
+          "desc": "Affordable, clean, and well-staffed medical wards delivering high-quality inpatient nursing and medical care accessible to every patient."
+        }
+      ]
+    },
+    {
+      "id": "clinical-services",
+      "slug": "/clinical-services/",
+      "kicker": "Medical & Surgical Care",
+      "title": "Clinical Services",
+      "subtitle": "Comprehensive broad and super-speciality clinical services across 28 specialized departments.",
+      "image": "/images/services/picu.jpg",
+      "imageAlt": "Clinical Services at Index Hospital",
+      "pageTitle": "Clinical Services | Index Super Speciality Hospital, Indore",
+      "metaDescription": "Full list of clinical medical and surgical services available at Index Super Speciality Hospital, Indore.",
+      "paragraphs": [
+        "Our clinical services span primary internal medicine, critical care, oncology, neurology, cardiology, organ transplantation, and reconstructive surgery."
+      ],
+      "items": [
+        "Anesthesiology (एनेस्थिसियोलॉजी)",
+        "Cardiology (कार्डियलजी)",
+        "Cardiothoracic Surgery (कार्डियोथोरेसिक)",
+        "Critical Care (क्रिटिकल केयर)",
+        "Dentistry (डेंटिस्ट्री)",
+        "Dermatology and Venereology (डर्मेटोलॉजी और वेनिरोलॉजी)",
+        "Endocrinology (एंडोक्रिनॉलॉजी)",
+        "IVF (आई वी एफ)",
+        "Medical Gastroenterology (मेडिकल गैस्ट्रोएंटरोलॉजी)",
+        "General Medicine (मेडिसिन विभाग)",
+        "Medical Oncology (मेडिकल ऑन्कॉलॉजी)",
+        "Obstetrics and Gynecology (प्रसूति एवं स्त्री रोग)",
+        "Nephrology including Dialysis (नेफ्रोलॉजी सहित डायलिसिस)",
+        "General Surgery (सर्जरी विभाग)",
+        "Neuro Surgery (न्यूरो सर्जरी)",
+        "Neonatology (न्यूनेटोलॉजी)",
+        "Neurology (न्यूरोलॉजी)",
+        "Pediatric Surgery (पेडियाट्रिक सर्जरी)",
+        "Pediatrics (पेडियाट्रिक)",
+        "Psychiatry (मनोरोग विभाग)",
+        "Plastic and Reconstructive Surgery (प्लास्टिक एंड रेकंसट्रक्टिव सर्जरी)",
+        "Surgical Oncology (सर्जिकल ऑन्कॉलॉजी)",
+        "Vascular Surgery (वास्कुलर सर्जरी)",
+        "Respiratory Medicine (रेस्पिरेटरी मेडिसिन)",
+        "Ophthalmology & Corneal Transplant (नेत्र विज्ञान और कॉर्नियल प्रत्यारोपण)",
+        "Orthopedic & Joint Replacement (हड्डी रोग और जोड़ ट्रांसप्लांट)",
+        "Otorhinolaryngology (ओटोराइनोलेरिंगोलॉजी)",
+        "Urology and Renal Transplant (यूरोलॉजी और रेनल ट्रांसप्लांट)"
+      ]
+    },
+    {
+      "id": "diagnostic-services",
+      "slug": "/diagnostic-services/",
+      "kicker": "Diagnostics",
+      "title": "Diagnostic Services",
+      "subtitle": "Precision cardiac, neurological, pulmonary, and imaging diagnostic investigations.",
+      "image": "/images/services/sonography.jpg",
+      "imageAlt": "Diagnostic Services at Index Hospital",
+      "pageTitle": "Diagnostic Services | Index Super Speciality Hospital, Indore",
+      "metaDescription": "2D Echo, Audiometry, Bronchoscopy, CT, Cath Lab, EEG, EMG, MRI, Mammography, Spirometry, and Endoscopy at Index Hospital.",
+      "paragraphs": [
+        "Index Super Speciality Hospital operates a full suite of non-invasive and minimally invasive diagnostic facilities to guide accurate clinical decision-making."
+      ],
+      "items": [
+        "2D Echo (2 डी ईको)",
+        "Audiometry (ऑडिओमेट्री)",
+        "Bronchoscopy (ब्रॉंकोस्कोपी)",
+        "Bone Densitometry (बोन डेंसिटोमेट्री)",
+        "CT Scanning (सी.टी. स्कैनिंग)",
+        "DSA Lab / Cath Lab (डी.एस.ए लैब / कैथ लैब)",
+        "E.E.G (इ.इ.जी)",
+        "E.M.G (इ.एम.जी)",
+        "Holter Monitoring (होल्टर मॉनिटरिंग)",
+        "X-Ray (एक्स-रे)",
+        "T.M.T. / Treadmill Testing (टी.एम.टी)",
+        "E.P. Electrophysiology (इ.पी)",
+        "M.R.I (एम.आर.आई)",
+        "Mammography (मैमोग्राफी)",
+        "Spirometry (स्पायरोमेट्री)",
+        "Ultrasound (अल्ट्रासाउंड)",
+        "Urodynamic Studies (यूरोडायनामिक स्टडीज़)",
+        "Colonoscopy (कोलोनोस्कोपी)",
+        "Color Doppler (कलर डोप्पलर)",
+        "Endoscopy (एंडोस्कोपी)"
+      ]
+    },
+    {
+      "id": "professions-allied-to-medicine",
+      "slug": "/professions-allied-to-medicine/",
+      "kicker": "Allied Health",
+      "title": "Professions Allied to Medicine",
+      "subtitle": "Rehabilitation, nutrition, psychological counseling, and speech therapy supporting total recovery.",
+      "image": "/images/services/physiotherapy.jpg",
+      "imageAlt": "Physiotherapy and Allied Health Services",
+      "pageTitle": "Professions Allied to Medicine | Index Super Speciality Hospital",
+      "metaDescription": "Dietetics, Physiotherapy, Psychology, Occupational Therapy, and Speech & Language Therapy at Index Super Speciality Hospital.",
+      "paragraphs": [
+        "Multidisciplinary allied health specialists collaborate with doctors across wards and outpatient clinics to speed functional recovery and long-term wellness."
+      ],
+      "items": [
+        "Dietetics (डाइटेटिक्स)",
+        "Physiotherapy (फिजियोथेरेपी)",
+        "Psychology (साइकोलॉजी)",
+        "Occupational Therapy (ऑक्यूपेशनल थेरेपी)",
+        "Speech and Language Therapy (स्पीच एंड लैंग्वेज थेरेपी)"
+      ]
+    },
+    {
+      "id": "laboratory-services",
+      "slug": "/laboratory-services/",
+      "kicker": "Pathology & Research",
+      "title": "Laboratory Services",
+      "subtitle": "NABL-accredited automated biochemistry, hematology, microbiology, molecular, and histopathology laboratories.",
+      "image": "/images/services/pathology-lab.jpg",
+      "imageAlt": "Laboratory Services at Index Hospital",
+      "pageTitle": "Laboratory Services | Index Super Speciality Hospital, Indore",
+      "metaDescription": "Clinical Biochemistry, Central Research Lab, Microbiology & Serology, Cytopathology, Histopathology, Hematology, and Molecular Lab.",
+      "paragraphs": [
+        "Our central diagnostic laboratories provide accurate, rapid pathology and molecular testing supporting routine health checks as well as critical ICU patients."
+      ],
+      "items": [
+        "Clinical Biochemistry (क्लीनिकल बायोकेमिस्ट्री)",
+        "Central Research Lab (केंद्रीय अनुसंधान प्रयोगशाला)",
+        "Clinical Pathology (क्लीनिकल पैथोलॉजी)",
+        "Cytopathology (साइटोपैथोलॉजी)",
+        "Histopathology (हिस्टोपैथोलॉजी)",
+        "Hematology (हेमाटोलॉजी)",
+        "Molecular Lab (मॉलिक्यूलर लैब)",
+        "Clinical Microbiology & Serology (क्लिनिकल माइक्रोबायोलॉजी और सीरोलॉजी)"
+      ],
+      "gallery": [
+        { "image": "/images/services/lab-1.jpg", "title": "Automated Laboratory Analyzers", "category": "Laboratory" },
+        { "image": "/images/services/lab-2.jpg", "title": "Clinical Testing Wing", "category": "Diagnostics" },
+        { "image": "/official/gallery/dialysis.jpg", "title": "Renal & Dialysis Unit", "category": "Renal Care" }
+      ]
+    },
+    {
+      "id": "services-available",
+      "slug": "/services-available/",
+      "kicker": "Hospital Facilities",
+      "title": "Services Available",
+      "subtitle": "24×7 emergency, ICU wings, operation theatres, blood bank, pharmacy, and ambulance services.",
+      "image": "/images/services/services-available.jpg",
+      "imageAlt": "Hospital Services Available",
+      "pageTitle": "Services Available | Index Super Speciality Hospital, Indore",
+      "metaDescription": "Emergency, OPD, General & Private Wards, OTs, Cath Lab, Pharmacy, Dialysis, Blood Bank, Ambulance, and 9 specialized ICUs.",
+      "paragraphs": [
+        "Index Super Speciality Hospital maintains continuous 24×7 availability across emergency stabilization, surgical suites, blood transfusion, and critical care units."
+      ],
+      "items": [
+        "Emergency Services (आपातकालीन सेवाएं)",
+        "Outpatient Department (बाह्य रोगी विभाग)",
+        "General Wards — Male & Female (सामान्य वार्ड)",
+        "Private Wards (निजी वार्ड)",
+        "Operation Theatres (ऑपरेशन थिएटर)",
+        "Catheterization Laboratory (कैथ लैब)",
+        "Pharmacy (फार्मेसी)",
+        "Dialysis (डायलिसिस)",
+        "Blood Centre & Blood Bank (ब्लड बैंक)",
+        "Ambulance Support Service (एम्बुलेंस सपोर्ट सर्विस)",
+        "Blood Transfusion Services (ब्लड ट्रांसफ्यूजन सर्विसेज)",
+        "Intensive Care Units: ICU, NICU, PICU, Neuro ICU, Surgery ICU, Cardiac ICU, Nephro ICU, RICU, CTVS"
+      ]
+    },
+    {
+      "id": "imaging-services",
+      "slug": "/imaging-services/",
+      "kicker": "Radio-Diagnosis",
+      "title": "Imaging Services",
+      "subtitle": "High-resolution MRI, CT Scan, Ultrasonography, Mammography, Fluoroscopy, and Digital X-Ray.",
+      "image": "/images/services/imaging-services.jpg",
+      "imageAlt": "Medical Imaging Services at Index Hospital",
+      "pageTitle": "Imaging Services | Index Super Speciality Hospital, Indore",
+      "metaDescription": "MRI, CT Scan, NCV, Ultrasonography, Fluoroscopy, Mammography, and DR/CR X-Ray imaging at Index Super Speciality Hospital.",
+      "paragraphs": [
+        "Equipped with modern digital imaging suites staffed by senior radiologists to ensure rapid, precise diagnostic clarity."
+      ],
+      "items": [
+        "MRI (एम.आर.आई)",
+        "CT Scan (सीटी स्कैन)",
+        "NCV (एन.सी.वी)",
+        "Ultra Sonography (अल्ट्रासोनोग्राफी)",
+        "Fluoroscopy (फ्लोरोस्कोपी)",
+        "Mammography (मैमोग्राफी)",
+        "X-ray — DR System & CR System (डी.आर सिस्टम, सी.आर सिस्टम)"
+      ]
+    },
+    {
+      "id": "services-directory",
+      "slug": "/services/",
+      "aliases": ["/Services/"],
+      "kicker": "More Services",
+      "title": "Services Directory",
+      "subtitle": "Browse specialized service wings across Index Super Speciality Hospital.",
+      "image": "/images/services/services-available.jpg",
+      "imageAlt": "Index Hospital Services Directory",
+      "pageTitle": "More Services | Index Super Speciality Hospital, Indore",
+      "metaDescription": "Browse Urology, IVF, Pediatrics, Dermatology, ENT, Eye Care, Orthopedics, Neurology, and Radiodiagnosis services.",
+      "paragraphs": [
+        "Select any clinical or diagnostic service area below to view detailed department capabilities, faculty, and booking options."
+      ],
+      "items": [],
+      "relatedLinks": [
+        { "label": "Urology Services", "to": "/urology-departments/" },
+        { "label": "IVF Services", "to": "/department-of-ivf/" },
+        { "label": "Anatomy Services", "to": "/anatomy-department/" },
+        { "label": "Physiology Services", "to": "/department-of-physiology/" },
+        { "label": "Pediatrician Services", "to": "/department-of-pediatrics-2/" },
+        { "label": "Dermatology Services", "to": "/dermatology-department/" },
+        { "label": "ENT Services", "to": "/ent-department/" },
+        { "label": "Eye Care Services", "to": "/ophthalmology-department/" },
+        { "label": "Orthopedics Services", "to": "/orthopaedics-department/" },
+        { "label": "Neurologist Services", "to": "/neurologist-departments/" },
+        { "label": "Radiodiagnosis Services", "to": "/department-of-radiodiagnosis/" }
+      ]
+    },
+    {
+      "id": "emergency-trauma-care",
+      "slug": "/emergency-trauma-care/",
+      "kicker": "24×7 Rapid Response",
+      "title": "Emergency & Trauma Care",
+      "subtitle": "Immediate multi-disciplinary stabilization, critical care ambulance fleet, and pediatric emergency.",
+      "image": "/images/services/emergency-unit.jpg",
+      "imageAlt": "24x7 Emergency & Trauma Care Unit at Index Hospital",
+      "pageTitle": "Emergency & Trauma Care | Index Super Speciality Hospital",
+      "metaDescription": "24x7 Emergency & Trauma Care Unit with rapid response team, critical care ambulances, and pediatric emergency in Indore.",
+      "paragraphs": [
+        "At Index Super Speciality Hospital, we prioritize your well-being, providing advanced emergency and trauma care when every moment counts.",
+        "Located at Nemawar Road, near Khudel, post Bavlia, Indore, MP 452016 — Helpline: +91 78801 54609 · info@indexgroup.in."
+      ],
+      "items": [
+        {
+          "title": "1. Rapid Response Team",
+          "desc": "Specialized Emergency and Trauma Care Unit with a dedicated rapid response team available 24/7."
+        },
+        {
+          "title": "2. State-of-the-Art Facilities",
+          "desc": "Equipped with cutting-edge technology ensuring swift and accurate diagnostics for prompt medical intervention."
+        },
+        {
+          "title": "3. Multi-disciplinary Approach",
+          "desc": "Experienced emergency physicians, surgeons, and support staff collaborate seamlessly for immediate, comprehensive care."
+        },
+        {
+          "title": "4. Critical Care Ambulance Services",
+          "desc": "Fleet of fully-equipped ambulances for swift transportation so patients receive critical care from the first moment."
+        },
+        {
+          "title": "5. Dedicated Pediatric Emergency Care",
+          "desc": "Specialized pediatric emergency facilities addressing the unique needs of children in critical situations."
+        }
+      ]
+    },
+    {
+      "id": "medical-surgical-speciality",
+      "slug": "/medical-surgial-speciality/",
+      "kicker": "Specialities",
+      "title": "Medical & Surgical Speciality",
+      "subtitle": "37 specialized medical and surgical disciplines available across Index Super Speciality Hospital.",
+      "image": "/images/services/pharmacy.jpg",
+      "imageAlt": "Medical & Surgical Specialities at Index Hospital",
+      "pageTitle": "Medical & Surgical Speciality | Index Super Speciality Hospital",
+      "metaDescription": "Full index of 37 medical and surgical super-specialities at Index Super Speciality Hospital, Indore.",
+      "paragraphs": [
+        "Explore the full range of medical and surgical super-specialities served by our senior consultants and multidisciplinary care teams."
+      ],
+      "items": [
+        "General Medicine (मेडिसिन विभाग)",
+        "General Surgery (सर्जरी विभाग)",
+        "Obstetrics and Gynecology (प्रसूति एवं स्त्री रोग)",
+        "Reproductive Medicine (रीप्रोडक्टिव चिकित्सा)",
+        "Ophthalmology & Corneal Transplant (नेत्र विज्ञान और कॉर्नियल प्रत्यारोपण)",
+        "Orthopedic & Joint Replacement (हड्डी रोग और जोड़ ट्रांसप्लांट)",
+        "Pediatric Surgery (शिशु चिकित्सा सर्जरी)",
+        "Pediatric Cancer (शिशु रोग कैंसर)",
+        "Neonatology (नवजात शु विभाग)",
+        "Critical Care (क्रिटिकल केयर)",
+        "Oral & Maxillofacial Surgery (ओरल मैक्सीलोफेशियल सर्जरी)",
+        "Pediatrics (शिशु रोग विभाग)",
+        "Psychiatry (मनोरोग विभाग)",
+        "Neuro Surgery (न्यूरो सर्जरी)",
+        "Neurology (न्यूरोलॉजी)",
+        "Surgical Oncology (सर्जिकल ऑंकोलॉजी)",
+        "Medical Oncology — Chemotherapy (मेडिकल ऑंकोलॉजी)",
+        "Radiation Oncology (विकिरण कैंसर विज्ञान)",
+        "Cardiology (हृदय रोग विभाग)",
+        "Dermatology & Venereology (त्वचा रोग विभाग)",
+        "Medical Gastroenterology (मेडिकल गैस्ट्रोएंटरोलॉजी)",
+        "Surgical Gastroenterology (सर्जिकल गैस्ट्रोएंटरोलॉजी)",
+        "Endocrinology & Diabetology (एंडोक्रिनोलॉजी मधुमेह)",
+        "Rheumatology (रूमेटोलॉजी)",
+        "Laparoscopic Surgery (लेप्रोस्कोपिक सर्जरी)",
+        "Cardiothoracic & Vascular Surgery (कार्डियोथोरेसिक और वैस्कुलर सर्जरी)",
+        "De-Addiction Centre (नशा मुक्ति केंद्र)",
+        "TB Chest & Drug Resistant TB (टीबी छाती विभाग)",
+        "Infectious Diseases (संक्रमण रोग विभाग)",
+        "Interventional Neuroradiology (इंटरवेंशनल न्यूरोरेडियोलॉजी)",
+        "Nephrology (नेफ्रोलॉजी)",
+        "Plastic & Reconstructive Surgery (प्लास्टिक और रिकंस्ट्रक्टिव सर्जरी)",
+        "Emergency Medicine & Polytrauma (आपातकालीन चिकित्सा एवं ट्रामा)",
+        "Burn Management (बर्न मैनेजमेंट)",
+        "Urology & Renal Transplant (यूरोलॉजी और रीनल ट्रांसप्लांट)",
+        "Anesthesiology (एनेस्थिसियोलॉजी विभाग)",
+        "Otorhinolaryngology & Cochlear Implant (ई.एन.टी और कॉकलियर इंप्लांट)"
+      ]
+    },
+    {
+      "id": "advanced-facilities",
+      "slug": "/advanced-facilities/",
+      "kicker": "Accredited Units",
+      "title": "Advanced Facilities",
+      "subtitle": "Government-recognized transplant licenses, AERB-approved imaging, and specialized clinical centers.",
+      "image": "/official/gallery/icu.jpg",
+      "imageAlt": "ICU and Advanced Facilities at Index Hospital",
+      "pageTitle": "Advanced Facilities | Index Super Speciality Hospital, Indore",
+      "metaDescription": "Corneal Transplant, Cochlear Implant, Kidney Transplant, ART, ICTC, BSL-2A Lab, PCPNDT USG, AERB Cath Lab & C-Arm.",
+      "paragraphs": [
+        "Index Super Speciality Hospital holds regulatory approvals and advanced equipment certifications across critical surgical, diagnostic, and public health programs."
+      ],
+      "items": [
+        "Corneal Transplant",
+        "Cochlear Implant",
+        "Kidney Transplant",
+        "Anti-Retroviral (ART) Therapy Registration",
+        "Integrated Counselling & Testing Centre (ICTC)",
+        "COVID Lab — BSL 2A",
+        "USG Approved Under PCPNDT",
+        "De-Addiction Center (Approved by MP Govt.)",
+        "Cath Lab (Approved by AERB)",
+        "C-Arm (Approved by AERB)",
+        "Mobile X-Ray (Approved by AERB)"
+      ],
+      "gallery": [
+        { "image": "/official/gallery/icu.jpg", "title": "Intensive Care Unit", "category": "Critical Care" },
+        { "image": "/official/gallery/dialysis.jpg", "title": "Dialysis Unit", "category": "Renal Care" },
+        { "image": "/images/services/lab-2.jpg", "title": "Laboratory Infrastructure", "category": "Labs" }
+      ]
+    },
+    {
+      "id": "speciality-hospital",
+      "slug": "/speciality-hospital/",
+      "kicker": "Clinical Campus",
+      "title": "Speciality Hospital Facilities",
+      "subtitle": "Visual showcase of Sonography, PICU, Physiotherapy, Pharmacy, and Pathology infrastructure.",
+      "image": "/images/services/picu.jpg",
+      "imageAlt": "Speciality Hospital Facilities at Index Hospital",
+      "pageTitle": "Speciality Hospital Facilities | Index Super Speciality Hospital",
+      "metaDescription": "Tour Sonography, PICU, Physiotherapy, 24x7 Pharmacy, and Pathology Lab facilities at Index Super Speciality Hospital.",
+      "paragraphs": [
+        "Explore the core clinical facilities powering inpatient, pediatric intensive care, diagnostic, and rehabilitative workflows."
+      ],
+      "items": [
+        "Pediatric Intensive Care Unit (PICU)",
+        "Sonography & Diagnostic Imaging",
+        "Physiotherapy & Rehabilitation",
+        "24×7 Hospital Pharmacy",
+        "Central Pathology Laboratory"
+      ],
+      "gallery": [
+        { "image": "/images/services/sonography.jpg", "title": "Sonography Suite", "category": "Diagnostics" },
+        { "image": "/images/services/picu.jpg", "title": "Pediatric Intensive Care (PICU)", "category": "Critical Care" },
+        { "image": "/images/services/physiotherapy.jpg", "title": "Physiotherapy Center", "category": "Therapy" },
+        { "image": "/images/services/pharmacy.jpg", "title": "Hospital Pharmacy", "category": "Support" },
+        { "image": "/images/services/pathology-lab.jpg", "title": "Pathology Laboratory", "category": "Laboratory" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "specialSchool": {
+    "slug": "/special-school/",
+    "kicker": "Inclusive Education & Therapy",
+    "title": "Index Special School",
+    "subtitle": "A trusted haven for addressing developmental challenges in children — nurturing growth with care, compassion, and expert guidance.",
+    "image": "/images/special-school/school-1.jpg",
+    "imageAlt": "Students and educators at Index Special School",
+    "pageTitle": "Special School | Index Super Speciality Hospital, Indore",
+    "metaDescription": "Index Special School provides individualized education plans (IEP), speech, occupational & physical therapy, and inclusive learning for children.",
+    "sections": [
+      {
+        "heading": "About Our Special School",
+        "paragraphs": [
+          "Welcome to our Special School at Index Super Speciality Hospital, a trusted haven for addressing developmental challenges in children. Our specialized programs are designed to provide comprehensive support and nurturing care for children facing developmental issues.",
+          "The Special School at Index Super Speciality Hospital is dedicated to empowering children with developmental challenges through a blend of education, therapy, and compassionate care. Our multidisciplinary team of special educators, therapists, and professionals work together to design individualized learning programs (IEP) that nurture each child's cognitive, emotional, and social growth.",
+          "With a holistic and child-centered approach, we aim to build confidence, improve communication, and foster independence in a safe, supportive environment. We believe that parents are partners in this journey, and their active involvement ensures continuity and success beyond the classroom."
+        ]
+      },
+      {
+        "heading": "Why Choose Our Special School",
+        "bullets": [
+          "Expert Guidance: Our experienced team of educators, therapists, and support staff are dedicated to understanding and addressing the unique needs of each child.",
+          "Holistic Approach: We adopt a holistic approach, considering not only educational needs but also emotional, social, and physical development.",
+          "Customized Learning Plans (IEP): Tailored learning plans are crafted to suit individual abilities, ensuring each child receives the attention required.",
+          "Inclusive Environment: We foster an inclusive and supportive environment that encourages each child to learn at their own pace.",
+          "Parent Involvement: Parents are active partners with open communication channels and monthly progress reviews."
+        ]
+      },
+      {
+        "heading": "Our Specialized Programs",
+        "bullets": [
+          "Therapy & Rehabilitation: Speech, occupational, and physical therapy sessions supporting speech, motor, and cognitive skills.",
+          "Inclusive Education: Interactive learning blending academics with daily life and social skill development.",
+          "Skill Development: Workshops for creativity, art, confidence, and independence."
+        ]
+      }
+    ],
+    "gallery": [
+      { "image": "/images/special-school/school-1.jpg", "title": "Inclusive Classroom Learning", "category": "Education" },
+      { "image": "/images/special-school/school-2.jpg", "title": "Dedicated Educator Guidance", "category": "Special School" },
+      { "image": "/images/special-school/school-3.jpg", "title": "Child-Centered Activities", "category": "Development" }
+    ],
+    "links": [
+      { "label": "Department of Pediatrics", "to": "/department-of-pediatrics-2/" },
+      { "label": "Professions Allied to Medicine", "to": "/professions-allied-to-medicine/" },
+      { "label": "Contact Admissions Desk", "to": "/contact-2/" }
+    ]
+  },
+  "careers": {
+    "slug": "/careers/",
+    "kicker": "Join Our Medical Team",
+    "title": "Careers at Index Hospital",
+    "subtitle": "Build your career in clinical care, nursing, medical education, and hospital operations at Index Super Speciality Hospital & Malwanchal University.",
+    "image": "/images/careers/careers-hero.jpg",
+    "imageAlt": "Index Super Speciality Hospital Careers",
+    "pageTitle": "Careers | Index Super Speciality Hospital, Indore",
+    "metaDescription": "Explore medical, nursing, allied health, and academic career openings at Index Super Speciality Hospital and Malwanchal University, Indore.",
+    "portalUrl": "https://ums.malwanchaluniversity.com/AccSoft_MU/Career.aspx",
+    "departmentsHiring": [
+      "Cardiac Sciences & Cardiology",
+      "Neurosciences (Neurology & Neurosurgery)",
+      "Orthopaedics & Joint Replacement",
+      "Cancer Care / Oncology",
+      "Gastroenterology & Hepatology",
+      "IVF & Fertility",
+      "Critical Care, ICU & Nursing",
+      "Diagnostics, Pathology & Radiology"
+    ]
+  },
+  "events": {
+    "slug": "/events/",
+    "kicker": "News & Events",
+    "title": "Hospital News & Clinical Milestones",
+    "subtitle": "Latest clinical breakthroughs, community health camps, surgical milestones, and hospital events at Index Super Speciality Hospital.",
+    "pageTitle": "News & Events | Index Super Speciality Hospital, Indore",
+    "metaDescription": "Read the latest medical breakthroughs, mega health camps, trauma achievements, and hospital events at Index Super Speciality Hospital.",
+    "highlights": [
+      {
+        "title": "रक्त वीर डॉ. तायड़े का सम्मान (125+ बार रक्तदान)",
+        "category": "Honour & Outreach",
+        "image": "/images/events/raktdan-award.jpg"
+      },
+      {
+        "title": "जेल में बंद कैदियों ने सीखी जान बचाने की सीपीआर तकनीक",
+        "category": "Community Training",
+        "image": "/images/events/jail-cpr.jpg"
+      },
+      {
+        "title": "पैरों की नसों की बायपास सर्जरी कर डॉक्टरों ने बचाया मरीज का पैर",
+        "category": "Surgical Milestone",
+        "image": "/images/events/bypass-surgery.jpg"
+      },
+      {
+        "title": "प्रिवेंशन ऑफ सेक्सुअल हैरेसमेंट विषय पर सेमिनार का आयोजन",
+        "category": "Campus Seminar",
+        "image": "/images/events/posh-seminar.png"
+      }
+    ]
+  },
+  "newsRelease": {
+    "slug": "/news-release/",
+    "kicker": "Press Archive",
+    "title": "News Releases & Media Coverage",
+    "subtitle": "Media coverage and newspaper clippings documenting Index Super Speciality Hospital milestones across Indore and Madhya Pradesh (2023–2026).",
+    "pageTitle": "News Release | Index Super Speciality Hospital, Indore",
+    "metaDescription": "Newspaper releases and press coverage of Index Super Speciality Hospital, Indore.",
+    "pressClippings": [
+      { "image": "/images/press/press-2026-09-25-peoples.jpg", "title": "Peoples Samachar Indore", "caption": "25 September 2026", "category": "Press" },
+      { "image": "/images/press/press-2026-09-25-prajatantra.jpg", "title": "Prajatantra Indore", "caption": "25 September 2026", "category": "Press" },
+      { "image": "/images/press/press-2026-09-25-amar-ujala.jpg", "title": "Amar Ujala Indore", "caption": "25 September 2026", "category": "Press" },
+      { "image": "/images/press/press-2026-08-31-bhaskar.jpg", "title": "Dainik Bhaskar Indore", "caption": "31 August 2026", "category": "Press" },
+      { "image": "/images/press/press-2026-08-23-bhaskar.jpg", "title": "Dainik Bhaskar Indore", "caption": "23 August 2026", "category": "Press" },
+      { "image": "/images/press/press-2026-08-19-news-today.jpg", "title": "News Today Indore", "caption": "19 August 2026", "category": "Press" }
+    ]
+  },
+  "gallery": {
+    "slug": "/gallery/",
+    "kicker": "Campus & Clinical Life",
+    "title": "Hospital Photo Gallery",
+    "subtitle": "Explore moments across our clinical facilities, campus architecture, special school, doctors, and community events.",
+    "pageTitle": "Gallery | Index Super Speciality Hospital, Indore",
+    "metaDescription": "Photo gallery of Index Super Speciality Hospital — ICU, Cath Lab, MRI, Dialysis, Wards, Special School, Doctors & Events.",
+    "items": [
+      { "image": "/official/hero/campus-building.jpg", "title": "Index Super Speciality Campus", "category": "Campus", "caption": "Nemawar Road, NH-59A, Indore" },
+      { "image": "/official/gallery/icu.jpg", "title": "Intensive Care Unit (ICU)", "category": "Facilities", "caption": "24×7 critical monitoring" },
+      { "image": "/official/departments/cardiology.jpg", "title": "Cardiac Cath Lab", "category": "Facilities", "caption": "Interventional heart care" },
+      { "image": "/official/hero/hero-diagnostics.jpg", "title": "MRI Radio-Diagnosis Wing", "category": "Facilities", "caption": "Signa Explorer MRI suite" },
+      { "image": "/official/gallery/ct-scan.jpg", "title": "Siemens CT Scan Suite", "category": "Facilities", "caption": "Multi-slice rapid imaging" },
+      { "image": "/official/gallery/dialysis.jpg", "title": "Hemodialysis Unit", "category": "Facilities", "caption": "Modern renal care" },
+      { "image": "/images/services/picu.jpg", "title": "Pediatric ICU (PICU)", "category": "Facilities", "caption": "Dedicated child critical care" },
+      { "image": "/images/services/wards-rooms.jpg", "title": "Inpatient Wards & Rooms", "category": "Campus", "caption": "Deluxe & private suites" },
+      { "image": "/official/hero/doctor-patient.jpg", "title": "Patient-Centered Rounds", "category": "Doctors", "caption": "Compassionate clinical care" },
+      { "image": "/images/special-school/school-1.jpg", "title": "Index Special School", "category": "Campus", "caption": "Inclusive therapy & education" },
+      { "image": "/images/events/raktdan-award.jpg", "title": "Blood Donation Recognition", "category": "Events", "caption": "Community outreach award" },
+      { "image": "/images/events/jail-cpr.jpg", "title": "Life-Saving CPR Training", "category": "Events", "caption": "Community awareness workshop" }
+    ]
+  },
+  "contact": {
+    "slug": "/contact-2/",
+    "aliases": ["/contact/"],
+    "kicker": "Get in Touch",
+    "title": "Contact Index Hospital",
+    "subtitle": "Reach our 24×7 trauma desk, outpatient reception, or campus administration on Nemawar Road, Indore.",
+    "pageTitle": "Contact Us | Index Super Speciality Hospital, Indore",
+    "metaDescription": "Contact Index Super Speciality Hospital, Near Khudel, Nemawar Road, NH-59A, Indore. Phone: +91 78801 54609, Email: info@indexgroup.in."
+  },
+  "appointment": {
+    "slug": "/book-an-appointment/",
+    "aliases": ["/appointment/"],
+    "kicker": "OPD & Specialist Booking",
+    "title": "Book An Appointment",
+    "subtitle": "Trusted healthcare with advanced technology, experienced doctors, and compassionate care — Caring for Life, Healing with Trust.",
+    "pageTitle": "Book An Appointment | Index Super Speciality Hospital, Indore",
+    "metaDescription": "Book an outpatient or specialist doctor appointment at Index Super Speciality Hospital, Indore."
+  }
+}

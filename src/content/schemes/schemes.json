@@ -1,0 +1,258 @@
+{
+  "directories": [
+    {
+      "id": "government-schemes",
+      "slug": "/government-schemes/",
+      "kicker": "Public Health Initiatives",
+      "title": "Government Schemes",
+      "subtitle": "Index Super Speciality Hospital proudly partners with central and state government health schemes to make quality care accessible to all.",
+      "pageTitle": "Government Schemes | Index Super Speciality Hospital, Indore",
+      "metaDescription": "Explore Indian Government health schemes active at Index Super Speciality Hospital, Indore including JSY, DBCS, ESIC, and ECHS.",
+      "schemeSlugs": [
+        "/janani-suraksha-yojana/",
+        "/district-blindness-control-society/",
+        "/employeess-state-insurance-corporation/",
+        "/ex-servicemen-contributory-health-scheme/"
+      ]
+    },
+    {
+      "id": "schemes-running-in-hospital",
+      "slug": "/schemes-running-in-hospital/",
+      "kicker": "Hospital Care Programs",
+      "title": "Schemes Running In Hospital",
+      "subtitle": "Specialized clinical, transplant, rehabilitation, and public health schemes active across Index Super Speciality Hospital.",
+      "pageTitle": "Schemes Running In Hospital | Index Super Speciality Hospital",
+      "metaDescription": "Transplant programs, Cochlear Implants, Drug-Resistant TB, De-Addiction Center, Special School, and Sanjeevani Yojna at Index Hospital, Indore.",
+      "schemeSlugs": [
+        "/kidney-transplantation/",
+        "/cornea-transplantation/",
+        "/cochlear-implants/",
+        "/durg-resistant-tuberculosis/",
+        "/de-addication-center/",
+        "/sanjivni-yojna/",
+        "/special-school/"
+      ]
+    }
+  ],
+  "schemes": [
+    {
+      "id": "janani-suraksha-yojana",
+      "slug": "/janani-suraksha-yojana/",
+      "kicker": "Government Scheme",
+      "title": "Janani Suraksha Yojana",
+      "subtitle": "Ensuring safe motherhood and institutional maternity care.",
+      "image": "/images/schemes/jsy.png",
+      "imageAlt": "Janani Suraksha Yojana at Index Super Speciality Hospital",
+      "pageTitle": "Janani Suraksha Yojana (JSY) | Index Super Speciality Hospital",
+      "metaDescription": "Safe motherhood, prenatal, institutional delivery, and postnatal care under Janani Suraksha Yojana at Index Super Speciality Hospital, Indore.",
+      "paragraphs": [
+        "Welcome to Index Super Speciality Hospital, a beacon of healthcare excellence committed to the principles of inclusivity and accessible medical services. As part of our dedication to comprehensive healthcare, we proudly participate in the Janani Suraksha Yojana (JSY), a transformative Indian Government scheme.",
+        "JSY aims to ensure safe motherhood and reduce maternal and infant mortality rates by providing financial assistance to pregnant women accessing institutional delivery. At Index Super Speciality Hospital, we actively support JSY, facilitating a seamless and supportive environment for expectant mothers.",
+        "Under this scheme, eligible women receive financial aid for delivery expenses, including prenatal and postnatal care. Our team of skilled healthcare professionals ensures that mothers and newborns receive the highest standard of care throughout the maternity journey.",
+        "By aligning our services with the Janani Suraksha Yojana, Index Super Speciality Hospital contributes to the noble cause of promoting maternal health and well-being. Index Super Speciality Hospital: Nurturing Health, Enriching Lives."
+      ],
+      "eligibility": [
+        "Financial assistance for eligible institutional deliveries",
+        "Comprehensive prenatal and postnatal maternal care",
+        "Dedicated obstetrics, neonatology & NICU team support"
+      ],
+      "documents": [
+        { "label": "NABH Entry Level Certificate (PDF)", "url": "/docs/NABH-ENTRY-LEVEL.pdf" }
+      ]
+    },
+    {
+      "id": "district-blindness-control-society",
+      "slug": "/district-blindness-control-society/",
+      "kicker": "Government Scheme",
+      "title": "District Blindness Control Society",
+      "subtitle": "Preventing avoidable blindness and delivering accessible eye care.",
+      "image": "/images/schemes/dbcs.png",
+      "imageAlt": "District Blindness Control Society at Index Hospital",
+      "pageTitle": "District Blindness Control Society (DBCS) | Index Super Speciality Hospital",
+      "metaDescription": "Comprehensive eye screenings, preventive care, and blindness treatment under District Blindness Control Society at Index Hospital, Indore.",
+      "paragraphs": [
+        "Welcome to Index Super Speciality Hospital, a beacon of healthcare excellence aligned with Indian Government schemes, including the District Blindness Control Society (D.B.C.S). Committed to community health, we actively participate in this transformative initiative that focuses on preventing and treating blindness.",
+        "Under the aegis of the D.B.C.S, our hospital plays a pivotal role in promoting eye health and preventing visual impairments. Our dedicated team of ophthalmologists and healthcare professionals collaborates with the society to implement comprehensive eye care programs, screenings, and treatments.",
+        "Index Super Speciality Hospital is proud to contribute to the vision of the D.B.C.S, ensuring that quality eye care services reach every individual in need. Our state-of-the-art facilities and skilled medical professionals enhance the effectiveness of programs aimed at eradicating avoidable blindness and providing timely interventions for those at risk.",
+        "As a partner in the District Blindness Control Society, we emphasize preventive measures, early detection, and advanced treatments to address ocular health issues comprehensively. Index Super Speciality Hospital: Empowering Vision, Transforming Lives."
+      ],
+      "eligibility": [
+        "Community eye screening and early visual impairment detection",
+        "Specialist ophthalmology interventions to prevent avoidable blindness",
+        "Backed by NABH, ISO 45001, and Trauma Life Support credentials"
+      ],
+      "documents": [
+        { "label": "NABH Entry Level Certificate (PDF)", "url": "/docs/NABH-ENTRY-LEVEL.pdf" }
+      ]
+    },
+    {
+      "id": "echs",
+      "slug": "/ex-servicemen-contributory-health-scheme/",
+      "kicker": "Government Scheme",
+      "title": "Ex-Servicemen Contributory Health Scheme (ECHS)",
+      "subtitle": "Where honor meets healing — recognized ECHS empanelled healthcare for armed forces veterans.",
+      "image": "/images/schemes/echs.jpg",
+      "imageAlt": "ECHS Healthcare at Index Super Speciality Hospital",
+      "pageTitle": "ECHS Empanelled Hospital | Index Super Speciality Hospital, Indore",
+      "metaDescription": "Index Super Speciality Hospital is an ECHS empanelled hospital extending comprehensive medical specialties and care to armed forces ex-servicemen and their families.",
+      "paragraphs": [
+        "Welcome to Index Super Speciality Hospital, committed to providing world-class healthcare under the prestigious Ex-Servicemen Contributory Health Scheme (E.C.H.S), a flagship initiative by the Indian Government for our esteemed ex-servicemen and their families.",
+        "As a recognized E.C.H.S empanelled hospital, we take pride in extending comprehensive medical services to our honored veterans. Our state-of-the-art facilities and a dedicated team of healthcare professionals are aligned with the E.C.H.S mission to ensure accessible, affordable, and quality healthcare for our armed forces retirees.",
+        "At Index Super Speciality Hospital, we prioritize the health and well-being of our ex-servicemen and their families. Through the E.C.H.S scheme, we offer a wide range of medical specialties, cutting-edge treatments, and compassionate care to meet the diverse healthcare needs of our esteemed beneficiaries.",
+        "Experience healthcare tailored to the needs of our veterans at Index Super Speciality Hospital — where honor meets healing."
+      ],
+      "eligibility": [
+        "Recognized ECHS empanelled multi-speciality hospital",
+        "Comprehensive medical, surgical, and diagnostic coverage for veterans",
+        "Dedicated support for armed forces retirees and dependents"
+      ]
+    },
+    {
+      "id": "esic",
+      "slug": "/employeess-state-insurance-corporation/",
+      "kicker": "Government Scheme",
+      "title": "Employees' State Insurance Corporation (ESIC)",
+      "subtitle": "Accessible, comprehensive medical care for insured workers and their families.",
+      "image": "/images/schemes/esic.jpg",
+      "imageAlt": "ESIC Healthcare Services at Index Super Speciality Hospital",
+      "pageTitle": "ESIC Empanelled Care | Index Super Speciality Hospital, Indore",
+      "metaDescription": "Index Super Speciality Hospital provides preventive check-ups, treatments, and surgeries for ESIC beneficiaries and their dependents.",
+      "paragraphs": [
+        "Welcome to Index Super Speciality Hospital, where we are proud to be aligned with the Indian Government's Employees' State Insurance Corporation (ESIC) scheme, ensuring comprehensive healthcare for employees.",
+        "Under the ESIC scheme, eligible employees and their dependents can access our state-of-the-art healthcare facilities, receiving top-notch medical care across various specialties. From preventive health check-ups to advanced treatments and surgeries, Index Super Speciality Hospital is committed to supporting the well-being of ESIC beneficiaries.",
+        "Our experienced team of healthcare professionals collaborates with the ESIC initiative to make quality healthcare accessible and affordable. As a trusted healthcare partner under the ESIC scheme, Index Super Speciality Hospital continues to uphold the highest standards of medical excellence."
+      ],
+      "eligibility": [
+        "Access for eligible ESIC insured employees and dependents",
+        "Preventive check-ups, diagnostics, surgeries, and inpatient care",
+        "Seamless coordination across super-speciality departments"
+      ]
+    },
+    {
+      "id": "kidney-transplantation",
+      "slug": "/kidney-transplantation/",
+      "kicker": "Hospital Scheme",
+      "title": "Kidney Transplantation",
+      "subtitle": "Advanced renal transplantation restoring life and long-term kidney health.",
+      "image": "/images/schemes/govt-checkup.jpg",
+      "imageAlt": "Kidney Transplantation Program at Index Hospital",
+      "pageTitle": "Kidney Transplantation | Index Super Speciality Hospital, Indore",
+      "metaDescription": "Advanced Kidney (गुर्दा) Transplantation services performed by seasoned specialists under government healthcare schemes at Index Hospital, Indore.",
+      "paragraphs": [
+        "Welcome to Index Super Speciality Hospital, a beacon of excellence in healthcare, committed to providing cutting-edge medical solutions under the aegis of Indian Government schemes. We take pride in introducing our advanced Kidney (गुर्दा) Transplantation services, dedicated to transforming lives through the restoration of optimal renal health.",
+        "Our hospital stands at the forefront of medical innovation, utilizing state-of-the-art technology for Kidney Transplants. This procedure, performed by a team of seasoned professionals, ensures precision, safety, and successful outcomes.",
+        "Aligned with the Indian Government's commitment to public health, our Kidney Transplant services are designed to meet the highest standards of care. Choose Index Super Speciality Hospital for excellence in Kidney Transplantation, where advanced medical expertise converges with compassionate care."
+      ],
+      "eligibility": [
+        "Approved Kidney Transplantation program in Indore",
+        "Multidisciplinary urology, nephrology & critical care ICU team",
+        "Accessible care aligned with Indian Government health schemes"
+      ]
+    },
+    {
+      "id": "cornea-transplantation",
+      "slug": "/cornea-transplantation/",
+      "kicker": "Hospital Scheme",
+      "title": "Cornea Transplantation",
+      "subtitle": "Restoring vision through precision corneal transplant surgery.",
+      "image": "/images/schemes/cornea.jpg",
+      "imageAlt": "Cornea Transplantation at Index Super Speciality Hospital",
+      "pageTitle": "Cornea Transplantation | Index Super Speciality Hospital, Indore",
+      "metaDescription": "Modern Cornea Transplantation (नेत्र प्रत्यारोपण) services under government healthcare initiatives at Index Super Speciality Hospital, Indore.",
+      "paragraphs": [
+        "Welcome to Index Super Speciality Hospital, where we embrace cutting-edge medical technology to provide exceptional healthcare under government schemes. Our commitment to pioneering advancements in healthcare is reflected in our state-of-the-art facilities for procedures like Cornea Transplant (नेत्र प्रत्यारोपण).",
+        "With a focus on the well-being of our patients, we are proud to offer modern and advanced machinery for Cornea Transplants, ensuring precision and effectiveness in the treatment process to restore vision and enhance quality of life.",
+        "At Index Super Speciality Hospital, we prioritize accessibility to healthcare services, aligning with government initiatives to make quality treatment available to all."
+      ],
+      "eligibility": [
+        "Approved Corneal Transplantation facility",
+        "Precision ophthalmic micro-surgical equipment",
+        "Dedicated post-operative vision rehabilitation"
+      ]
+    },
+    {
+      "id": "cochlear-implants",
+      "slug": "/cochlear-implants/",
+      "kicker": "Hospital Scheme",
+      "title": "Cochlear Implants",
+      "subtitle": "Empowering individuals with severe hearing impairment through advanced auditory restoration.",
+      "image": "/images/schemes/cochlear.jpg",
+      "imageAlt": "Cochlear Implant Examination at Index Hospital",
+      "pageTitle": "Cochlear Implants | Index Super Speciality Hospital, Indore",
+      "metaDescription": "State-of-the-art Cochlear Implant procedures and auditory rehabilitation under Indian Government schemes at Index Hospital, Indore.",
+      "paragraphs": [
+        "Discover world-class healthcare at Index Super Speciality Hospital, where we proudly participate in the Indian Government scheme for Cochlear Implants. Our commitment to providing cutting-edge medical solutions aligns seamlessly with the government's vision of enhancing accessibility to advanced healthcare.",
+        "Under this initiative, we offer state-of-the-art Cochlear Implant procedures, ensuring that individuals with hearing impairment experience a transformative journey toward improved auditory capabilities. Our dedicated team of experts utilizes the latest technology to conduct these implants, aiming for optimal results and restoring the joy of sound to our patients' lives.",
+        "At Index Super Speciality Hospital, we believe in healthcare that transcends boundaries. Choose Index Super Speciality Hospital for Cochlear Implants — where advanced medical solutions meet the compassion of healthcare."
+      ],
+      "eligibility": [
+        "Government-supported Cochlear Implant program",
+        "ENT surgical & audiology / BERA diagnostic evaluation",
+        "Speech and auditory rehabilitation support"
+      ]
+    },
+    {
+      "id": "drug-resistant-tb",
+      "slug": "/durg-resistant-tuberculosis/",
+      "kicker": "Hospital Scheme",
+      "title": "Drug-Resistant Tuberculosis",
+      "subtitle": "Detection, referral, and specialized treatment for Drug-Resistant Tuberculosis (D.R.T.B).",
+      "image": "/images/schemes/dr-tb.jpg",
+      "imageAlt": "Drug-Resistant Tuberculosis Care at Index Hospital",
+      "pageTitle": "Drug-Resistant Tuberculosis (DRTB) | Index Super Speciality Hospital",
+      "metaDescription": "Specialized detection, referral, and treatment facilities for Drug-Resistant Tuberculosis (DRTB) at Index Super Speciality Hospital, Indore.",
+      "paragraphs": [
+        "Welcome to Index Super Speciality Hospital, a beacon of health and healing, committed to providing superior healthcare under the umbrella of Indian Government schemes. One such initiative we proudly support is the Detection, Referral, and Treatment of Drug-Resistant Tuberculosis (D.R.T.B).",
+        "In alignment with the government's commitment to combating tuberculosis, we have established comprehensive facilities and specialized services for the diagnosis and treatment of drug-resistant strains. Our dedicated team of experts, equipped with the latest diagnostic tools and therapeutic interventions, works tirelessly to ensure effective management and care.",
+        "At Index Super Speciality Hospital, we prioritize inclusivity and accessibility to advanced medical treatments, contributing to the national effort in eradicating tuberculosis and improving public health."
+      ],
+      "eligibility": [
+        "Dedicated DR-TB detection, referral & treatment protocols",
+        "Microbiology & molecular diagnostic support",
+        "Aligned with India's National TB Elimination initiative"
+      ]
+    },
+    {
+      "id": "de-addiction-center",
+      "slug": "/de-addication-center/",
+      "kicker": "Hospital Scheme",
+      "title": "De-Addiction Center",
+      "subtitle": "Detoxification, counseling, and rehabilitation toward an addiction-free life.",
+      "image": "/images/schemes/deaddiction.jpg",
+      "imageAlt": "De-Addiction Counseling and Rehabilitation",
+      "pageTitle": "De-Addiction Center | Index Super Speciality Hospital, Indore",
+      "metaDescription": "Detoxification, counseling, and rehabilitation programs at the De-Addiction Center of Index Super Speciality Hospital, Indore.",
+      "paragraphs": [
+        "Welcome to Index Super Speciality Hospital, a beacon of health and hope, actively participating in the Indian Government's visionary initiative — De-Addiction Center. Committed to the holistic well-being of individuals, our hospital is dedicated to combating substance abuse and addiction through this impactful scheme.",
+        "As an integral part of the De-Addiction Center, we provide comprehensive and compassionate treatment services to individuals seeking liberation from addiction. Our specialized programs, supported by experienced professionals, focus on detoxification, counseling, and rehabilitation to ensure a comprehensive recovery journey.",
+        "Our De-Addiction Center initiatives encompass evidence-based practices, medical interventions, and a supportive environment to empower individuals on their path to recovery and contribute to building a substance-free and healthier India."
+      ],
+      "eligibility": [
+        "Medically supervised detoxification & withdrawal care",
+        "Individual & family psychological counseling",
+        "MP Govt recognized De-Addiction & rehabilitation support"
+      ]
+    },
+    {
+      "id": "sanjivni-yojna",
+      "slug": "/sanjivni-yojna/",
+      "kicker": "Hospital Scheme",
+      "title": "Sanjeevani Yojna",
+      "subtitle": "Affordable, inclusive medical care supported by the Sanjeevani Policy.",
+      "image": "/images/schemes/sanjeevani.jpg",
+      "imageAlt": "Sanjeevani Yojna Patient Care at Index Hospital",
+      "pageTitle": "Sanjeevani Yojna | Index Super Speciality Hospital, Indore",
+      "metaDescription": "Affordable healthcare and specialized treatments under the Sanjeevani Policy at Index Super Speciality Hospital, Indore.",
+      "paragraphs": [
+        "Welcome to Index Super Speciality Hospital, where your health is our priority. We are proud to announce our association with the Sanjeevani Policy, a comprehensive health insurance scheme by the Indian Government. This collaboration aims to provide our patients with affordable and inclusive healthcare services, ensuring financial security during medical treatments.",
+        "Under the Sanjeevani Policy, our hospital is committed to delivering high-quality medical care and specialized treatments. Whether it's routine check-ups or complex medical procedures, this policy facilitates access to a wide range of healthcare services for individuals and families.",
+        "At Index Super Speciality Hospital, we believe in the synergy of top-notch medical expertise and financial wellness. Experience peace of mind with our healthcare services, supported by the protective umbrella of the Sanjeevani Policy."
+      ],
+      "eligibility": [
+        "Financial protection for routine check-ups and complex treatments",
+        "Access across clinical & surgical hospital departments",
+        "Dedicated scheme helpdesk for patient guidance"
+      ]
+    }
+  ]
+}
