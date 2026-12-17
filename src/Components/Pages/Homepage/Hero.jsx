@@ -1,4 +1,4 @@
-// Full-screen homepage hero with background video, fallback campus image while loading, and mobile quick triage.
+// Homepage hero section displaying a full-screen background video with fallback campus imagery while loading.
 import React, { useState } from "react";
 import { motion } from "framer-motion";
 import {
@@ -20,6 +20,7 @@ const Hero = ({ onOpenBooking }) => {
       sub: "Same-day slots",
       icon: <FaCalendarAlt />,
       onClick: () => onOpenBooking?.(""),
+      accent: true,
     },
     {
       label: "24×7 Trauma",
@@ -29,7 +30,7 @@ const Hero = ({ onOpenBooking }) => {
     },
     {
       label: "Specialties",
-      sub: "19+ Departments",
+      sub: "50+ Departments",
       icon: <FaStethoscope />,
       href: "#departments",
     },
@@ -43,15 +44,16 @@ const Hero = ({ onOpenBooking }) => {
 
   return (
     <section className="relative w-full bg-[#0D1117] font-sans overflow-hidden">
-      <div className="relative w-full min-h-[78svh] sm:min-h-[82svh] lg:h-[calc(100vh-110px)] lg:min-h-[580px] flex items-end lg:items-center">
-        {/* Fallback image visible until the video buffers and plays */}
+      {/* ================= FULL-SCREEN HERO VIDEO WITH FALLBACK IMAGE ================= */}
+      <div className="relative w-full min-h-[540px] h-[78svh] sm:h-[82svh] lg:h-[calc(100vh-104px)] lg:min-h-[620px] flex items-end lg:items-center">
+        {/* Fallback slide image shown immediately while video buffers or if video fails */}
         <img
           src={HERO_MEDIA.fallbackImage}
-          alt={HERO_MEDIA.kicker}
+          alt="Index Super Speciality Hospital Campus"
           className="absolute inset-0 w-full h-full object-cover object-center"
         />
 
-        {/* Full-screen background video */}
+        {/* Full-screen hero video */}
         <video
           src={HERO_MEDIA.videoUrl}
           poster={HERO_MEDIA.fallbackImage}
@@ -62,17 +64,19 @@ const Hero = ({ onOpenBooking }) => {
           preload="auto"
           onCanPlay={() => setVideoReady(true)}
           onPlaying={() => setVideoReady(true)}
+          onError={() => setVideoReady(false)}
           className={`absolute inset-0 w-full h-full object-cover object-center transition-opacity duration-700 ${
             videoReady ? "opacity-100" : "opacity-0"
           }`}
         />
 
-        {/* Editorial dark scrim for crisp contrast */}
-        <div className="absolute inset-0 bg-gradient-to-t from-[#0D1117] via-[#0D1117]/60 to-[#0D1117]/25 lg:bg-gradient-to-r lg:from-[#0D1117]/90 lg:via-[#0D1117]/55 lg:to-[#0D1117]/20" />
+        {/* Multi-layered editorial scrim for crisp contrast */}
+        <div className="absolute inset-0 bg-gradient-to-t from-[#0D1117] via-[#0D1117]/65 to-[#0D1117]/25 lg:bg-gradient-to-r lg:from-[#0D1117]/92 lg:via-[#0D1117]/58 lg:to-[#0D1117]/20" />
 
-        {/* Foreground Content */}
+        {/* Content Container */}
         <div className="relative z-10 max-w-[1400px] mx-auto w-full px-4 sm:px-6 xl:px-8 pb-10 sm:pb-14 lg:pb-0">
           <div className="max-w-2xl space-y-3 min-[375px]:space-y-4 sm:space-y-5">
+            {/* Kicker */}
             <motion.div
               initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
@@ -85,11 +89,12 @@ const Hero = ({ onOpenBooking }) => {
               </span>
             </motion.div>
 
+            {/* Editorial Display Headline */}
             <motion.h1
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.55, delay: 0.06 }}
-              className="font-serif text-[32px] min-[375px]:text-[38px] leading-[1.05] sm:text-5xl lg:text-[64px] text-white tracking-tight"
+              className="font-serif text-[30px] min-[375px]:text-[35px] leading-[1.06] sm:text-5xl lg:text-[64px] text-white tracking-tight"
             >
               {HERO_MEDIA.headline}{" "}
               <span className="italic text-[#E2C285] font-normal block sm:inline">
@@ -97,15 +102,17 @@ const Hero = ({ onOpenBooking }) => {
               </span>
             </motion.h1>
 
+            {/* Concise Copy */}
             <motion.p
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.55, delay: 0.12 }}
-              className="text-xs sm:text-sm lg:text-base text-white/85 leading-relaxed max-w-xl"
+              className="text-xs sm:text-sm lg:text-base text-white/85 leading-relaxed max-w-xl line-clamp-3 sm:line-clamp-none"
             >
               {HERO_MEDIA.description}
             </motion.p>
 
+            {/* Action Row */}
             <motion.div
               initial={{ opacity: 0, y: 14 }}
               animate={{ opacity: 1, y: 0 }}
@@ -134,7 +141,7 @@ const Hero = ({ onOpenBooking }) => {
         </div>
 
         {/* Desktop Floating Glass Metric Card */}
-        <div className="hidden lg:flex items-center justify-end max-w-[1400px] mx-auto px-6 xl:px-8 absolute bottom-8 left-0 right-0 z-20 pointer-events-none">
+        <div className="hidden lg:flex items-center justify-end max-w-[1400px] mx-auto px-6 xl:px-8 absolute bottom-7 left-0 right-0 z-20 pointer-events-none">
           <div className="bg-[#0D1117]/75 backdrop-blur-xl border border-white/15 rounded-2xl px-5 py-3 flex items-center gap-6 text-white pointer-events-auto">
             <div>
               <p className="font-serif text-2xl leading-none text-[#E2C285] tabular-nums">
@@ -157,7 +164,7 @@ const Hero = ({ onOpenBooking }) => {
         </div>
       </div>
 
-      {/* Mobile Instant Care Triage Bar */}
+      {/* ================= MOBILE-FIRST INSTANT CARE TRIAGE BAR (< lg) ================= */}
       <div className="lg:hidden bg-[#FAF8F5] px-3 min-[375px]:px-4 pt-3.5 pb-2">
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 min-[375px]:gap-2.5">
           {mobileQuickActions.map((item) =>

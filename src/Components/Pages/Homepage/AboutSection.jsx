@@ -40,7 +40,7 @@ const AboutSection = ({ onOpenBooking }) => {
           >
             <div className="relative rounded-[28px] overflow-hidden bg-[#0D1117] shadow-[0_24px_60px_rgba(13,17,23,0.12)] border border-black/10 group">
               <img
-                src="/official/hero/campus-building.jpg"
+                src="https://res.cloudinary.com/xnpswwjl/image/upload/v1797490585/index-hospital/official/hero/smthnurev2dnpw8buzkp.jpg"
                 alt="Index Super Speciality Hospital Building, Indore"
                 className="w-full h-[300px] sm:h-[420px] lg:h-[490px] object-cover object-center group-hover:scale-[1.03] transition-transform duration-700"
               />
@@ -192,7 +192,7 @@ const AboutSection = ({ onOpenBooking }) => {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 p-4 sm:p-6 bg-[#FAF8F5]">
                 <div className="rounded-2xl overflow-hidden border border-black/8 bg-white">
                   <img
-                    src="/official/departments/cardiology.jpg"
+                    src="https://res.cloudinary.com/xnpswwjl/image/upload/v1797490527/index-hospital/official/departments/gsja1szgkz2mkgkiquv6.jpg"
                     alt="Interventional Cath Lab"
                     className="w-full h-44 object-cover"
                   />
@@ -205,7 +205,7 @@ const AboutSection = ({ onOpenBooking }) => {
                 </div>
                 <div className="rounded-2xl overflow-hidden border border-black/8 bg-white">
                   <img
-                    src="/official/gallery/icu.jpg"
+                    src="https://res.cloudinary.com/xnpswwjl/image/upload/v1797490572/index-hospital/official/gallery/gpqyumzcwncp52yp3944.jpg"
                     alt="Critical Care ICU"
                     className="w-full h-44 object-cover"
                   />
@@ -218,7 +218,7 @@ const AboutSection = ({ onOpenBooking }) => {
                 </div>
                 <div className="rounded-2xl overflow-hidden border border-black/8 bg-white">
                   <img
-                    src="/official/hero/hero-diagnostics.jpg"
+                    src="https://res.cloudinary.com/xnpswwjl/image/upload/v1797490579/index-hospital/official/hero/blmdgndoiq5dm9hsy4ta.jpg"
                     alt="MRI Radio-Diagnosis Wing"
                     className="w-full h-44 object-cover"
                   />
@@ -231,7 +231,7 @@ const AboutSection = ({ onOpenBooking }) => {
                 </div>
                 <div className="rounded-2xl overflow-hidden border border-black/8 bg-white">
                   <img
-                    src="/official/gallery/dialysis.jpg"
+                    src="https://res.cloudinary.com/xnpswwjl/image/upload/v1797490572/index-hospital/official/gallery/o8wlx5ycbtfs0gji7ygo.jpg"
                     alt="Dialysis Center"
                     className="w-full h-44 object-cover"
                   />

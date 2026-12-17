@@ -120,7 +120,7 @@ const PhilosophySection = ({ onOpenBooking }) => {
           >
             <div className="relative rounded-[28px] overflow-hidden border border-black/8 shadow-[0_24px_60px_rgba(13,17,23,0.1)]">
               <img
-                src="/official/hero/doctor-patient.jpg"
+                src="https://res.cloudinary.com/xnpswwjl/image/upload/v1797490579/index-hospital/official/hero/bsdt9yy0vdkqd1qq31sd.jpg"
                 alt="Doctor interacting warmly with patient at Index Hospital"
                 className="w-full h-[280px] sm:h-[400px] lg:h-[460px] object-cover object-top"
               />

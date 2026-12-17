@@ -6,7 +6,7 @@
       "kicker": "Medical Infrastructure",
       "title": "Advanced Health Care Technology",
       "subtitle": "Super Speciality Infrastructure & Diagnostic / Surgical Treatment Systems at Index Super Speciality Hospital.",
-      "image": "/images/services/tech-cath-lab.webp",
+      "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490444/index-hospital/images/services/vxok5tkxakbdkdtiimqw.webp",
       "imageAlt": "Modern Cath Lab and Diagnostic Systems at Index Hospital",
       "pageTitle": "Advanced Health Care Technology | Index Super Speciality Hospital",
       "metaDescription": "CT & MRI (3T), PET-CT Scan, Ortho Replacement Robot, Cath Lab, Auto Analysers, Arthroscopy & Laparoscopy units at Index Hospital, Indore.",
@@ -14,18 +14,18 @@
         "Index Super Speciality Hospital invests in next-generation diagnostic imaging, interventional cardiac suites, and minimally invasive surgical systems to ensure rapid clinical accuracy and faster patient recovery."
       ],
       "techCards": [
-        { "title": "CT & MRI (3T) Scan", "desc": "High precision multi-slice neuro and body imaging.", "image": "/official/hero/hero-diagnostics.jpg" },
-        { "title": "PET-CT Scan", "desc": "Advanced metabolic cancer screening.", "image": "/images/services/tech-pet-ct.jpg" },
-        { "title": "BMD Dexa Scanning", "desc": "Bone mineral density assessment.", "image": "/images/services/tech-bmd-dexa.png" },
-        { "title": "Ortho Replacement Robot", "desc": "Robotic-assisted joint replacement systems.", "image": "/images/services/tech-ortho-robot.png" },
-        { "title": "Auto Analysers", "desc": "Fully automated biochemistry diagnostics.", "image": "/images/services/tech-auto-analyser.png" },
-        { "title": "Cath Lab", "desc": "Interventional cardiac & vascular suites.", "image": "/images/services/tech-cath-lab.webp" },
-        { "title": "DR Digital Radiography", "desc": "Instant ultra-low dose digital X-Rays.", "image": "/images/services/tech-digital-xray.jpg" },
-        { "title": "Flat Panel C-Arm", "desc": "High definition real-time surgical imaging.", "image": "/images/services/tech-flat-carm.png" },
-        { "title": "Arthroscopy Unit", "desc": "Minimally invasive keyhole joint surgeries.", "image": "/images/services/tech-arthroscopy.png" },
-        { "title": "Laparoscopy Unit", "desc": "Advanced laser and keyhole abdominal setups.", "image": "/images/services/tech-laparoscopy.png" },
-        { "title": "Laser Surgical Equipments", "desc": "Precision laser treatment workstations.", "image": "/images/services/tech-laser.png" },
-        { "title": "Cosmetic Aesthetic Surgeries", "desc": "Advanced laser & reconstructive workflows.", "image": "/images/services/tech-cosmetic.png" }
+        { "title": "CT & MRI (3T) Scan", "desc": "High precision multi-slice neuro and body imaging.", "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490579/index-hospital/official/hero/blmdgndoiq5dm9hsy4ta.jpg" },
+        { "title": "PET-CT Scan", "desc": "Advanced metabolic cancer screening.", "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490486/index-hospital/images/services/f2wxjxmu8ckvmh0qnzp2.jpg" },
+        { "title": "BMD Dexa Scanning", "desc": "Bone mineral density assessment.", "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490460/index-hospital/images/services/f0pasghaqcjxcre6niru.png" },
+        { "title": "Ortho Replacement Robot", "desc": "Robotic-assisted joint replacement systems.", "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490485/index-hospital/images/services/ptbkncvg2m9sifhmcw3i.png" },
+        { "title": "Auto Analysers", "desc": "Fully automated biochemistry diagnostics.", "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490479/index-hospital/images/services/letuucyjwr8etixzhyxg.png" },
+        { "title": "Cath Lab", "desc": "Interventional cardiac & vascular suites.", "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490444/index-hospital/images/services/vxok5tkxakbdkdtiimqw.webp" },
+        { "title": "DR Digital Radiography", "desc": "Instant ultra-low dose digital X-Rays.", "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490479/index-hospital/images/services/orcht4hbzgjmpsfmz75h.jpg" },
+        { "title": "Flat Panel C-Arm", "desc": "High definition real-time surgical imaging.", "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490518/index-hospital/images/services/knrbtjftfeairj7efgpe.png" },
+        { "title": "Arthroscopy Unit", "desc": "Minimally invasive keyhole joint surgeries.", "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490467/index-hospital/images/services/vlzbirbve4msixjdnfve.png" },
+        { "title": "Laparoscopy Unit", "desc": "Advanced laser and keyhole abdominal setups.", "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490532/index-hospital/images/services/mbqwqcc7vefqjtopmgv5.png" },
+        { "title": "Laser Surgical Equipments", "desc": "Precision laser treatment workstations.", "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490520/index-hospital/images/services/hurndggchpchzcozu4mi.png" },
+        { "title": "Cosmetic Aesthetic Surgeries", "desc": "Advanced laser & reconstructive workflows.", "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490482/index-hospital/images/services/nwszo82d9bdrefo9fytm.png" }
       ],
       "items": []
     },
@@ -35,7 +35,7 @@
       "kicker": "Facilities & Support",
       "title": "Hospital Services",
       "subtitle": "Explore our comprehensive facilities across Imaging, Cardiology, Labs, Therapy, Support, and 24×7 Emergency.",
-      "image": "/images/services/services-available.jpg",
+      "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490407/index-hospital/images/services/dufyxu0ch7ylqyzcvsmb.jpg",
       "imageAlt": "Hospital Services at Index Super Speciality Hospital",
       "pageTitle": "Hospital Services | Index Super Speciality Hospital, Indore",
       "metaDescription": "24x7 Pharmacy, Blood Bank, Ambulance, 384 Slice CT Scanner, 1.5T MRI, EEG/EMG, 2D Echo, ICCU, and Central Lab at Index Hospital.",
@@ -67,7 +67,7 @@
       "kicker": "Inpatient Accommodation",
       "title": "Wards & Rooms",
       "subtitle": "From spacious General Wards to Super Deluxe private accommodations designed for comfort and serene recovery.",
-      "image": "/images/services/wards-rooms.jpg",
+      "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490492/index-hospital/images/services/tr9h0idaorzyuf7d4exc.jpg",
       "imageAlt": "Hospital Wards and Private Rooms at Index Hospital",
       "pageTitle": "Wards & Rooms | Index Super Speciality Hospital, Indore",
       "metaDescription": "Super Deluxe Rooms, Deluxe Rooms, Private Rooms, Semi-Private Rooms, and 40 General Wards at Index Super Speciality Hospital, Indore.",
@@ -103,7 +103,7 @@
       "kicker": "Medical & Surgical Care",
       "title": "Clinical Services",
       "subtitle": "Comprehensive broad and super-speciality clinical services across 28 specialized departments.",
-      "image": "/images/services/picu.jpg",
+      "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490415/index-hospital/images/services/i95usxavijagmq6fx5ei.jpg",
       "imageAlt": "Clinical Services at Index Hospital",
       "pageTitle": "Clinical Services | Index Super Speciality Hospital, Indore",
       "metaDescription": "Full list of clinical medical and surgical services available at Index Super Speciality Hospital, Indore.",
@@ -147,7 +147,7 @@
       "kicker": "Diagnostics",
       "title": "Diagnostic Services",
       "subtitle": "Precision cardiac, neurological, pulmonary, and imaging diagnostic investigations.",
-      "image": "/images/services/sonography.jpg",
+      "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490409/index-hospital/images/services/ujp5g2ctz0eljhey7cap.jpg",
       "imageAlt": "Diagnostic Services at Index Hospital",
       "pageTitle": "Diagnostic Services | Index Super Speciality Hospital, Indore",
       "metaDescription": "2D Echo, Audiometry, Bronchoscopy, CT, Cath Lab, EEG, EMG, MRI, Mammography, Spirometry, and Endoscopy at Index Hospital.",
@@ -183,7 +183,7 @@
       "kicker": "Allied Health",
       "title": "Professions Allied to Medicine",
       "subtitle": "Rehabilitation, nutrition, psychological counseling, and speech therapy supporting total recovery.",
-      "image": "/images/services/physiotherapy.jpg",
+      "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490406/index-hospital/images/services/xeyl78imjcosar7cvsg5.jpg",
       "imageAlt": "Physiotherapy and Allied Health Services",
       "pageTitle": "Professions Allied to Medicine | Index Super Speciality Hospital",
       "metaDescription": "Dietetics, Physiotherapy, Psychology, Occupational Therapy, and Speech & Language Therapy at Index Super Speciality Hospital.",
@@ -204,7 +204,7 @@
       "kicker": "Pathology & Research",
       "title": "Laboratory Services",
       "subtitle": "NABL-accredited automated biochemistry, hematology, microbiology, molecular, and histopathology laboratories.",
-      "image": "/images/services/pathology-lab.jpg",
+      "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490405/index-hospital/images/services/otkok8b65j3thczofhcq.jpg",
       "imageAlt": "Laboratory Services at Index Hospital",
       "pageTitle": "Laboratory Services | Index Super Speciality Hospital, Indore",
       "metaDescription": "Clinical Biochemistry, Central Research Lab, Microbiology & Serology, Cytopathology, Histopathology, Hematology, and Molecular Lab.",
@@ -222,9 +222,9 @@
         "Clinical Microbiology & Serology (क्लिनिकल माइक्रोबायोलॉजी और सीरोलॉजी)"
       ],
       "gallery": [
-        { "image": "/images/services/lab-1.jpg", "title": "Automated Laboratory Analyzers", "category": "Laboratory" },
-        { "image": "/images/services/lab-2.jpg", "title": "Clinical Testing Wing", "category": "Diagnostics" },
-        { "image": "/official/gallery/dialysis.jpg", "title": "Renal & Dialysis Unit", "category": "Renal Care" }
+        { "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490403/index-hospital/images/services/ijatymi4pj9fr3lgicu9.jpg", "title": "Automated Laboratory Analyzers", "category": "Laboratory" },
+        { "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490399/index-hospital/images/services/qhenueoy3oglgkettbr2.jpg", "title": "Clinical Testing Wing", "category": "Diagnostics" },
+        { "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490572/index-hospital/official/gallery/o8wlx5ycbtfs0gji7ygo.jpg", "title": "Renal & Dialysis Unit", "category": "Renal Care" }
       ]
     },
     {
@@ -233,7 +233,7 @@
       "kicker": "Hospital Facilities",
       "title": "Services Available",
       "subtitle": "24×7 emergency, ICU wings, operation theatres, blood bank, pharmacy, and ambulance services.",
-      "image": "/images/services/services-available.jpg",
+      "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490407/index-hospital/images/services/dufyxu0ch7ylqyzcvsmb.jpg",
       "imageAlt": "Hospital Services Available",
       "pageTitle": "Services Available | Index Super Speciality Hospital, Indore",
       "metaDescription": "Emergency, OPD, General & Private Wards, OTs, Cath Lab, Pharmacy, Dialysis, Blood Bank, Ambulance, and 9 specialized ICUs.",
@@ -261,7 +261,7 @@
       "kicker": "Radio-Diagnosis",
       "title": "Imaging Services",
       "subtitle": "High-resolution MRI, CT Scan, Ultrasonography, Mammography, Fluoroscopy, and Digital X-Ray.",
-      "image": "/images/services/imaging-services.jpg",
+      "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490396/index-hospital/images/services/pd5kzcudc7alhy1ce4qz.jpg",
       "imageAlt": "Medical Imaging Services at Index Hospital",
       "pageTitle": "Imaging Services | Index Super Speciality Hospital, Indore",
       "metaDescription": "MRI, CT Scan, NCV, Ultrasonography, Fluoroscopy, Mammography, and DR/CR X-Ray imaging at Index Super Speciality Hospital.",
@@ -285,7 +285,7 @@
       "kicker": "More Services",
       "title": "Services Directory",
       "subtitle": "Browse specialized service wings across Index Super Speciality Hospital.",
-      "image": "/images/services/services-available.jpg",
+      "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490407/index-hospital/images/services/dufyxu0ch7ylqyzcvsmb.jpg",
       "imageAlt": "Index Hospital Services Directory",
       "pageTitle": "More Services | Index Super Speciality Hospital, Indore",
       "metaDescription": "Browse Urology, IVF, Pediatrics, Dermatology, ENT, Eye Care, Orthopedics, Neurology, and Radiodiagnosis services.",
@@ -313,7 +313,7 @@
       "kicker": "24×7 Rapid Response",
       "title": "Emergency & Trauma Care",
       "subtitle": "Immediate multi-disciplinary stabilization, critical care ambulance fleet, and pediatric emergency.",
-      "image": "/images/services/emergency-unit.jpg",
+      "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490388/index-hospital/images/services/drxf8f1y7hia6mjewq9s.jpg",
       "imageAlt": "24x7 Emergency & Trauma Care Unit at Index Hospital",
       "pageTitle": "Emergency & Trauma Care | Index Super Speciality Hospital",
       "metaDescription": "24x7 Emergency & Trauma Care Unit with rapid response team, critical care ambulances, and pediatric emergency in Indore.",
@@ -350,7 +350,7 @@
       "kicker": "Specialities",
       "title": "Medical & Surgical Speciality",
       "subtitle": "37 specialized medical and surgical disciplines available across Index Super Speciality Hospital.",
-      "image": "/images/services/pharmacy.jpg",
+      "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490404/index-hospital/images/services/xgqkhirua6x132znriyl.jpg",
       "imageAlt": "Medical & Surgical Specialities at Index Hospital",
       "pageTitle": "Medical & Surgical Speciality | Index Super Speciality Hospital",
       "metaDescription": "Full index of 37 medical and surgical super-specialities at Index Super Speciality Hospital, Indore.",
@@ -403,7 +403,7 @@
       "kicker": "Accredited Units",
       "title": "Advanced Facilities",
       "subtitle": "Government-recognized transplant licenses, AERB-approved imaging, and specialized clinical centers.",
-      "image": "/official/gallery/icu.jpg",
+      "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490572/index-hospital/official/gallery/gpqyumzcwncp52yp3944.jpg",
       "imageAlt": "ICU and Advanced Facilities at Index Hospital",
       "pageTitle": "Advanced Facilities | Index Super Speciality Hospital, Indore",
       "metaDescription": "Corneal Transplant, Cochlear Implant, Kidney Transplant, ART, ICTC, BSL-2A Lab, PCPNDT USG, AERB Cath Lab & C-Arm.",
@@ -424,9 +424,9 @@
         "Mobile X-Ray (Approved by AERB)"
       ],
       "gallery": [
-        { "image": "/official/gallery/icu.jpg", "title": "Intensive Care Unit", "category": "Critical Care" },
-        { "image": "/official/gallery/dialysis.jpg", "title": "Dialysis Unit", "category": "Renal Care" },
-        { "image": "/images/services/lab-2.jpg", "title": "Laboratory Infrastructure", "category": "Labs" }
+        { "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490572/index-hospital/official/gallery/gpqyumzcwncp52yp3944.jpg", "title": "Intensive Care Unit", "category": "Critical Care" },
+        { "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490572/index-hospital/official/gallery/o8wlx5ycbtfs0gji7ygo.jpg", "title": "Dialysis Unit", "category": "Renal Care" },
+        { "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490399/index-hospital/images/services/qhenueoy3oglgkettbr2.jpg", "title": "Laboratory Infrastructure", "category": "Labs" }
       ]
     },
     {
@@ -435,7 +435,7 @@
       "kicker": "Clinical Campus",
       "title": "Speciality Hospital Facilities",
       "subtitle": "Visual showcase of Sonography, PICU, Physiotherapy, Pharmacy, and Pathology infrastructure.",
-      "image": "/images/services/picu.jpg",
+      "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490415/index-hospital/images/services/i95usxavijagmq6fx5ei.jpg",
       "imageAlt": "Speciality Hospital Facilities at Index Hospital",
       "pageTitle": "Speciality Hospital Facilities | Index Super Speciality Hospital",
       "metaDescription": "Tour Sonography, PICU, Physiotherapy, 24x7 Pharmacy, and Pathology Lab facilities at Index Super Speciality Hospital.",
@@ -450,11 +450,11 @@
         "Central Pathology Laboratory"
       ],
       "gallery": [
-        { "image": "/images/services/sonography.jpg", "title": "Sonography Suite", "category": "Diagnostics" },
-        { "image": "/images/services/picu.jpg", "title": "Pediatric Intensive Care (PICU)", "category": "Critical Care" },
-        { "image": "/images/services/physiotherapy.jpg", "title": "Physiotherapy Center", "category": "Therapy" },
-        { "image": "/images/services/pharmacy.jpg", "title": "Hospital Pharmacy", "category": "Support" },
-        { "image": "/images/services/pathology-lab.jpg", "title": "Pathology Laboratory", "category": "Laboratory" }
+        { "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490409/index-hospital/images/services/ujp5g2ctz0eljhey7cap.jpg", "title": "Sonography Suite", "category": "Diagnostics" },
+        { "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490415/index-hospital/images/services/i95usxavijagmq6fx5ei.jpg", "title": "Pediatric Intensive Care (PICU)", "category": "Critical Care" },
+        { "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490406/index-hospital/images/services/xeyl78imjcosar7cvsg5.jpg", "title": "Physiotherapy Center", "category": "Therapy" },
+        { "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490404/index-hospital/images/services/xgqkhirua6x132znriyl.jpg", "title": "Hospital Pharmacy", "category": "Support" },
+        { "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490405/index-hospital/images/services/otkok8b65j3thczofhcq.jpg", "title": "Pathology Laboratory", "category": "Laboratory" }
       ]
     }
   ]

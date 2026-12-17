@@ -6,7 +6,7 @@
       "kicker": "About Index Hospital",
       "title": "About Us",
       "subtitle": "Compassionate Care, Advanced Expertise — Welcome to Index Super Speciality Hospital, Indore.",
-      "image": "/images/about/campus-overview.jpg",
+      "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490116/index-hospital/images/about/nr05yymausayvu7st1f2.jpg",
       "imageAlt": "Index Super Speciality Hospital Campus, Indore",
       "pageTitle": "About Us | Index Super Speciality Hospital, Indore",
       "metaDescription": "Index Super Speciality Hospital in Indore delivers comprehensive multi-disciplinary healthcare, cutting-edge technology, and compassionate patient-centric care.",
@@ -49,9 +49,9 @@
         }
       ],
       "gallery": [
-        { "image": "/images/about/emergency-care.jpg", "title": "Emergency Care Unit", "category": "Critical Care" },
-        { "image": "/images/about/mri-unit.jpg", "title": "MRI Diagnostic Unit", "category": "Imaging" },
-        { "image": "/images/about/campus-overview.jpg", "title": "Hospital Campus", "category": "Campus" }
+        { "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490116/index-hospital/images/about/rrmx7icwmhl2ij5x9ic4.jpg", "title": "Emergency Care Unit", "category": "Critical Care" },
+        { "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490118/index-hospital/images/about/n8h1cvjfrlfnecfr2qu9.jpg", "title": "MRI Diagnostic Unit", "category": "Imaging" },
+        { "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490116/index-hospital/images/about/nr05yymausayvu7st1f2.jpg", "title": "Hospital Campus", "category": "Campus" }
       ],
       "links": [
         { "label": "Chairman's Message", "to": "/chairman/" },
@@ -65,7 +65,7 @@
       "kicker": "Leadership Message",
       "title": "Chairman's Message",
       "subtitle": "Shri Suresh Singh Bhadoria — Chairman, Index Group of Institutions & Mayank Welfare Foundation",
-      "image": "/images/about/chairman.png",
+      "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490121/index-hospital/images/about/iknfxc3n5dkl2gab0ach.png",
       "imageAlt": "Shri Suresh Singh Bhadoria, Chairman, Index Group of Institutions",
       "pageTitle": "Chairman's Message | Index Super Speciality Hospital, Indore",
       "metaDescription": "Message from Shri Suresh Singh Bhadoria, Chairman of Index Group of Institutions and Index Super Speciality Hospital, Indore.",
@@ -95,7 +95,7 @@
       "kicker": "Leadership Message",
       "title": "Vice-Chairman's Message",
       "subtitle": "Mr. Mayankraj Singh Bhadoria — Vice-Chairman, Index Medical College & Mayank Welfare Foundation",
-      "image": "/images/about/vice-chairman.png",
+      "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490121/index-hospital/images/about/uzdyadn8c5q84ofyov7y.png",
       "imageAlt": "Mr. Mayankraj Singh Bhadoria, Vice-Chairman",
       "pageTitle": "Vice-Chairman's Message | Index Super Speciality Hospital, Indore",
       "metaDescription": "Message from Mr. Mayankraj Singh Bhadoria, Vice-Chairman of Index Medical College and Super Speciality Hospital, Indore.",
@@ -124,7 +124,7 @@
       "kicker": "Clinical Leadership",
       "title": "Medical Superintendent's Message",
       "subtitle": "Dr. Swati Prashant — Medical Superintendent, Index Super Speciality Hospital, Indore",
-      "image": "/images/about/medical-superintendent.jpg",
+      "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490117/index-hospital/images/about/uwzkl7h2xiz9xyphi3ep.jpg",
       "imageAlt": "Dr. Swati Prashant, Medical Superintendent",
       "pageTitle": "Medical Superintendent | Index Super Speciality Hospital, Indore",
       "metaDescription": "Message from Dr. Swati Prashant, Medical Superintendent at Index Super Speciality Hospital, Indore.",
@@ -154,7 +154,7 @@
       "kicker": "Core Purpose",
       "title": "Mission, Vision & Values",
       "subtitle": "Committed to world-class, compassionate, and ethical care for every patient, every time.",
-      "image": "/images/about/mission-1.jpg",
+      "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490116/index-hospital/images/about/nl1uydj0zuxajkezvfix.jpg",
       "imageAlt": "Index Super Speciality Hospital Team & Care",
       "pageTitle": "Mission, Vision & Values | Index Super Speciality Hospital, Indore",
       "metaDescription": "Mission, Vision, and Core Values (Respect, Quality & Safety, Integrity, Teamwork, Innovation) at Index Super Speciality Hospital, Indore.",
@@ -184,8 +184,8 @@
         }
       ],
       "gallery": [
-        { "image": "/images/about/mission-1.jpg", "title": "Patient-First Care", "category": "Values" },
-        { "image": "/images/about/mission-2.jpg", "title": "Clinical Quality & Training", "category": "Excellence" }
+        { "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490116/index-hospital/images/about/nl1uydj0zuxajkezvfix.jpg", "title": "Patient-First Care", "category": "Values" },
+        { "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490119/index-hospital/images/about/ursgr8jv7mvwgdjnjdii.jpg", "title": "Clinical Quality & Training", "category": "Excellence" }
       ],
       "links": [
         { "label": "About Index Hospital", "to": "/about-us/" },
@@ -199,7 +199,7 @@
       "kicker": "Accreditations & Licences",
       "title": "Certificates & Accreditations",
       "subtitle": "Official NABH, NABL, ISO-IIDS, ISO-IMCHRC certifications and Madhya Pradesh Nursing Home Registration.",
-      "image": "/images/certificates/malwanchal-cert.png",
+      "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490134/index-hospital/images/certificates/jvpbap6sujr6kdsnpy7m.png",
       "imageAlt": "Index Hospital Certifications",
       "pageTitle": "Certificates & Accreditations | Index Super Speciality Hospital",
       "metaDescription": "Verified NABH, NABL, ISO-IIDS, ISO-IMCHRC certifications and official hospital licenses of Index Super Speciality Hospital, Indore.",
@@ -230,12 +230,12 @@
         }
       ],
       "documents": [
-        { "label": "NABH Entry Level Certificate (PDF)", "url": "/docs/NABH-ENTRY-LEVEL.pdf" }
+        { "label": "NABH Entry Level Certificate (PDF)", "url": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490040/index-hospital/docs/abrnjgilnwjkmyfhwuic.pdf" }
       ],
       "gallery": [
-        { "image": "/images/certificates/malwanchal-cert.png", "title": "University & Institutional Certificate", "category": "Certificate" },
-        { "image": "/images/certificates/license-1.jpg", "title": "MP Nursing Home License (Sec. 4)", "category": "License" },
-        { "image": "/images/certificates/license-2.jpg", "title": "Certificate of Registration (Reg. 243)", "category": "Registration" }
+        { "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490134/index-hospital/images/certificates/jvpbap6sujr6kdsnpy7m.png", "title": "University & Institutional Certificate", "category": "Certificate" },
+        { "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490121/index-hospital/images/certificates/mkdxcj3yuuihyda6wnue.jpg", "title": "MP Nursing Home License (Sec. 4)", "category": "License" },
+        { "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490125/index-hospital/images/certificates/mm8pd8tiqcotzed6qeow.jpg", "title": "Certificate of Registration (Reg. 243)", "category": "Registration" }
       ],
       "links": [
         { "label": "About Us", "to": "/about-us/" },

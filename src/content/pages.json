@@ -4,7 +4,7 @@
     "kicker": "Inclusive Education & Therapy",
     "title": "Index Special School",
     "subtitle": "A trusted haven for addressing developmental challenges in children — nurturing growth with care, compassion, and expert guidance.",
-    "image": "/images/special-school/school-1.jpg",
+    "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490515/index-hospital/images/special-school/bbo7thkvigomqogdluwr.jpg",
     "imageAlt": "Students and educators at Index Special School",
     "pageTitle": "Special School | Index Super Speciality Hospital, Indore",
     "metaDescription": "Index Special School provides individualized education plans (IEP), speech, occupational & physical therapy, and inclusive learning for children.",
@@ -37,9 +37,9 @@
       }
     ],
     "gallery": [
-      { "image": "/images/special-school/school-1.jpg", "title": "Inclusive Classroom Learning", "category": "Education" },
-      { "image": "/images/special-school/school-2.jpg", "title": "Dedicated Educator Guidance", "category": "Special School" },
-      { "image": "/images/special-school/school-3.jpg", "title": "Child-Centered Activities", "category": "Development" }
+      { "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490515/index-hospital/images/special-school/bbo7thkvigomqogdluwr.jpg", "title": "Inclusive Classroom Learning", "category": "Education" },
+      { "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490525/index-hospital/images/special-school/wvbduuykejfdnyszrvq5.jpg", "title": "Dedicated Educator Guidance", "category": "Special School" },
+      { "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490521/index-hospital/images/special-school/kwasjobchdnzgmn9xlov.jpg", "title": "Child-Centered Activities", "category": "Development" }
     ],
     "links": [
       { "label": "Department of Pediatrics", "to": "/department-of-pediatrics-2/" },
@@ -52,7 +52,7 @@
     "kicker": "Join Our Medical Team",
     "title": "Careers at Index Hospital",
     "subtitle": "Build your career in clinical care, nursing, medical education, and hospital operations at Index Super Speciality Hospital & Malwanchal University.",
-    "image": "/images/careers/careers-hero.jpg",
+    "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490130/index-hospital/images/careers/wg8udz26e6orskd0zfoo.jpg",
     "imageAlt": "Index Super Speciality Hospital Careers",
     "pageTitle": "Careers | Index Super Speciality Hospital, Indore",
     "metaDescription": "Explore medical, nursing, allied health, and academic career openings at Index Super Speciality Hospital and Malwanchal University, Indore.",
@@ -79,22 +79,22 @@
       {
         "title": "रक्त वीर डॉ. तायड़े का सम्मान (125+ बार रक्तदान)",
         "category": "Honour & Outreach",
-        "image": "/images/events/raktdan-award.jpg"
+        "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490353/index-hospital/images/events/q4secnowszvckdcpbvcp.jpg"
       },
       {
         "title": "जेल में बंद कैदियों ने सीखी जान बचाने की सीपीआर तकनीक",
         "category": "Community Training",
-        "image": "/images/events/jail-cpr.jpg"
+        "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490361/index-hospital/images/events/j4dqihoaby0cslfuqu9z.jpg"
       },
       {
         "title": "पैरों की नसों की बायपास सर्जरी कर डॉक्टरों ने बचाया मरीज का पैर",
         "category": "Surgical Milestone",
-        "image": "/images/events/bypass-surgery.jpg"
+        "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490358/index-hospital/images/events/lmgn3fm6yp5rsnev3k4h.jpg"
       },
       {
         "title": "प्रिवेंशन ऑफ सेक्सुअल हैरेसमेंट विषय पर सेमिनार का आयोजन",
         "category": "Campus Seminar",
-        "image": "/images/events/posh-seminar.png"
+        "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490351/index-hospital/images/events/fusr7huiiemdmzbm9rdm.png"
       }
     ]
   },
@@ -106,12 +106,12 @@
     "pageTitle": "News Release | Index Super Speciality Hospital, Indore",
     "metaDescription": "Newspaper releases and press coverage of Index Super Speciality Hospital, Indore.",
     "pressClippings": [
-      { "image": "/images/press/press-2026-09-25-peoples.jpg", "title": "Peoples Samachar Indore", "caption": "25 September 2026", "category": "Press" },
-      { "image": "/images/press/press-2026-09-25-prajatantra.jpg", "title": "Prajatantra Indore", "caption": "25 September 2026", "category": "Press" },
-      { "image": "/images/press/press-2026-09-25-amar-ujala.jpg", "title": "Amar Ujala Indore", "caption": "25 September 2026", "category": "Press" },
-      { "image": "/images/press/press-2026-08-31-bhaskar.jpg", "title": "Dainik Bhaskar Indore", "caption": "31 August 2026", "category": "Press" },
-      { "image": "/images/press/press-2026-08-23-bhaskar.jpg", "title": "Dainik Bhaskar Indore", "caption": "23 August 2026", "category": "Press" },
-      { "image": "/images/press/press-2026-08-19-news-today.jpg", "title": "News Today Indore", "caption": "19 August 2026", "category": "Press" }
+      { "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490360/index-hospital/images/press/lohs5zp7rqn58qpbgwsz.jpg", "title": "Peoples Samachar Indore", "caption": "25 September 2026", "category": "Press" },
+      { "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490361/index-hospital/images/press/xmqlhig39tewygrrx3ag.jpg", "title": "Prajatantra Indore", "caption": "25 September 2026", "category": "Press" },
+      { "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490358/index-hospital/images/press/gfzshnscllkjgjfk5y8i.jpg", "title": "Amar Ujala Indore", "caption": "25 September 2026", "category": "Press" },
+      { "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490357/index-hospital/images/press/abfzw8yysrtbijinrntq.jpg", "title": "Dainik Bhaskar Indore", "caption": "31 August 2026", "category": "Press" },
+      { "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490355/index-hospital/images/press/jmttuhv55dmo60tqqtzp.jpg", "title": "Dainik Bhaskar Indore", "caption": "23 August 2026", "category": "Press" },
+      { "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490352/index-hospital/images/press/oqeiearcaw3cvi7vpu5r.jpg", "title": "News Today Indore", "caption": "19 August 2026", "category": "Press" }
     ]
   },
   "gallery": {
@@ -122,18 +122,18 @@
     "pageTitle": "Gallery | Index Super Speciality Hospital, Indore",
     "metaDescription": "Photo gallery of Index Super Speciality Hospital — ICU, Cath Lab, MRI, Dialysis, Wards, Special School, Doctors & Events.",
     "items": [
-      { "image": "/official/hero/campus-building.jpg", "title": "Index Super Speciality Campus", "category": "Campus", "caption": "Nemawar Road, NH-59A, Indore" },
-      { "image": "/official/gallery/icu.jpg", "title": "Intensive Care Unit (ICU)", "category": "Facilities", "caption": "24×7 critical monitoring" },
-      { "image": "/official/departments/cardiology.jpg", "title": "Cardiac Cath Lab", "category": "Facilities", "caption": "Interventional heart care" },
-      { "image": "/official/hero/hero-diagnostics.jpg", "title": "MRI Radio-Diagnosis Wing", "category": "Facilities", "caption": "Signa Explorer MRI suite" },
-      { "image": "/official/gallery/ct-scan.jpg", "title": "Siemens CT Scan Suite", "category": "Facilities", "caption": "Multi-slice rapid imaging" },
-      { "image": "/official/gallery/dialysis.jpg", "title": "Hemodialysis Unit", "category": "Facilities", "caption": "Modern renal care" },
-      { "image": "/images/services/picu.jpg", "title": "Pediatric ICU (PICU)", "category": "Facilities", "caption": "Dedicated child critical care" },
-      { "image": "/images/services/wards-rooms.jpg", "title": "Inpatient Wards & Rooms", "category": "Campus", "caption": "Deluxe & private suites" },
-      { "image": "/official/hero/doctor-patient.jpg", "title": "Patient-Centered Rounds", "category": "Doctors", "caption": "Compassionate clinical care" },
-      { "image": "/images/special-school/school-1.jpg", "title": "Index Special School", "category": "Campus", "caption": "Inclusive therapy & education" },
-      { "image": "/images/events/raktdan-award.jpg", "title": "Blood Donation Recognition", "category": "Events", "caption": "Community outreach award" },
-      { "image": "/images/events/jail-cpr.jpg", "title": "Life-Saving CPR Training", "category": "Events", "caption": "Community awareness workshop" }
+      { "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490585/index-hospital/official/hero/smthnurev2dnpw8buzkp.jpg", "title": "Index Super Speciality Campus", "category": "Campus", "caption": "Nemawar Road, NH-59A, Indore" },
+      { "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490572/index-hospital/official/gallery/gpqyumzcwncp52yp3944.jpg", "title": "Intensive Care Unit (ICU)", "category": "Facilities", "caption": "24×7 critical monitoring" },
+      { "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490527/index-hospital/official/departments/gsja1szgkz2mkgkiquv6.jpg", "title": "Cardiac Cath Lab", "category": "Facilities", "caption": "Interventional heart care" },
+      { "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490579/index-hospital/official/hero/blmdgndoiq5dm9hsy4ta.jpg", "title": "MRI Radio-Diagnosis Wing", "category": "Facilities", "caption": "Signa Explorer MRI suite" },
+      { "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490573/index-hospital/official/gallery/qzgnobeu5pp4avxmdwic.jpg", "title": "Siemens CT Scan Suite", "category": "Facilities", "caption": "Multi-slice rapid imaging" },
+      { "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490572/index-hospital/official/gallery/o8wlx5ycbtfs0gji7ygo.jpg", "title": "Hemodialysis Unit", "category": "Facilities", "caption": "Modern renal care" },
+      { "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490415/index-hospital/images/services/i95usxavijagmq6fx5ei.jpg", "title": "Pediatric ICU (PICU)", "category": "Facilities", "caption": "Dedicated child critical care" },
+      { "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490492/index-hospital/images/services/tr9h0idaorzyuf7d4exc.jpg", "title": "Inpatient Wards & Rooms", "category": "Campus", "caption": "Deluxe & private suites" },
+      { "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490579/index-hospital/official/hero/bsdt9yy0vdkqd1qq31sd.jpg", "title": "Patient-Centered Rounds", "category": "Doctors", "caption": "Compassionate clinical care" },
+      { "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490515/index-hospital/images/special-school/bbo7thkvigomqogdluwr.jpg", "title": "Index Special School", "category": "Campus", "caption": "Inclusive therapy & education" },
+      { "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490353/index-hospital/images/events/q4secnowszvckdcpbvcp.jpg", "title": "Blood Donation Recognition", "category": "Events", "caption": "Community outreach award" },
+      { "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490361/index-hospital/images/events/j4dqihoaby0cslfuqu9z.jpg", "title": "Life-Saving CPR Training", "category": "Events", "caption": "Community awareness workshop" }
     ]
   },
   "contact": {

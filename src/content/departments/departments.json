@@ -17,7 +17,7 @@
       "category": "Super Speciality",
       "kicker": "Department",
       "badge": "Cardiology • Advanced Care",
-      "image": "/images/departments/cardiology-department.jpg",
+      "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490149/index-hospital/images/departments/mw6t5gt5fol9rfanqy0d.jpg",
       "imageAlt": "Cardiology Department at Index Super Speciality Hospital",
       "shortDesc": "Our Department of Cardiology at Index Super Speciality Hospital is committed to achieving new levels of excellence in the diagnosis, treatment, and prevention of heart-related conditions, thereby enhancing cardiovascular care.",
       "intro": "Welcome to the Department of Cardiology at Index Super Speciality Hospital, where our commitment to cardiac care meets excellence in medical expertise. Our Cardiology Department is dedicated to providing comprehensive and state-of-the-art cardiovascular services, ensuring the highest standards of patient-centric care.",
@@ -45,7 +45,7 @@
       "category": "Clinical & Surgical",
       "kicker": "Department",
       "badge": "ENT • Advanced Care",
-      "image": "/images/departments/ent-department.jpg",
+      "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490149/index-hospital/images/departments/ijkbdd6sw0pquwouvomk.jpg",
       "imageAlt": "ENT Department at Index Super Speciality Hospital",
       "shortDesc": "Index Super Speciality Hospital's ENT Department offers outstanding care for ear, nose, and throat conditions, combining expert knowledge with a compassionate approach that prioritizes the needs of each patient.",
       "intro": "Welcome to the Department of Ear, Nose, and Throat (ENT) at Index Super Speciality Hospital, where we prioritize comprehensive and compassionate care for all your ENT needs. Our specialized team of ENT specialists, surgeons, and dedicated healthcare professionals is committed to delivering top-notch medical services.",
@@ -74,7 +74,7 @@
       "category": "Clinical & Surgical",
       "kicker": "Department",
       "badge": "General Medicine • Comprehensive Care",
-      "image": "/images/departments/general-medicine-department.jpg",
+      "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490165/index-hospital/images/departments/wie8mcrbcmppmt9jvdqy.jpg",
       "imageAlt": "General Medicine Department at Index Super Speciality Hospital",
       "shortDesc": "At Index Super Speciality Hospital's General Medicine Department, patients receive thorough and empathetic care from our skilled physicians who provide tailored healthcare remedies for various medical ailments.",
       "intro": "Welcome to the Department of General Medicine at Index Super Speciality Hospital, where we prioritize comprehensive healthcare and patient well-being. Our department is staffed with highly skilled and experienced physicians committed to delivering exceptional medical care.",
@@ -96,56 +96,56 @@
           "role": "Consultant",
           "qualification": "MD (General Medicine)",
           "department": "Department of General Medicine",
-          "image": "/images/doctors/ajay-singh.jpg"
+          "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490230/index-hospital/images/doctors/o9uozizzxa4voving1ku.jpg"
         },
         {
           "name": "Dr. Bushra Khanam",
           "role": "Consultant",
           "qualification": "MD (General Medicine)",
           "department": "Department of General Medicine",
-          "image": "/images/doctors/bushra-khanam.jpg"
+          "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490265/index-hospital/images/doctors/vuddqjzynib3mkvvjen8.jpg"
         },
         {
           "name": "Dr. Deepak Sharma",
           "role": "Senior Consultant",
           "qualification": "MD (General Medicine)",
           "department": "Department of General Medicine",
-          "image": "/images/doctors/deepak-sharma.jpg"
+          "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490249/index-hospital/images/doctors/efvimtyqujwbylbsvalc.jpg"
         },
         {
           "name": "Dr. H. S. Holkar",
           "role": "Consultant",
           "qualification": "MD (General Medicine)",
           "department": "Department of General Medicine",
-          "image": "/images/doctors/h.s.holkar.jpg"
+          "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490264/index-hospital/images/doctors/p3aiiex0ol7p6s0syxnr.jpg"
         },
         {
           "name": "Dr. Pankaj Sharma",
           "role": "Consultant",
           "qualification": "MD (General Medicine)",
           "department": "Department of General Medicine",
-          "image": "/images/doctors/pankaj-sharma.jpg"
+          "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490278/index-hospital/images/doctors/yfzazs6qbobeowg8rlbe.jpg"
         },
         {
           "name": "Dr. Prasanna Yadav",
           "role": "Consultant",
           "qualification": "MD (General Medicine)",
           "department": "Department of General Medicine",
-          "image": "/images/doctors/prasanna-yadav.jpg"
+          "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490269/index-hospital/images/doctors/sgrq1f808x3lleg80m5l.jpg"
         },
         {
           "name": "Dr. Sanjay Kasliwal",
           "role": "Consultant",
           "qualification": "MD (General Medicine)",
           "department": "Department of General Medicine",
-          "image": "/images/doctors/sanjay-kasliwal.jpg"
+          "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490271/index-hospital/images/doctors/bh1mmn0wxy90gvsb05v3.jpg"
         },
         {
           "name": "Dr. Sudhir Maurya",
           "role": "Consultant",
           "qualification": "MD (General Medicine)",
           "department": "Department of General Medicine",
-          "image": "/images/doctors/sudhir-maurya.jpg"
+          "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490332/index-hospital/images/doctors/roffe7se2tg4mctdchen.jpg"
         }
       ],
       "museumItems": [],
@@ -160,7 +160,7 @@
       "category": "Clinical & Surgical",
       "kicker": "Department",
       "badge": "Orthopaedics • Bone & Joint Care",
-      "image": "/images/departments/orthopaedics-department.jpg",
+      "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490194/index-hospital/images/departments/xm9ttkqwle1ncnoffvz3.jpg",
       "imageAlt": "Orthopaedics Department at Index Super Speciality Hospital",
       "shortDesc": "At Index Super Speciality Hospital, expect exceptional orthopaedic care that is unmatched. Our Department of Orthopaedics blends extensive knowledge and genuine empathy to improve mobility and elevate overall well-being.",
       "intro": "Welcome to the Department of Orthopaedics at Index Super Speciality Hospital, where compassionate care meets cutting-edge medical expertise. Our dedicated team of orthopaedic specialists is committed to providing comprehensive and personalized care for a wide range of musculoskeletal conditions.",
@@ -183,70 +183,70 @@
           "role": "Consultant",
           "qualification": "Orthopaedics",
           "department": "Department of Orthopaedics",
-          "image": "/images/doctors/abhay-manchanda.jpg"
+          "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490224/index-hospital/images/doctors/thfoziqjx1oxcdfbhiib.jpg"
         },
         {
           "name": "Dr. Ajay Singh Thakur",
           "role": "Consultant",
           "qualification": "Orthopaedics",
           "department": "Department of Orthopaedics",
-          "image": "/images/doctors/ajay-singh-thakore.jpg"
+          "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490221/index-hospital/images/doctors/sfzgind4g6w83freocku.jpg"
         },
         {
           "name": "Dr. Anil Pandey",
           "role": "Consultant",
           "qualification": "Orthopaedics",
           "department": "Department of Orthopaedics",
-          "image": "/images/doctors/anil-pandey.jpg"
+          "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490233/index-hospital/images/doctors/lutv3ly2iv6shtlzul0w.jpg"
         },
         {
           "name": "Dr. Anmol Daniel",
           "role": "Consultant",
           "qualification": "Orthopaedics",
           "department": "Department of Orthopaedics",
-          "image": "/images/doctors/anmol-daniel.jpg"
+          "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490225/index-hospital/images/doctors/tp4erykvnuqk5aj97pfm.jpg"
         },
         {
           "name": "Dr. Avinash Jain",
           "role": "Consultant",
           "qualification": "Orthopaedics",
           "department": "Department of Orthopaedics",
-          "image": "/images/doctors/avinash-jain.jpg"
+          "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490246/index-hospital/images/doctors/svmvkswlj9yyvutsswse.jpg"
         },
         {
           "name": "Dr. Juzer Hamid",
           "role": "Consultant",
           "qualification": "Orthopaedics",
           "department": "Department of Orthopaedics",
-          "image": "/images/doctors/juzer-hamid.jpg"
+          "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490265/index-hospital/images/doctors/trmsatofkjag5v5ivsa5.jpg"
         },
         {
           "name": "Dr. Krishan Kabra",
           "role": "Consultant",
           "qualification": "Orthopaedics",
           "department": "Department of Orthopaedics",
-          "image": "/images/doctors/krishan-kabra.jpg"
+          "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490266/index-hospital/images/doctors/z3uo3yyfzavljwg4fci6.jpg"
         },
         {
           "name": "Dr. Lavesh Agarwal",
           "role": "Consultant",
           "qualification": "Orthopaedics",
           "department": "Department of Orthopaedics",
-          "image": "/images/doctors/lavesh-agarwal.jpg"
+          "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490277/index-hospital/images/doctors/xmwow16ayt4pttz0g9ji.jpg"
         },
         {
           "name": "Dr. Raunak Dagaliya",
           "role": "Consultant",
           "qualification": "Orthopaedics",
           "department": "Department of Orthopaedics",
-          "image": "/images/doctors/raunak-dagaliya.jpg"
+          "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490269/index-hospital/images/doctors/phatznvm7m9f8r2yfs3o.jpg"
         },
         {
           "name": "Dr. Zainul Khan",
           "role": "Consultant",
           "qualification": "Orthopaedics",
           "department": "Department of Orthopaedics",
-          "image": "/images/doctors/zainul-khan.jpg"
+          "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490349/index-hospital/images/doctors/dsxk2zacpj8e1aazslqp.jpg"
         }
       ],
       "museumItems": [],
@@ -261,7 +261,7 @@
       "category": "Clinical & Surgical",
       "kicker": "Department",
       "badge": "Ophthalmology • Advanced Eye Care",
-      "image": "/images/departments/ophthalmology-department.jpg",
+      "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490207/index-hospital/images/departments/o4ulwqlxjsd83fmpott7.jpg",
       "imageAlt": "Ophthalmology Department at Index Super Speciality Hospital",
       "shortDesc": "Elevating eye care with precision and compassion, our Department of Ophthalmology at Index Super Speciality Hospital is dedicated to ensuring optimal vision health for every patient.",
       "intro": "Welcome to the Department of Ophthalmology at Index Super Speciality Hospital, a beacon of excellence in eye care. Our dedicated team of highly skilled ophthalmologists and support staff is committed to delivering cutting-edge treatments and compassionate care for a spectrum of eye conditions.",
@@ -284,42 +284,42 @@
           "role": "Consultant",
           "qualification": "MS (Ophthalmology)",
           "department": "Department of Ophthalmology",
-          "image": "/images/doctors/ekta-rarikar.jpg"
+          "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490258/index-hospital/images/doctors/mcasdrxqai1odiacuswt.jpg"
         },
         {
           "name": "Dr. Sonalee Mittal",
           "role": "Senior Consultant",
           "qualification": "MS (Ophthalmology)",
           "department": "Department of Ophthalmology",
-          "image": "/images/doctors/sonalee-mittal.jpg"
+          "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490328/index-hospital/images/doctors/ry6wxf9eswi0t3szhfyu.jpg"
         },
         {
           "name": "Dr. Supriya Mushriff",
           "role": "Consultant",
           "qualification": "MS (Ophthalmology)",
           "department": "Department of Ophthalmology",
-          "image": "/images/doctors/su-priya-mushriff.jpg"
+          "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490306/index-hospital/images/doctors/r4rdpf3aztkoely5abyh.jpg"
         },
         {
           "name": "Dr. Sudhir Mahashabde",
           "role": "Senior Consultant",
           "qualification": "MS (Ophthalmology)",
           "department": "Department of Ophthalmology",
-          "image": "/images/doctors/sudhir-mahashabde.jpg"
+          "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490285/index-hospital/images/doctors/fhxyy1c4eicp3k8h7pxo.jpg"
         },
         {
           "name": "Dr. Swati Saxena",
           "role": "Consultant",
           "qualification": "MS (Ophthalmology)",
           "department": "Department of Ophthalmology",
-          "image": "/images/doctors/swati-saxena.jpg"
+          "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490341/index-hospital/images/doctors/tkx4pola7ml6qb4j4igt.jpg"
         },
         {
           "name": "Dr. U. S. Tiwari",
           "role": "Senior Consultant",
           "qualification": "MS (Ophthalmology)",
           "department": "Department of Ophthalmology",
-          "image": "/images/doctors/u.s.tiwari.jpg"
+          "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490347/index-hospital/images/doctors/kzqjsb9kajo41t9w0t4l.jpg"
         }
       ],
       "museumItems": [],
@@ -334,7 +334,7 @@
       "category": "Clinical & Surgical",
       "kicker": "Department",
       "badge": "Pediatrics • Child Care",
-      "image": "/images/departments/pediatrics-department.jpg",
+      "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490216/index-hospital/images/departments/hmjlyv54ydswdh4xmzhp.jpg",
       "imageAlt": "Pediatrics Department at Index Super Speciality Hospital",
       "shortDesc": "At Index Super Speciality Hospital's Department of Pediatrics, you can explore a realm of empathetic and tailored healthcare services for your young ones, where the well-being of children intertwines with genuine compassion.",
       "intro": "Welcome to the Department of Pediatrics at Index Super Speciality Hospital, where we are dedicated to providing comprehensive and compassionate healthcare for children. Our pediatric experts are committed to ensuring the well-being of your little ones from infancy through adolescence.",
@@ -364,7 +364,7 @@
       "category": "Super Speciality",
       "kicker": "Department",
       "badge": "Neurology • Brain & Nerves",
-      "image": "/images/departments/neurology-department.jpg",
+      "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490177/index-hospital/images/departments/t4o9gee5gkmdomfggqns.jpg",
       "imageAlt": "Neurology Department at Index Super Speciality Hospital",
       "shortDesc": "The Department of Neurology at Index Super Speciality Hospital is dedicated to enhancing neurological well-being by utilizing advanced knowledge and empathetic treatment approaches.",
       "intro": "Welcome to the Department of Neurology at Index Super Speciality Hospital, where we are dedicated to providing exceptional neurological care with a patient-centric approach. Our team of highly skilled neurologists, supported by state-of-the-art technology, delivers comprehensive services for the diagnosis and treatment of a wide range of neurological disorders.",
@@ -393,7 +393,7 @@
       "category": "Pre-Clinical & Academic",
       "kicker": "Department",
       "badge": "Physiology • Human Science",
-      "image": "/images/departments/physiology-department.jpg",
+      "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490209/index-hospital/images/departments/dojble4i9bucuyhgtlcb.jpg",
       "imageAlt": "Physiology Department at Index Super Speciality Hospital",
       "shortDesc": "Discover the complexities of the human body and its functionalities at the Department of Physiology in Index Super Speciality Hospital, where advanced research intersects with empathetic patient care.",
       "intro": "The Department of Physiology at Index Super Speciality Hospital is at the forefront of promoting health and wellness through a deep understanding of the human body's intricate functions. Committed to excellence, our department integrates cutting-edge research, academic rigor, and patient-centric care to create a holistic approach to healthcare.",
@@ -422,7 +422,7 @@
       "category": "Diagnostics & Lab",
       "kicker": "Department",
       "badge": "Biochemistry • Diagnostics",
-      "image": "/images/departments/biochemistry-department.jpg",
+      "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490130/index-hospital/images/departments/jamutrxnolq1ncvrnfpr.jpg",
       "imageAlt": "Biochemistry Department at Index Super Speciality Hospital",
       "shortDesc": "Discover the intricate biochemical mechanisms that are essential for the provision of patient care and the accurate diagnosis of medical conditions within the Department of Biochemistry at Index Super Speciality Hospital.",
       "intro": "The Department of Biochemistry at Index Super Speciality Hospital is a cornerstone of our commitment to delivering comprehensive and patient-centric healthcare. Our distinguished team of biochemists plays a pivotal role in diagnosing, monitoring, and guiding treatment strategies for various medical conditions.",
@@ -452,7 +452,7 @@
       "category": "Diagnostics & Lab",
       "kicker": "Department",
       "badge": "Microbiology • Diagnostics",
-      "image": "/images/departments/microbiology-department.jpg",
+      "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490177/index-hospital/images/departments/b5qdiutuqkgsdkzhf95w.jpg",
       "imageAlt": "Microbiology Department at Index Super Speciality Hospital",
       "shortDesc": "Discover cutting-edge diagnostics and research at Index Super Speciality Hospital's Microbiology Department. We strive to revolutionize healthcare through advanced microbiological expertise and techniques.",
       "intro": "Welcome to the Department of Microbiology at Index Super Speciality Hospital, a hub of excellence dedicated to advancing healthcare through cutting-edge research and diagnostics. Our department is committed to fostering innovation and providing comprehensive microbiological services to ensure the highest standards of patient care.",
@@ -482,7 +482,7 @@
       "category": "Super Speciality",
       "kicker": "Department",
       "badge": "Urology • Super Specialty",
-      "image": "/images/departments/urology-department.jpg",
+      "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490220/index-hospital/images/departments/mlq1g6b0ggr7xgjayjah.jpg",
       "imageAlt": "Urology Department at Index Super Speciality Hospital",
       "shortDesc": "Index Super Speciality Hospital's Department of Urology provides exceptional care for urological conditions, offering tailored solutions and advanced treatments.",
       "intro": "Urology is a super specialty branch of surgery that focuses on diagnosing, treating, and managing disorders of the male and female urinary tracts and the male genital system.",
@@ -510,7 +510,7 @@
       "category": "Clinical & Surgical",
       "kicker": "Department",
       "badge": "Dermatology • Skin Care",
-      "image": "/images/departments/dermatology-department.jpg",
+      "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490142/index-hospital/images/departments/u6u8a1pjtinraue8i0qc.jpg",
       "imageAlt": "Dermatology Department at Index Super Speciality Hospital",
       "shortDesc": "Explore the realm of skin health and beauty at the Dermatology Department of Index Super Speciality Hospital, where a fusion of expertise and individualized care awaits.",
       "intro": "Welcome to the Department of Dermatology at Index Super Speciality Hospital, where we prioritize skin health and beauty with a holistic approach. Our dedicated team of dermatologists is committed to providing comprehensive and advanced dermatological care to our patients.",
@@ -540,7 +540,7 @@
       "category": "Clinical & Surgical",
       "kicker": "Department",
       "badge": "Women's Health • Care",
-      "image": "/images/departments/obstetrics-gynecology-department.jpg",
+      "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490174/index-hospital/images/departments/lzmdwkkcio79cwahlfqz.jpg",
       "imageAlt": "Obstetrics and Gynecology Department at Index Super Speciality Hospital",
       "shortDesc": "At Index Super Speciality Hospital, our Obstetrics and Gynecology Department offers a compassionate approach to healthcare, providing comprehensive services that cater to the unique needs of women.",
       "intro": "Welcome to the Department of Obstetrics and Gynecology at Index Super Speciality Hospital, where compassionate care meets cutting-edge medical expertise. Our department is dedicated to providing comprehensive healthcare services for women at every stage of life.",
@@ -570,7 +570,7 @@
       "category": "Super Speciality",
       "kicker": "Department",
       "badge": "IVF • Fertility Care",
-      "image": "/images/departments/ivf-department.jpg",
+      "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490170/index-hospital/images/departments/ifn4jxkugczdiw2mlalj.jpg",
       "imageAlt": "IVF Department at Index Super Speciality Hospital",
       "shortDesc": "Welcome to the Department of In Vitro Fertilization (IVF) at Index Super Speciality Hospital, where we bring hope and create families with cutting-edge reproductive technologies.",
       "intro": "Welcome to the Department of In Vitro Fertilization (IVF) at Index Super Speciality Hospital, where we bring hope and create families. Our state-of-the-art IVF department is dedicated to providing comprehensive fertility solutions with cutting-edge medical technologies and a compassionate approach.",
@@ -599,7 +599,7 @@
       "category": "Diagnostics & Lab",
       "kicker": "Department",
       "badge": "Radiodiagnosis • Imaging",
-      "image": "/images/departments/radiodiagnosis-department.jpg",
+      "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490221/index-hospital/images/departments/jpefoeutgnbjaosh1agu.jpg",
       "imageAlt": "Radiodiagnosis Department at Index Super Speciality Hospital",
       "shortDesc": "The Department of Radio-diagnosis at Index Super Speciality Hospital offers a remarkable blend of advanced technology and compassionate care, ensuring unparalleled precision and excellence in diagnostics.",
       "intro": "Welcome to the Department of Radiodiagnosis at Index Super Speciality Hospital, a pioneering center for advanced medical imaging and diagnostic services. Our commitment to precision and patient care is at the forefront of medical excellence.",
@@ -628,7 +628,7 @@
       "category": "Diagnostics & Lab",
       "kicker": "Department",
       "badge": "Pathology • Diagnostics",
-      "image": "/images/departments/pathology-department.jpg",
+      "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490203/index-hospital/images/departments/qjhmrsazg3h9c1tk7osw.jpg",
       "imageAlt": "Pathology Department at Index Super Speciality Hospital",
       "shortDesc": "Advanced pathology services at Index Super Speciality Hospital are revolutionizing the field of diagnostics and healthcare by empowering accurate and targeted diagnoses.",
       "intro": "The Department of Pathology at Index Super Speciality Hospital stands as a cornerstone in the pursuit of diagnostic excellence and patient care. Comprising a team of seasoned pathologists, researchers, and skilled technicians, our department is dedicated to unraveling the complexities of diseases through precise and reliable diagnostics.",
@@ -672,7 +672,7 @@
       "category": "Pre-Clinical & Academic",
       "kicker": "Department",
       "badge": "Anatomy • Medical Education",
-      "image": "/images/departments/anatomy-department.jpg",
+      "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490151/index-hospital/images/departments/aye1lcjxlmwgcoixmipw.jpg",
       "imageAlt": "Anatomy Department at Index Super Speciality Hospital",
       "shortDesc": "Discover the complex underpinnings of life at the Department of Anatomy in Index Super Speciality Hospital, where a comprehensive comprehension of the human body serves as the cornerstone for achieving healthcare excellence.",
       "intro": "Welcome to the Department of Anatomy at Index Super Speciality Hospital, a cornerstone in our commitment to medical excellence and patient-centric care. Our anatomy department plays a pivotal role in nurturing the foundation of medical education, providing students with a profound understanding of the human body's structure and function.",
@@ -701,7 +701,7 @@
       "category": "Pre-Clinical & Academic",
       "kicker": "Department",
       "badge": "Forensic Medicine • Medicolegal",
-      "image": "/images/departments/forensic-medicine-department.jpg",
+      "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490141/index-hospital/images/departments/wufa8oedhjx1fizrhmir.jpg",
       "imageAlt": "Forensic Medicine Department at Index Super Speciality Hospital",
       "shortDesc": "Discover the forefront of forensic medicine at Index Super Speciality Hospital, where our specialists utilize state-of-the-art methodologies for meticulous examination and evaluation.",
       "intro": "Welcome to the Department of Forensic Medicine at Index Super Speciality Hospital, where we blend medical expertise with investigative acumen to contribute to the pursuit of justice and healthcare. Our department plays a pivotal role in unraveling medical mysteries, offering specialized services in medicolegal investigations and forensic pathology.",
@@ -731,7 +731,7 @@
       "category": "Pre-Clinical & Academic",
       "kicker": "Department",
       "badge": "Pharmacology • Research",
-      "image": "/images/departments/pharmacology-department.jpg",
+      "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490203/index-hospital/images/departments/yuvmcgouhpg77d3lxr74.jpg",
       "imageAlt": "Pharmacology Department at Index Super Speciality Hospital",
       "shortDesc": "Discover revolutionary progress in the field of medicine at the Department of Pharmacology in Index Super Speciality Hospital, where the convergence of research and patient care leads to pioneering healthcare solutions.",
       "intro": "Welcome to the Department of Pharmacology at Index Super Speciality Hospital, where excellence in pharmaceutical sciences converges with a commitment to patient care and safety. Our department plays a pivotal role in ensuring the judicious use of medications, optimizing therapeutic outcomes, and minimizing potential risks.",

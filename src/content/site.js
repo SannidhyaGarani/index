@@ -18,9 +18,9 @@ export const SITE = {
   opdHours: "24×7 Emergency | OPD: Mon–Sat 9:00 AM – 5:00 PM",
   mapsUrl: "https://maps.google.com/?q=Index+Hospital+Near+Khudel+Nemawar+Road+NH-59A+Indore+MP+452016",
   logos: {
-    emblem: "/logos/image_3.png",
-    officialWordmark: "/official/logos/index-logo.png",
-    university: "/official/logos/malwanchal-logo.png",
+    emblem: "https://res.cloudinary.com/xnpswwjl/image/upload/v1797489903/index-hospital/logos/kphsi7tuvtoxnwcqqjyg.png",
+    officialWordmark: "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490585/index-hospital/official/logos/txltckkvtt5zz7eby1cs.png",
+    university: "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490588/index-hospital/official/logos/arp7jz4drajhxlphtbmk.png",
   },
   socials: [
     { id: "facebook", label: "Facebook", href: "https://www.facebook.com/people/Index-Super-Speciality-Hospital-Indore/100090989580022/" },

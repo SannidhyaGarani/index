@@ -41,7 +41,7 @@
       "kicker": "Government Scheme",
       "title": "Janani Suraksha Yojana",
       "subtitle": "Ensuring safe motherhood and institutional maternity care.",
-      "image": "/images/schemes/jsy.png",
+      "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490383/index-hospital/images/schemes/bvgcmolpgcjbatxgpxpb.png",
       "imageAlt": "Janani Suraksha Yojana at Index Super Speciality Hospital",
       "pageTitle": "Janani Suraksha Yojana (JSY) | Index Super Speciality Hospital",
       "metaDescription": "Safe motherhood, prenatal, institutional delivery, and postnatal care under Janani Suraksha Yojana at Index Super Speciality Hospital, Indore.",
@@ -57,7 +57,7 @@
         "Dedicated obstetrics, neonatology & NICU team support"
       ],
       "documents": [
-        { "label": "NABH Entry Level Certificate (PDF)", "url": "/docs/NABH-ENTRY-LEVEL.pdf" }
+        { "label": "NABH Entry Level Certificate (PDF)", "url": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490040/index-hospital/docs/abrnjgilnwjkmyfhwuic.pdf" }
       ]
     },
     {
@@ -66,7 +66,7 @@
       "kicker": "Government Scheme",
       "title": "District Blindness Control Society",
       "subtitle": "Preventing avoidable blindness and delivering accessible eye care.",
-      "image": "/images/schemes/dbcs.png",
+      "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490377/index-hospital/images/schemes/ayhn9jywwjes4ap0m8jt.png",
       "imageAlt": "District Blindness Control Society at Index Hospital",
       "pageTitle": "District Blindness Control Society (DBCS) | Index Super Speciality Hospital",
       "metaDescription": "Comprehensive eye screenings, preventive care, and blindness treatment under District Blindness Control Society at Index Hospital, Indore.",
@@ -82,7 +82,7 @@
         "Backed by NABH, ISO 45001, and Trauma Life Support credentials"
       ],
       "documents": [
-        { "label": "NABH Entry Level Certificate (PDF)", "url": "/docs/NABH-ENTRY-LEVEL.pdf" }
+        { "label": "NABH Entry Level Certificate (PDF)", "url": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490040/index-hospital/docs/abrnjgilnwjkmyfhwuic.pdf" }
       ]
     },
     {
@@ -91,7 +91,7 @@
       "kicker": "Government Scheme",
       "title": "Ex-Servicemen Contributory Health Scheme (ECHS)",
       "subtitle": "Where honor meets healing — recognized ECHS empanelled healthcare for armed forces veterans.",
-      "image": "/images/schemes/echs.jpg",
+      "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490390/index-hospital/images/schemes/lm37zoyrmfrvkzzl0r30.jpg",
       "imageAlt": "ECHS Healthcare at Index Super Speciality Hospital",
       "pageTitle": "ECHS Empanelled Hospital | Index Super Speciality Hospital, Indore",
       "metaDescription": "Index Super Speciality Hospital is an ECHS empanelled hospital extending comprehensive medical specialties and care to armed forces ex-servicemen and their families.",
@@ -113,7 +113,7 @@
       "kicker": "Government Scheme",
       "title": "Employees' State Insurance Corporation (ESIC)",
       "subtitle": "Accessible, comprehensive medical care for insured workers and their families.",
-      "image": "/images/schemes/esic.jpg",
+      "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490374/index-hospital/images/schemes/zbpvjbqu5ahnnysm0gdl.jpg",
       "imageAlt": "ESIC Healthcare Services at Index Super Speciality Hospital",
       "pageTitle": "ESIC Empanelled Care | Index Super Speciality Hospital, Indore",
       "metaDescription": "Index Super Speciality Hospital provides preventive check-ups, treatments, and surgeries for ESIC beneficiaries and their dependents.",
@@ -134,7 +134,7 @@
       "kicker": "Hospital Scheme",
       "title": "Kidney Transplantation",
       "subtitle": "Advanced renal transplantation restoring life and long-term kidney health.",
-      "image": "/images/schemes/govt-checkup.jpg",
+      "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490378/index-hospital/images/schemes/tzpzktyggygksaavlumy.jpg",
       "imageAlt": "Kidney Transplantation Program at Index Hospital",
       "pageTitle": "Kidney Transplantation | Index Super Speciality Hospital, Indore",
       "metaDescription": "Advanced Kidney (गुर्दा) Transplantation services performed by seasoned specialists under government healthcare schemes at Index Hospital, Indore.",
@@ -155,7 +155,7 @@
       "kicker": "Hospital Scheme",
       "title": "Cornea Transplantation",
       "subtitle": "Restoring vision through precision corneal transplant surgery.",
-      "image": "/images/schemes/cornea.jpg",
+      "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490368/index-hospital/images/schemes/qo5p6ubkhpxc66nvcb7t.jpg",
       "imageAlt": "Cornea Transplantation at Index Super Speciality Hospital",
       "pageTitle": "Cornea Transplantation | Index Super Speciality Hospital, Indore",
       "metaDescription": "Modern Cornea Transplantation (नेत्र प्रत्यारोपण) services under government healthcare initiatives at Index Super Speciality Hospital, Indore.",
@@ -176,7 +176,7 @@
       "kicker": "Hospital Scheme",
       "title": "Cochlear Implants",
       "subtitle": "Empowering individuals with severe hearing impairment through advanced auditory restoration.",
-      "image": "/images/schemes/cochlear.jpg",
+      "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490368/index-hospital/images/schemes/okvblcsba0owawyezulr.jpg",
       "imageAlt": "Cochlear Implant Examination at Index Hospital",
       "pageTitle": "Cochlear Implants | Index Super Speciality Hospital, Indore",
       "metaDescription": "State-of-the-art Cochlear Implant procedures and auditory rehabilitation under Indian Government schemes at Index Hospital, Indore.",
@@ -197,7 +197,7 @@
       "kicker": "Hospital Scheme",
       "title": "Drug-Resistant Tuberculosis",
       "subtitle": "Detection, referral, and specialized treatment for Drug-Resistant Tuberculosis (D.R.T.B).",
-      "image": "/images/schemes/dr-tb.jpg",
+      "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490369/index-hospital/images/schemes/hmookyk6krgpvs4nbm4t.jpg",
       "imageAlt": "Drug-Resistant Tuberculosis Care at Index Hospital",
       "pageTitle": "Drug-Resistant Tuberculosis (DRTB) | Index Super Speciality Hospital",
       "metaDescription": "Specialized detection, referral, and treatment facilities for Drug-Resistant Tuberculosis (DRTB) at Index Super Speciality Hospital, Indore.",
@@ -218,7 +218,7 @@
       "kicker": "Hospital Scheme",
       "title": "De-Addiction Center",
       "subtitle": "Detoxification, counseling, and rehabilitation toward an addiction-free life.",
-      "image": "/images/schemes/deaddiction.jpg",
+      "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490368/index-hospital/images/schemes/n3dafpbwzne1oqdkf94v.jpg",
       "imageAlt": "De-Addiction Counseling and Rehabilitation",
       "pageTitle": "De-Addiction Center | Index Super Speciality Hospital, Indore",
       "metaDescription": "Detoxification, counseling, and rehabilitation programs at the De-Addiction Center of Index Super Speciality Hospital, Indore.",
@@ -239,7 +239,7 @@
       "kicker": "Hospital Scheme",
       "title": "Sanjeevani Yojna",
       "subtitle": "Affordable, inclusive medical care supported by the Sanjeevani Policy.",
-      "image": "/images/schemes/sanjeevani.jpg",
+      "image": "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490391/index-hospital/images/schemes/nvtwh1thqnmy3rycgjvx.jpg",
       "imageAlt": "Sanjeevani Yojna Patient Care at Index Hospital",
       "pageTitle": "Sanjeevani Yojna | Index Super Speciality Hospital, Indore",
       "metaDescription": "Affordable healthcare and specialized treatments under the Sanjeevani Policy at Index Super Speciality Hospital, Indore.",

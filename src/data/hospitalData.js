@@ -21,10 +21,10 @@ export const HOSPITAL_INFO = {
     youtube: "https://youtube.com/@IndexHospital",
   },
   logos: {
-    emblem: "/logos/image_3.png",
-    officialWordmark: "/official/logos/index-logo.png",
-    university: "/official/logos/malwanchal-logo.png",
-    nabhBanner: "/official/logos/nabh-banner.png",
+    emblem: "https://res.cloudinary.com/xnpswwjl/image/upload/v1797489903/index-hospital/logos/kphsi7tuvtoxnwcqqjyg.png",
+    officialWordmark: "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490585/index-hospital/official/logos/txltckkvtt5zz7eby1cs.png",
+    university: "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490588/index-hospital/official/logos/arp7jz4drajhxlphtbmk.png",
+    nabhBanner: "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490593/index-hospital/official/logos/xooi10eq81wgi3ueqtjd.png",
   },
 };
 
@@ -101,7 +101,7 @@ export const NAV_ITEMS = [
 
 export const HERO_MEDIA = {
   videoUrl: "https://res.cloudinary.com/xnpswwjl/video/upload/v1797485942/854763747.mp4",
-  fallbackImage: "/official/hero/campus-building.jpg",
+  fallbackImage: "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490585/index-hospital/official/hero/smthnurev2dnpw8buzkp.jpg",
   kicker: "Welcome to Index Super Speciality Hospital",
   headline: "Your Path to",
   italicAccent: "Exceptional Healthcare.",
@@ -114,7 +114,7 @@ export const HERO_MEDIA = {
 export const HERO_SLIDES = [
   {
     id: 1,
-    image: "/official/hero/campus-building.jpg",
+    image: "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490585/index-hospital/official/hero/smthnurev2dnpw8buzkp.jpg",
     kicker: "Welcome to Index Super Speciality Hospital",
     headline: "Your Path to",
     italicAccent: "Exceptional Healthcare.",
@@ -125,7 +125,7 @@ export const HERO_SLIDES = [
   },
   {
     id: 2,
-    image: "/official/hero/doctor-patient.jpg",
+    image: "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490579/index-hospital/official/hero/bsdt9yy0vdkqd1qq31sd.jpg",
     kicker: "Your Wellness, Our Priority",
     headline: "Compassionate Care with",
     italicAccent: "Trusted Excellence.",
@@ -136,7 +136,7 @@ export const HERO_SLIDES = [
   },
   {
     id: 3,
-    image: "/official/hero/hero-team.jpg",
+    image: "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490589/index-hospital/official/hero/ndir2ducl3oqelbwwuc5.jpg",
     kicker: "Trusted by Thousands, Chosen for Excellence",
     headline: "Discover the Pinnacle of",
     italicAccent: "Modern Clinical Care.",
@@ -153,7 +153,7 @@ export const DEPARTMENTS = [
     name: "Department of Cardiology",
     category: "Super Speciality",
     leadTag: "Cath Lab Ready",
-    image: "/official/departments/cardiology.jpg",
+    image: "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490527/index-hospital/official/departments/gsja1szgkz2mkgkiquv6.jpg",
     procedures: ["Coronary Angiography", "Interventional Cardiology", "24×7 Cardiac Care"],
     description:
       "Where compassionate care and cutting-edge cardiac expertise meet—equipped with a modern Cath Lab and intensive coronary care.",
@@ -163,7 +163,7 @@ export const DEPARTMENTS = [
     name: "Department of Neurology",
     category: "Super Speciality",
     leadTag: "Brain & Spine",
-    image: "/official/departments/neurology.jpg",
+    image: "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490539/index-hospital/official/departments/qobu1kg8xcb7nkpxfwy4.jpg",
     procedures: ["Stroke Management", "Neuro Diagnostics", "Skull & Spine Care"],
     description:
       "Comprehensive neurological evaluation and complex neurosurgical interventions backed by dedicated ICU monitoring.",
@@ -173,7 +173,7 @@ export const DEPARTMENTS = [
     name: "Department of Orthopaedics",
     category: "Surgical",
     leadTag: "Joint & Trauma",
-    image: "/official/departments/orthopedics.jpg",
+    image: "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490546/index-hospital/official/departments/ncii0rmbxia1fedyieee.jpg",
     procedures: ["Robotic Joint Replacement", "Trauma Reconstruction", "Physiotherapy"],
     description:
       "Skilled orthopaedic surgeons and rehabilitation specialists restoring pain-free mobility from trauma and arthritis.",
@@ -183,7 +183,7 @@ export const DEPARTMENTS = [
     name: "General Medicine",
     category: "Broad Speciality",
     leadTag: "Primary & Chronic",
-    image: "/official/departments/general-medicine.jpg",
+    image: "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490538/index-hospital/official/departments/wf88hml4nemsdphgnewx.jpg",
     procedures: ["Internal Medicine", "Diabetes & Hypertension", "Infectious Care"],
     description:
       "Where clinical insight and holistic diagnosis intersect for comprehensive adult and multi-system medical care.",
@@ -193,7 +193,7 @@ export const DEPARTMENTS = [
     name: "Department of Urology",
     category: "Super Speciality",
     leadTag: "Renal & Transplant",
-    image: "/official/departments/urology.jpg",
+    image: "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490549/index-hospital/official/departments/shji9lrs6do51zudbhyb.jpg",
     procedures: ["Kidney Transplantation", "Endourology & Stone Care", "Dialysis Unit"],
     description:
       "Specialized urological surgery, laser stone management, and an approved Kidney Transplantation program.",
@@ -203,7 +203,7 @@ export const DEPARTMENTS = [
     name: "Department of Pediatrics",
     category: "Women & Child",
     leadTag: "NICU & Child Care",
-    image: "/official/departments/pediatrics.jpg",
+    image: "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490549/index-hospital/official/departments/cgnskfvan355ptis6ulq.jpg",
     procedures: ["Pediatric Intensive Care", "Child Health & Immunization", "Neonatology"],
     description:
       "Dedicated pediatricians delivering gentle, evidence-based inpatient, neonatal, and outpatient care for children.",
@@ -213,7 +213,7 @@ export const DEPARTMENTS = [
     name: "Obstetrics, Gynecology & IVF",
     category: "Women & Child",
     leadTag: "JSY & Fertility",
-    image: "/official/departments/obgyn.jpg",
+    image: "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490538/index-hospital/official/departments/buw3o3ihpgkgeyxzvwon.jpg",
     procedures: ["High-Risk Pregnancy", "IVF & Fertility Services", "Laparoscopic Gynecology"],
     description:
       "Comprehensive women's health, Janani Suraksha Yojana maternity care, and advanced IVF fertility support.",
@@ -223,7 +223,7 @@ export const DEPARTMENTS = [
     name: "Radio Diagnosis & Imaging",
     category: "Diagnostics",
     leadTag: "MRI & CT Scan",
-    image: "/official/departments/radiology.jpg",
+    image: "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490549/index-hospital/official/departments/kqwxhsoyhwyr15ru9mvu.jpg",
     procedures: ["MRI Imaging", "Siemens CT Scan", "Digital Ultrasound & X-Ray"],
     description:
       "High-resolution diagnostic imaging operating round the clock for rapid, accurate clinical decision-making.",
@@ -233,7 +233,7 @@ export const DEPARTMENTS = [
     name: "Department of ENT",
     category: "Broad Speciality",
     leadTag: "Cochlear Implants",
-    image: "/official/departments/ent.jpg",
+    image: "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490526/index-hospital/official/departments/jhifhgnhgcffqramrrrm.jpg",
     procedures: ["Cochlear Implants", "Micro-Ear Surgery", "Head & Neck Care"],
     description:
       "Highly skilled Ear, Nose, and Throat specialists providing microsurgical and cochlear implant rehabilitation.",
@@ -243,7 +243,7 @@ export const DEPARTMENTS = [
     name: "Department of Ophthalmology",
     category: "Broad Speciality",
     leadTag: "Cornea Transplant",
-    image: "/official/departments/ophthalmology.jpg",
+    image: "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490538/index-hospital/official/departments/sp8zox2ev6zk0o6exgds.jpg",
     procedures: ["Cornea Transplantation", "Cataract Micro-Surgery", "Blindness Control"],
     description:
       "Advanced eye care under District Blindness Control Society with specialized corneal transplantation facilities.",
@@ -253,7 +253,7 @@ export const DEPARTMENTS = [
     name: "Department of Dermatology",
     category: "Broad Speciality",
     leadTag: "Skin & VD",
-    image: "/official/departments/dermatology.jpg",
+    image: "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490525/index-hospital/official/departments/kxsnemnfucqm3ss8uhyl.jpg",
     procedures: ["Clinical Dermatology", "Skin & VD Care", "Allergy Diagnostics"],
     description:
       "Evidence-based diagnosis and treatment for acute and chronic dermatological conditions.",
@@ -263,7 +263,7 @@ export const DEPARTMENTS = [
     name: "IVF & Fertility Center",
     category: "Women & Child",
     leadTag: "Assisted Fertility",
-    image: "/official/departments/ivf.jpg",
+    image: "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490546/index-hospital/official/departments/kuiot0yps4tfg4jlwe4m.jpg",
     procedures: ["IVF Counseling", "Fertility Diagnostics", "Embryology Support"],
     description:
       "Dedicated assisted-reproduction care combining modern embryology protocols with empathetic family counseling.",
@@ -275,49 +275,49 @@ export const DOCTORS = [
     name: "Dr. Sudhir Mourya",
     qualification: "MD (Medicine)",
     department: "General Medicine",
-    image: "/official/doctors/sudhir-mourya.jpg",
+    image: "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490551/index-hospital/official/doctors/qaeiswcfogiuxirydpbi.jpg",
   },
   {
     name: "Dr. Amit Katlana",
     qualification: "M.S. General Surgery",
     department: "General & Laparoscopic Surgery",
-    image: "/official/doctors/amit-katlana.jpg",
+    image: "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490547/index-hospital/official/doctors/cg8tnmhiesn6t0dp77bx.jpg",
   },
   {
     name: "Dr. Nilesh Guru",
     qualification: "MBBS, MS (Urology)",
     department: "Department of Urology",
-    image: "/official/doctors/nilesh-guru.jpg",
+    image: "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490549/index-hospital/official/doctors/gidyuxmdinafzfcujgml.jpg",
   },
   {
     name: "Dr. Swati Prashant",
     qualification: "MD (Pediatrics)",
     department: "Department of Pediatrics",
-    image: "/official/doctors/swati-prashant.jpg",
+    image: "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490565/index-hospital/official/doctors/c7ihyi9xolwmyk7t6kve.jpg",
   },
   {
     name: "Dr. Pooja Deodhar",
     qualification: "MBBS, DGO, DNB",
     department: "Obstetrics & Gynecology",
-    image: "/official/doctors/pooja-deodhar.jpg",
+    image: "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490550/index-hospital/official/doctors/anos8vkv8see7poqtzsa.jpg",
   },
   {
     name: "Dr. Sonali Mittal",
     qualification: "MBBS, MS (Ophthalmology)",
     department: "Department of Ophthalmology",
-    image: "/official/doctors/sonali-mittal.jpg",
+    image: "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490551/index-hospital/official/doctors/fylewcm26zugkrqayfog.jpg",
   },
   {
     name: "Dr. Parikshit Sharma",
     qualification: "MD (Skin & VD)",
     department: "Department of Dermatology",
-    image: "/official/doctors/parikshit-sharma.jpg",
+    image: "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490550/index-hospital/official/doctors/bkxsxbkhueskdmsel1l6.jpg",
   },
   {
     name: "Dr. Sheetal Singh",
     qualification: "MD Radiodiagnosis",
     department: "Radio Diagnosis & Imaging",
-    image: "/official/doctors/sheetal-singh.png",
+    image: "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490565/index-hospital/official/doctors/t6z4tm3qozedovqjrfz0.png",
   },
 ];
 
@@ -336,7 +336,7 @@ export const PILLARS = [
     ],
     metric: "15+",
     metricLabel: "Clinical Departments",
-    image: "/official/departments/cardiology.jpg",
+    image: "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490527/index-hospital/official/departments/gsja1szgkz2mkgkiquv6.jpg",
   },
   {
     id: "technology",
@@ -352,7 +352,7 @@ export const PILLARS = [
     ],
     metric: "24×7",
     metricLabel: "Trauma & Cath Lab",
-    image: "/official/hero/hero-diagnostics.jpg",
+    image: "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490579/index-hospital/official/hero/blmdgndoiq5dm9hsy4ta.jpg",
   },
   {
     id: "schemes",
@@ -368,7 +368,7 @@ export const PILLARS = [
     ],
     metric: "ECHS",
     metricLabel: "Veterans Empanelled",
-    image: "/official/hero/doctor-patient.jpg",
+    image: "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490579/index-hospital/official/hero/bsdt9yy0vdkqd1qq31sd.jpg",
   },
   {
     id: "team",
@@ -384,7 +384,7 @@ export const PILLARS = [
     ],
     metric: "100+",
     metricLabel: "Senior Doctors",
-    image: "/official/gallery/icu.jpg",
+    image: "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490572/index-hospital/official/gallery/gpqyumzcwncp52yp3944.jpg",
   },
 ];
 
@@ -394,28 +394,28 @@ export const ACCREDITATIONS = [
     code: "NABH",
     title: "NABH Accredited",
     subtitle: "National Accreditation Board for Hospitals & Healthcare Providers",
-    logo: "/official/logos/nabh.webp",
+    logo: "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490591/index-hospital/official/logos/ijhoy3dipro41eueeeo6.webp",
   },
   {
     id: "nabl",
     code: "NABL",
     title: "NABL Certified",
     subtitle: "National Accreditation Board for Testing & Calibration Laboratories",
-    logo: "/official/logos/nabl.png",
+    logo: "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490593/index-hospital/official/logos/qccufiqz07dewojuniej.png",
   },
   {
     id: "echs",
     code: "ECHS",
     title: "ECHS Approved",
     subtitle: "Ex-Servicemen Contributory Health Scheme for Armed Forces",
-    logo: "/official/logos/echs.png",
+    logo: "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490596/index-hospital/official/logos/yytn9tqpxpbdwj9y81hd.png",
   },
   {
     id: "iso",
     code: "ISO",
     title: "ISO – IIDS / IMCHRC",
     subtitle: "Certified Quality Management & Clinical Safety Standards",
-    logo: "/official/logos/iso.jpg",
+    logo: "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490584/index-hospital/official/logos/eiof2mgit2sargpyy8w6.jpg",
   },
 ];
 
@@ -425,56 +425,56 @@ export const CAMPUS_GALLERY = [
     title: "Index Super Speciality Campus",
     category: "Campus",
     caption: "Index Hospital, Near Khudel, Nemawar Road, NH-59A, Indore.",
-    image: "/official/hero/campus-building.jpg",
+    image: "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490585/index-hospital/official/hero/smthnurev2dnpw8buzkp.jpg",
   },
   {
     id: 2,
     title: "Intensive Care Unit (ICU)",
     category: "Critical Care",
     caption: "15+ critical-care units equipped for 24×7 trauma & life support.",
-    image: "/official/gallery/icu.jpg",
+    image: "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490572/index-hospital/official/gallery/gpqyumzcwncp52yp3944.jpg",
   },
   {
     id: 3,
     title: "Interventional Cath Lab",
     category: "Cardiology",
     caption: "Dedicated cardiac catheterization lab for emergency heart care.",
-    image: "/official/departments/cardiology.jpg",
+    image: "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490527/index-hospital/official/departments/gsja1szgkz2mkgkiquv6.jpg",
   },
   {
     id: 4,
     title: "CT Scan Diagnostic Suite",
     category: "Imaging",
     caption: "Siemens Healthineers CT imaging operating round the clock.",
-    image: "/official/gallery/ct-scan.jpg",
+    image: "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490573/index-hospital/official/gallery/qzgnobeu5pp4avxmdwic.jpg",
   },
   {
     id: 5,
     title: "MRI Radio-Diagnosis Wing",
     category: "Diagnostics",
     caption: "Signa Explorer MRI suite with dedicated radiology specialists.",
-    image: "/official/hero/hero-diagnostics.jpg",
+    image: "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490579/index-hospital/official/hero/blmdgndoiq5dm9hsy4ta.jpg",
   },
   {
     id: 6,
     title: "Modern Dialysis Unit",
     category: "Renal Care",
     caption: "Dedicated infection-controlled hemodialysis & nephrology care.",
-    image: "/official/gallery/dialysis.jpg",
+    image: "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490572/index-hospital/official/gallery/o8wlx5ycbtfs0gji7ygo.jpg",
   },
   {
     id: 7,
     title: "Patient-Centered Ward Care",
     category: "Clinical Care",
     caption: "Strong doctor–patient interaction and attentive nursing rounds.",
-    image: "/official/hero/doctor-patient.jpg",
+    image: "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490579/index-hospital/official/hero/bsdt9yy0vdkqd1qq31sd.jpg",
   },
   {
     id: 8,
     title: "Awards & Institutional Recognition",
     category: "Recognition",
     caption: "Recognized for clinical excellence and surgical milestones.",
-    image: "/official/gallery/excellence-award.jpg",
+    image: "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490571/index-hospital/official/gallery/lekx7om9xnig3e8twjlq.jpg",
   },
 ];
 
@@ -485,7 +485,7 @@ export const NEWS_STORIES = [
     category: "Trauma Care",
     date: "November 04, 2026",
     readTime: "Press Release",
-    image: "/official/news/trauma-management.jpg",
+    image: "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490596/index-hospital/official/news/xlwefsxafq7k3e0mnu5z.jpg",
     title:
       "Advanced Trauma Management and Life-Saving Techniques Play a Crucial Role in Saving Lives At Index Super Speciality Hospital",
     excerpt:
@@ -501,7 +501,7 @@ export const NEWS_STORIES = [
     category: "Surgical Expansion",
     date: "October 17, 2026",
     readTime: "Press Release",
-    image: "/official/news/three-hitech-ot.jpg",
+    image: "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490597/index-hospital/official/news/vx2vrdqhpyib4u6uw1nd.jpg",
     title:
       "Index Super Speciality Hospital Inaugurates Three Hi-Tech Operation Theatres to Expand Advanced Surgical Facilities",
     excerpt:
@@ -517,7 +517,7 @@ export const NEWS_STORIES = [
     category: "Community Outreach",
     date: "October 09, 2026",
     readTime: "Community Drive",
-    image: "/official/news/mega-health-camp.png",
+    image: "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490602/index-hospital/official/news/bk0vqqbxurv13kwkll70.png",
     title:
       "Free Mega Health Camp Under Seva Sankalp Abhiyan Benefits Residents in Indore",
     excerpt:
@@ -533,7 +533,7 @@ export const NEWS_STORIES = [
     category: "Complex Oncology",
     date: "September 24, 2026",
     readTime: "Surgical Milestone",
-    image: "/official/news/skull-scalp-surgery.jpg",
+    image: "https://res.cloudinary.com/xnpswwjl/image/upload/v1797490595/index-hospital/official/news/jjhchtlg062obw3racmd.jpg",
     title:
       "11-Hour Complex Cancer Surgery at Index Super Speciality Hospital, Indore Reconstructs Skull and Scalp",
     excerpt:
