@@ -99,6 +99,18 @@ export const NAV_ITEMS = [
   },
 ];
 
+export const HERO_MEDIA = {
+  videoUrl: "https://res.cloudinary.com/xnpswwjl/video/upload/v1797485942/854763747.mp4",
+  fallbackImage: "/official/hero/campus-building.jpg",
+  kicker: "Welcome to Index Super Speciality Hospital",
+  headline: "Your Path to",
+  italicAccent: "Exceptional Healthcare.",
+  description:
+    "Situated in Indore on Nemawar Road, Index Super Speciality Hospital unites cutting-edge medical technology, experienced specialists, and NABH & NABL accredited clinical excellence.",
+  metric: { value: "NABH", label: "Hospital Accredited" },
+  secondaryMetric: { value: "100+", label: "Specialist Doctors" },
+};
+
 export const HERO_SLIDES = [
   {
     id: 1,
